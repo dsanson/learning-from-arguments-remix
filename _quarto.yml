@@ -39,6 +39,13 @@ book:
       - abortion.md
       - eating-animals.md
       - utilitarianism.md
+    - part: Short Topics
+      chapters:
+      - ai.md
+      - meaning.md
+      - art.md
+      - aesthetics_of_life.md
+      - lies_and_bullshit.md
   appendices:
     - logic.md
     - writing.md
