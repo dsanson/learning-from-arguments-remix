@@ -39,8 +39,7 @@ book:
       - no-freedom.md
       # - freedom-determinism.md
       # - freedom-desire.md
-      # - induction.md
-      # - dream.md
+      - induction.md
       - skepticism.md
       - coercion.md
       - abortion.md
