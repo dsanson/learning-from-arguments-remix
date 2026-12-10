@@ -3,16 +3,19 @@ project:
   preview:
     port: 7801
   pre-render: 
-    - quarto pandoc introduction.md evil.md wager.md personal-identity.md death.md no-freedom.md skepticism.md coercion.md abortion.md eating-animals.md utilitarianism.md logic.md --lua-filter extract-arguments.lua -o _arguments.md
+    - scripts/generate-references.sh
+    - scripts/generate-arguments.sh
 
 book:
   title: "Learning from Arguments"
-  subtitle: "(hacked up version)"
+  subtitle: "Remixed Version"
   author: 
-    -  "Daniel Z. Korman"
-    -  "hacked up by David Sanson"
-  description: "A modified version of Dan Korman's open source intro philosophy textbook, Learning from Arguments"
+    -  "Daniel Z. Korman (original)"
+    -  "David Sanson (remix)"
+  description: "A modified version of Dan Korman's open source intro philosophy textbook, *Learning from Arguments*"
+
   page-navigation: true
+
   favicon: media/favicon.png
   twitter-card: true
   open-graph: true
@@ -34,22 +37,28 @@ book:
       - personal-identity.md
       - death.md
       - no-freedom.md
+      # - freedom-determinism.md
+      # - freedom-desire.md
+      # - induction.md
+      # - dream.md
       - skepticism.md
       - coercion.md
       - abortion.md
       - eating-animals.md
       - utilitarianism.md
-    - part: Short Topics
-      chapters:
-      - ai.md
-      - meaning.md
-      - art.md
-      - aesthetics_of_life.md
-      - lies_and_bullshit.md
+    # - part: Short Topics
+    #   chapters:
+    #   - ai.md
+    #   - meaning.md
+    #   - art.md
+    #   - aesthetics_of_life.md
+    #   - lies_and_bullshit.md
   appendices:
     - logic.md
     - writing.md
     - arguments.md
+
+lang: en
 
 bibliography: [references.bib]
 citeproc: false
@@ -57,15 +66,15 @@ reference-location: section
 reference-section-title: References
 section-bibliographies:
   cleanup-first: true
-  level: 2
-  minlevel: 2
-  bibliography: [references.bib]
+  level: 1
+  minlevel: 1
 
 filters:
-  - label-bullets.lua
+  - filters/label-bullets.lua
   - custom-callout
   - quarto
   - section-bibliographies
+
 
 custom-callout:
   argument:
@@ -81,6 +90,8 @@ tbl-cap-location: bottom
 crossref:
   tbl-title: Matrix
   tbl-prefix: Matrix
+
+lightbox: true
 
 format:
   html:
@@ -99,7 +110,10 @@ format:
   epub:
     css: epub.css
 
-  # typst:
-  #   citeproc: true
+  typst:
+    citeproc: true
+    link-citations: true
+    keep-typ: true
+    toc-depth: 1
 
 

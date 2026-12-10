@@ -101,7 +101,13 @@ figure.quarto-float-exa,
 
 /* caption formatting */
 figcaption {
-  font-size: inherit;
+  text-align: center;
+  font-size: smaller;
+}
+
+/* caption formatting in lightbox display */
+.gdesc-inner {
+  text-align: center;
 }
 
 /* Chapter title formatting */

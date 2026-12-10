@@ -3180,6 +3180,45 @@
     "volume": "2"
   },
   {
+    "id": "locke1975",
+    "author": [
+      {
+        "family": "Locke",
+        "given": "John"
+      }
+    ],
+    "call-number": "B1290 1979",
+    "citation-key": "locke1975",
+    "editor": [
+      {
+        "family": "Nidditch",
+        "given": "P. H."
+      }
+    ],
+    "ISBN": "978-0-19-824595-7",
+    "issued": {
+      "date-parts": [
+        [
+          "1975"
+        ]
+      ]
+    },
+    "language": "en",
+    "number-of-pages": "748",
+    "original-date": {
+      "date-parts": [
+        [
+          "1690"
+        ]
+      ]
+    },
+    "publisher": "Clarendon Press",
+    "publisher-place": "Oxford",
+    "source": "Library of Congress ISBN",
+    "title": "An essay concerning human understanding",
+    "type": "book"
+  },
+  {
     "id": "locke2021",
     "author": [
       {
