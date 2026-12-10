@@ -1,7 +1,11 @@
 --- section-bibliographies - chapter-wise reference sections
 ---
 --- Copyright: © 2018 Jesse Rosenthal, 2020–2024 Albert Krewinkel
+---
 --- License: MIT – see LICENSE for details
+--- 
+--- Modified: removed the code that adds suffixes to citations, as it
+--- was causing trouble with typst output.
 
 -- pandoc.utils.citeproc exists since pandoc 2.19.1
 PANDOC_VERSION:must_be_at_least {2,19,1}
@@ -119,13 +123,6 @@ local function create_section_bibliography (meta, opts)
 
   local function section_citeproc(section, suffix)
     section = pandoc.Blocks(section):walk{
-      Cite = function (cite)
-        cite.citations = cite.citations:map(function(c)
-            c.id = c.id .. suffix
-            return c
-        end)
-        return cite
-      end,
       Div = function (div)
         if div.classes:includes 'sectionrefs' then
           div.identifier = 'refs'
@@ -133,11 +130,16 @@ local function create_section_bibliography (meta, opts)
         end
       end
     }
+
     newmeta.references = deepcopy(references)
-    for i, ref in ipairs(newmeta.references) do
-      newmeta.references[i].id = ref.id .. suffix
-    end
-    return citeproc(pandoc.Pandoc(section, newmeta)).blocks
+    newmeta['suppress-bibliography'] = false
+    newmeta['link-citations'] = true
+
+    local input = pandoc.Pandoc(section, newmeta)
+    local result = citeproc(input)
+    return result.blocks
+
+
   end
 
   local process_div
@@ -224,19 +226,58 @@ return {
   {
     Pandoc = function (doc)
       local opts = get_options(doc.meta)
+
       if opts['cleanup-first'] then
-        -- clear results of a previous citeproc run
         doc = doc:walk(remove_pandoc_citeproc_results)
       end
-      -- Setup the document for further processing by wrapping all
-      -- sections in Div elements, but undo that after.
-      doc.blocks = make_sections(doc, {number_sections=true})
-        :walk{
+
+      local blocks = make_sections(doc, {number_sections = true})
+
+      -- Look for a real level-1 section.
+      local has_level1 = false
+      blocks:walk {
+        Div = function (div)
+          local header = section_header(div)
+          if header and header.level == 1 then
+            has_level1 = true
+          end
+        end
+      }
+
+
+      if not has_level1 then
+        local synthetic_id = 'section-bibs-synthetic-chapter'
+        local content = pandoc.Blocks{pandoc.Header(1, pandoc.Str(''))}
+        content:extend(blocks)
+
+        local synthetic = pandoc.Div(
+          content,
+          pandoc.Attr(synthetic_id, {'section'}, {number = 'chapter'})
+        )
+
+        blocks = pandoc.Blocks{synthetic}
+      end
+
+      doc.blocks = pandoc.Blocks(blocks)
+        :walk {
           traverse = 'topdown',
           Div = create_section_bibliography(doc.meta, opts)
         }
-        :walk{Div = flatten_sections}
+        :walk {Div = flatten_sections}
+
+      -- Remove the empty heading used only to identify the synthetic section.
+      doc.blocks = doc.blocks:walk {
+        Header = function (header)
+          if header.identifier == 'section-bibs-synthetic-chapter' then
+            return {}
+          end
+        end
+      }
+
+      doc.meta['suppress-bibliography'] = true
+
       return doc
     end
+
   }
 }
