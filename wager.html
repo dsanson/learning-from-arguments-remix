@@ -27,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -74,9 +55,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd767eeae809193642c1a10f1fdfa364.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,17 +86,6 @@ div.csl-indent {
   }
 }</script>
 <style>
-div.callout-example.callout {
-  border-left-color: purple;
-}
-div.callout-example.callout-style-default .callout-header {
-  background-color: rgb(from purple r g b / 13%);
-}
-div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
-  content: '💭';
-  background-image: none;
-}
 div.callout-argument.callout {
   border-left-color: yellow;
 }
@@ -125,6 +95,17 @@ div.callout-argument.callout-style-default .callout-header {
 div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
   content: '🥊';
+  background-image: none;
+}
+div.callout-example.callout {
+  border-left-color: purple;
+}
+div.callout-example.callout-style-default .callout-header {
+  background-color: rgb(from purple r g b / 13%);
+}
+div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
+  content: '💭';
   background-image: none;
 }
 </style>
@@ -538,10 +519,7 @@ window.Quarto = {
   <li><a href="#sec-is-belief-voluntary" id="toc-sec-is-belief-voluntary" class="nav-link" data-scroll-target="#sec-is-belief-voluntary"><span class="header-section-number">2.5</span> Is Belief Voluntary?</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">2.6</span> Conclusion</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
-  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a>
-  <ul class="collapse">
-  <li><a href="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" id="toc-bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="nav-link" data-scroll-target="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</a></li>
-  </ul></li>
+  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/wager.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -1135,23 +1113,23 @@ Matrix&nbsp;2.8: Many gods
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
-<p>The “Argument for Betting on God” is also known as “Pascal’s Wager”. The most influential source for the argument is, as the name suggests, the 17th century French philosopher and mathematician, Blaise Pascal <span class="citation" data-cites="pascal1995a--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-pascal1995a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">Pascal 1995</a>, fragment 680)</span>. The 11th century Persian philosopher al-Ghazālī offers a similar pragmatic argument for believing in God:</p>
+<p>The “Argument for Betting on God” is also known as “Pascal’s Wager”. The most influential source for the argument is, as the name suggests, the 17th century French philosopher and mathematician, Blaise Pascal <span class="citation" data-cites="pascal1995a">[@pascal1995a, fragment 680]</span>. The 11th century Persian philosopher al-Ghazālī offers a similar pragmatic argument for believing in God:</p>
 <blockquote class="blockquote">
-<p>If a person calculates how long his life in this world is, and what a small fraction it is of the endless eternity which has no beginning with respect to the beginningless eternity which has no end, he knows that taking a little trouble is insignificant when set beside such great peril. He says to himself: “If they are speaking the truth, and 1 endure in such torment, what is the profit of the ease of this world, the days of which are passing few? And it is possible that they speak the truth!” <span class="citation" data-cites="al-ghazali2005--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-al-ghazali2005--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref"><span class="nocase">al-Ghazālī</span> 2005, 91–93</a>)</span></p>
+<p>If a person calculates how long his life in this world is, and what a small fraction it is of the endless eternity which has no beginning with respect to the beginningless eternity which has no end, he knows that taking a little trouble is insignificant when set beside such great peril. He says to himself: “If they are speaking the truth, and 1 endure in such torment, what is the profit of the ease of this world, the days of which are passing few? And it is possible that they speak the truth!” <span class="citation" data-cites="al-ghazali2005">[@al-ghazali2005, p. 91--93]</span></p>
 </blockquote>
-<p><span class="citation" data-cites="asinpalacios1920--74b2ecfa983dee78978473d5b1627d07adb62c0e">Asín Palacios (<a href="#ref-asinpalacios1920--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1920</a>)</span> argues that Pascal got the argument from al-Ghazālī, while <span class="citation" data-cites="alam2017--74b2ecfa983dee78978473d5b1627d07adb62c0e">Alam (<a href="#ref-alam2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2017</a>)</span> suggests that this sort of pragmatic argument was a common trope in Islamic apologetics, and can be found in the Qur’an itself.</p>
+<p><span class="citation" data-cites="asinpalacios1920">@asinpalacios1920</span> argues that Pascal got the argument from al-Ghazālī, while <span class="citation" data-cites="alam2017">@alam2017</span> suggests that this sort of pragmatic argument was a common trope in Islamic apologetics, and can be found in the Qur’an itself.</p>
 <p>The <em>History of Philosophy without any Gaps</em> podcast has two episodes on Pascal’s Wager:</p>
 <ul>
 <li><a href="https://historyofphilosophy.net/podcast/early-modern/france-and-netherlands/pascals-wager">Pascal’s Wager</a></li>
 <li><a href="https://historyofphilosophy.net/podcast/early-modern/france-and-netherlands/pascals-wager-jackson">An interview with Liz Jackson on Pascal’s Wager</a></li>
 </ul>
-<p>Liz <span class="citation" data-cites="jackson2021--74b2ecfa983dee78978473d5b1627d07adb62c0e">Jackson (<a href="#ref-jackson2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2021</a>)</span> also wrote the <em>1000-Word Philosophy</em> article on the topic. For something more in-depth, see <span class="citation" data-cites="rota2017--74b2ecfa983dee78978473d5b1627d07adb62c0e">Rota (<a href="#ref-rota2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2017</a>)</span> (<em>Philosophy Compass</em>). There is also this video by <span class="citation" data-cites="rinard2017--74b2ecfa983dee78978473d5b1627d07adb62c0e">Rinard (<a href="#ref-rinard2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2017</a>)</span> (<em>Wireless Philosophy</em>):</p>
+<p>Liz <span class="citation" data-cites="jackson2021">@jackson2021</span> also wrote the <em>1000-Word Philosophy</em> article on the topic. For something more in-depth, see <span class="citation" data-cites="rota2017">@rota2017</span> (<em>Philosophy Compass</em>). There is also this video by <span class="citation" data-cites="rinard2017">@rinard2017</span> (<em>Wireless Philosophy</em>):</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/2F_LUFIeUk0" title="Pascal's Wager" aria-label="Wireless Philosophy Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>Much of the contemporary literature on the argument focuses on the “Many Gods” objection mentioned above, along with a “Mixed Strategies” objection not mentioned in the text. For a sharp presentation of the “Mixed Strategies” objection, see <span class="citation" data-cites="hajek2015--74b2ecfa983dee78978473d5b1627d07adb62c0e">Hájek (<a href="#ref-hajek2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2015</a>)</span>. For a response to the “Many Gods” objection, see <span class="citation" data-cites="lycan1989--74b2ecfa983dee78978473d5b1627d07adb62c0e">Lycan and Schlesinger (<a href="#ref-lycan1989--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1989</a>)</span>. For a response to both, suggesting alternative ways to measure expected utility when infinity is involved, see <span class="citation" data-cites="jackson2019--74b2ecfa983dee78978473d5b1627d07adb62c0e">Jackson and Rogers (<a href="#ref-jackson2019--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2019</a>)</span>.</p>
-<p><span class="citation" data-cites="rota2016--74b2ecfa983dee78978473d5b1627d07adb62c0e">Rota (<a href="#ref-rota2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016</a>)</span> offers an extended defense of “committing oneself to God,” framed around Pascal’s Wager. <span class="citation" data-cites="garber2009--74b2ecfa983dee78978473d5b1627d07adb62c0e">Garber (<a href="#ref-garber2009--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2009</a>)</span> explores the nature of the kind of “belief” that is generated indirectly, by habit rather than reason. <span class="citation" data-cites="buchak2018--74b2ecfa983dee78978473d5b1627d07adb62c0e">Buchak (<a href="#ref-buchak2018--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2018</a>)</span> argues that the sort of faith involved in the wager is not “belief without evidence”, but a commitment to act, developing an analogy between having faith in your partner and having faith in God.</p>
-<p><span class="citation" data-cites="bostrom2009--74b2ecfa983dee78978473d5b1627d07adb62c0e">Bostrom (<a href="#ref-bostrom2009--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2009</a>)</span> offers a short and punchy dialogue, suggesting that anyone who accepts such reasoning should be prepared to hand over their wallet to a mugger, if that mugger offers a high enough future reward, no matter how unlikely it is that the mugger will actually deliver that reward.</p>
-<p>A closely related puzzle, introduced by Nicolaus Bernoulli in 1713, is known as the “St.&nbsp;Petersburg Paradox” <span class="citation" data-cites="peterson2023--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-peterson2023--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">Peterson 2023</a>)</span>. For a fun variation on this puzzle that also involves the infinite reward of heaven, see <span class="citation" data-cites="arntzenius2004a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Arntzenius et al. (<a href="#ref-arntzenius2004a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2004</a>)</span>.</p>
-<p><span class="citation" data-cites="donaldson2013--74b2ecfa983dee78978473d5b1627d07adb62c0e">Donaldson (<a href="#ref-donaldson2013--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2013</a>)</span> (<em>Wireless Philosophy</em>) has more to say about the idea that you cannot simply decide to believe something in the absence of evidence:</p>
+<p>Much of the contemporary literature on the argument focuses on the “Many Gods” objection mentioned above, along with a “Mixed Strategies” objection not mentioned in the text. For a sharp presentation of the “Mixed Strategies” objection, see <span class="citation" data-cites="hajek2015">@hajek2015</span>. For a response to the “Many Gods” objection, see <span class="citation" data-cites="lycan1989">@lycan1989</span>. For a response to both, suggesting alternative ways to measure expected utility when infinity is involved, see <span class="citation" data-cites="jackson2019">@jackson2019</span>.</p>
+<p><span class="citation" data-cites="rota2016">@rota2016</span> offers an extended defense of “committing oneself to God,” framed around Pascal’s Wager. <span class="citation" data-cites="garber2009">@garber2009</span> explores the nature of the kind of “belief” that is generated indirectly, by habit rather than reason. <span class="citation" data-cites="buchak2018">@buchak2018</span> argues that the sort of faith involved in the wager is not “belief without evidence”, but a commitment to act, developing an analogy between having faith in your partner and having faith in God.</p>
+<p><span class="citation" data-cites="bostrom2009">@bostrom2009</span> offers a short and punchy dialogue, suggesting that anyone who accepts such reasoning should be prepared to hand over their wallet to a mugger, if that mugger offers a high enough future reward, no matter how unlikely it is that the mugger will actually deliver that reward.</p>
+<p>A closely related puzzle, introduced by Nicolaus Bernoulli in 1713, is known as the “St.&nbsp;Petersburg Paradox” <span class="citation" data-cites="peterson2023">[@peterson2023]</span>. For a fun variation on this puzzle that also involves the infinite reward of heaven, see <span class="citation" data-cites="arntzenius2004a">@arntzenius2004a</span>.</p>
+<p><span class="citation" data-cites="donaldson2013">@donaldson2013</span> (<em>Wireless Philosophy</em>) has more to say about the idea that you cannot simply decide to believe something in the absence of evidence:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/uzmLXIuAspQ" title="The Will to Believe" aria-label="Wireless Philosophy Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <!--
 ## TODO
@@ -1164,62 +1142,6 @@ Matrix&nbsp;2.8: Many gods
 -->
 
 
-<section id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</h3>
-<div id="refs--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-alam2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Alam, M. Shahid. 2017. <span>“Pragmatic <span>Arguments</span> for <span>Belief</span> in the <span class="nocase">Qur’ān</span>.”</span> <em>Islamic Studies</em> 56 (1/2): 9–30. <a href="https://www.jstor.org/stable/26617637">https://www.jstor.org/stable/26617637</a>.
-</div>
-<div id="ref-al-ghazali2005--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-<span class="nocase">al-Ghazālī</span>. 2005. <em>The Alchemy of Happiness</em>. Translated by Jay R. Crook. Great Books of the Islamic World.
-</div>
-<div id="ref-arntzenius2004a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Arntzenius, Frank, Adam Elga, and John Hawthorne. 2004. <span>“Bayesianism, Infinite Decisions, and Binding.”</span> <em>Mind</em> 113 (450): 251–83. <a href="https://doi.org/10.1093/mind/113.450.251">https://doi.org/10.1093/mind/113.450.251</a>.
-</div>
-<div id="ref-asinpalacios1920--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Asín Palacios, Miguel. 1920. <em>Los precedentes Musulmanes del «pari» de Pascal</em>. <a href="https://www.cervantesvirtual.com/obra/los-precedentes-musulmanes-del-pari-de-pascal-973348/">https://www.cervantesvirtual.com/obra/los-precedentes-musulmanes-del-pari-de-pascal-973348/</a>.
-</div>
-<div id="ref-bostrom2009--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Bostrom, Nick. 2009. <span>“Pascal’s Mugging.”</span> <em>Analysis</em> 69 (3): 443–45. <a href="https://doi.org/10.1093/analys/anp062">https://doi.org/10.1093/analys/anp062</a>.
-</div>
-<div id="ref-buchak2018--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Buchak, Lara. 2018. <span>“When Is Faith Rational?”</span> In <em>The Norton Introduction to Philosophy</em>, Second edition, edited by Gideon A. Rosen, Alex Byrne, Joshua Cohen, and Seana Valentine Shiffrin. W.W. Norton &amp; Company. <a href="zotero://open-pdf/library/items/6QKTAHRK?page=170&amp;annotation=D83AV4Z2">zotero://open-pdf/library/items/6QKTAHRK?page=170&amp;annotation=D83AV4Z2</a>.
-</div>
-<div id="ref-donaldson2013--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Donaldson, Thomas. 2013. <em>The Will to Believe</em>. <a href="https://www.wi-phi.com/videos/the-will-to-believe/">https://www.wi-phi.com/videos/the-will-to-believe/</a>.
-</div>
-<div id="ref-garber2009--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Garber, Daniel. 2009. <em>What Happens After <span class="nocase">Pascal’s</span> Wager: Living Faith and Rational Belief</em>. Marquette University Press.
-</div>
-<div id="ref-hajek2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Hájek, Alan. 2015. <span>“Pascal’s Ultimate Gamble.”</span> In <em>The Norton Introduction to Philosophy</em>, edited by Gideon Rosen, Alex Byrne, Joshua Cohen, and Seana Valentine Shiffrin. W. W. Norton &amp; Company. <a href="zotero://open-pdf/library/items/94DQRUEV?page=94&amp;annotation=7L4NV9CG">zotero://open-pdf/library/items/94DQRUEV?page=94&amp;annotation=7L4NV9CG</a>.
-</div>
-<div id="ref-jackson2019--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Jackson, Elizabeth, and Andrew Rogers. 2019. <span>“Salvaging <span class="nocase">Pascal’s</span> Wager.”</span> <em>Philosophia Christi</em> 21 (1): 59–84. <a href="https://doi.org/10.5840/pc201921110">https://doi.org/10.5840/pc201921110</a>.
-</div>
-<div id="ref-jackson2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Jackson, Liz. 2021. <span>“Pascal’s Wager: A Pragmatic Argument for Belief in <span>God</span>.”</span> <em>1000-Word Philosophy</em>. <a href="https://1000wordphilosophy.com/2021/01/04/pascals-wager/">https://1000wordphilosophy.com/2021/01/04/pascals-wager/</a>.
-</div>
-<div id="ref-lycan1989--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Lycan, William G., and George N. Schlesinger. 1989. <span>“You Bet Your Life: <span class="nocase">Pascal’s</span> Wager Defended.”</span> In <em>Reason and Responsibility</em>, 7th ed., edited by Joel Feinberg. Wadsworth.
-</div>
-<div id="ref-pascal1995a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Pascal, Blaise. 1995. <span>“Pensées.”</span> In <em>Pensées and Other Writings</em>, translated by Honor Levi. Oxford University Press. <a href="zotero://open-pdf/library/items/2HLZRNGD?page=48&amp;annotation=CTUTI64M">zotero://open-pdf/library/items/2HLZRNGD?page=48&amp;annotation=CTUTI64M</a>.
-</div>
-<div id="ref-peterson2023--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Peterson, Martin. 2023. <span>“The St. <span>Petersburg</span> Paradox.”</span> In <em>The Stanford Encyclopedia of Philosophy</em>, Fall 2023, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. <a href="https://plato.stanford.edu/archives/fall2023/entries/paradox-stpetersburg/">https://plato.stanford.edu/archives/fall2023/entries/paradox-stpetersburg/</a>.
-</div>
-<div id="ref-rinard2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Rinard, Susanna. 2017. <em>Pascal’s Wager</em>. <a href="https://www.wi-phi.com/videos/pascals-wager/">https://www.wi-phi.com/videos/pascals-wager/</a>.
-</div>
-<div id="ref-rota2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Rota, Michael. 2016. <em>Taking <span class="nocase">Pascal’s</span> Wager: Faith, Evidence, and the Abundant Life</em>. InterVarsity Press.
-</div>
-<div id="ref-rota2017--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Rota, Michael. 2017. <span>“Pascal’s Wager.”</span> <em>Philosophy Compass</em> 12 (4): e12404. <a href="https://doi.org/10.1111/phc3.12404">https://doi.org/10.1111/phc3.12404</a>.
-</div>
-</div>
-</section>
 </section>
 
 </main> <!-- /main -->

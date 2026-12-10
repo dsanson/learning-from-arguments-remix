@@ -27,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -74,9 +55,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd767eeae809193642c1a10f1fdfa364.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,17 +86,6 @@ div.csl-indent {
   }
 }</script>
 <style>
-div.callout-argument.callout {
-  border-left-color: yellow;
-}
-div.callout-argument.callout-style-default .callout-header {
-  background-color: rgb(from yellow r g b / 13%);
-}
-div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
-  content: '🥊';
-  background-image: none;
-}
 div.callout-example.callout {
   border-left-color: purple;
 }
@@ -125,6 +95,17 @@ div.callout-example.callout-style-default .callout-header {
 div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
   content: '💭';
+  background-image: none;
+}
+div.callout-argument.callout {
+  border-left-color: yellow;
+}
+div.callout-argument.callout-style-default .callout-header {
+  background-color: rgb(from yellow r g b / 13%);
+}
+div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
+  content: '🥊';
   background-image: none;
 }
 </style>
@@ -503,10 +484,7 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <li><a href="#sec-no-useful-tests" id="toc-sec-no-useful-tests" class="nav-link" data-scroll-target="#sec-no-useful-tests"><span class="header-section-number">6.9</span> No Useful Tests for Dreaming</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">6.10</span> Conclusion</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
-  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a>
-  <ul class="collapse">
-  <li><a href="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" id="toc-bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="nav-link" data-scroll-target="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</a></li>
-  </ul></li>
+  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/skepticism.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -911,10 +889,10 @@ You are currently lying down in bed dreaming about sitting down reading a philos
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
-<p>The Against Knowing the Future Argument—more commonly known as the problem of induction—can be found in <span class="citation" data-cites="hume1999--74b2ecfa983dee78978473d5b1627d07adb62c0e">Hume (<a href="#ref-hume1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1999, sec. 4</a>)</span> (<a href="https://www.gutenberg.org/files/9662/9662-h/9662-h.htm#section4">free text</a>). The Magic 8-Ball example is drawn from <span class="citation" data-cites="fumerton1995--74b2ecfa983dee78978473d5b1627d07adb62c0e">Fumerton (<a href="#ref-fumerton1995--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1995</a>)</span>. The Dreaming Argument is drawn from <span class="citation" data-cites="descartes1996a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Descartes (<a href="#ref-descartes1996a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1996</a>, Meditation I)</span> (<a href="https://www.marxists.org/reference/archive/descartes/1639/meditations.htm">free text</a>), and also has roots in <span class="citation" data-cites="zhuangzi2013a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Zhuangzi (<a href="#ref-zhuangzi2013a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2013</a>)</span> (<a href="https://ctext.org/zhuangzi/adjustment-of-controversies">free text</a>). See <span class="citation" data-cites="dretske2013--74b2ecfa983dee78978473d5b1627d07adb62c0e">Dretske (<a href="#ref-dretske2013--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2013</a>)</span> for discussion of the Argument from Deduction. The joke about the philosopher’s dream in <a href="#sec-can-you-tell-dreaming" class="quarto-xref"><span>Section 6.8</span></a> is from <span class="citation" data-cites="smullyan1983--74b2ecfa983dee78978473d5b1627d07adb62c0e">Smullyan (<a href="#ref-smullyan1983--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1983</a>)</span>.</p>
-<p><span class="citation" data-cites="chapman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">Chapman (<a href="#ref-chapman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014</a>)</span> (<em>1000-Word Philosophy</em>) offers a brief overview of skepticism about the external world, while <span class="citation" data-cites="ramsey2020--74b2ecfa983dee78978473d5b1627d07adb62c0e">Ramsey (<a href="#ref-ramsey2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2020</a>)</span> discusses a dream argument from al-Ghazālī. There are other articles on <em>1000-Word Philosophy</em> relevant to this chapter: search for “epistemology”, “skepticism”, “induction”, and “dream”.</p>
-<p>There are several <em>Wireless Philosophy</em> videos on the topics introduced in this chapter: <span class="citation" data-cites="nagel2016--74b2ecfa983dee78978473d5b1627d07adb62c0e">Nagel (<a href="#ref-nagel2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016a</a>)</span> <span class="citation" data-cites="nagel2016c--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-nagel2016c--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016b</a>)</span> <span class="citation" data-cites="nagel2016b--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-nagel2016b--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016c</a>)</span> are on skepticism; <span class="citation" data-cites="greco2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Greco (<a href="#ref-greco2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014a</a>)</span> <span class="citation" data-cites="greco2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-greco2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014b</a>)</span> are on Hume’s skepticism specifically.</p>
-<p><span class="citation" data-cites="nagel2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">Nagel (<a href="#ref-nagel2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014</a>)</span> is part Oxford’s “Very Short Introduction” series of books. It is a nice self-contained introduction to epistemology, the theory of knowledge.</p>
+<p>The Against Knowing the Future Argument—more commonly known as the problem of induction—can be found in <span class="citation" data-cites="hume1999">@hume1999 [§4]</span> (<a href="https://www.gutenberg.org/files/9662/9662-h/9662-h.htm#section4">free text</a>). The Magic 8-Ball example is drawn from <span class="citation" data-cites="fumerton1995">@fumerton1995</span>. The Dreaming Argument is drawn from <span class="citation" data-cites="descartes1996a">@descartes1996a [Meditation I]</span> (<a href="https://www.marxists.org/reference/archive/descartes/1639/meditations.htm">free text</a>), and also has roots in <span class="citation" data-cites="zhuangzi2013a">@zhuangzi2013a</span> (<a href="https://ctext.org/zhuangzi/adjustment-of-controversies">free text</a>). See <span class="citation" data-cites="dretske2013">@dretske2013</span> for discussion of the Argument from Deduction. The joke about the philosopher’s dream in <a href="#sec-can-you-tell-dreaming" class="quarto-xref"><span>Section 6.8</span></a> is from <span class="citation" data-cites="smullyan1983">@smullyan1983</span>.</p>
+<p><span class="citation" data-cites="chapman2014">@chapman2014</span> (<em>1000-Word Philosophy</em>) offers a brief overview of skepticism about the external world, while <span class="citation" data-cites="ramsey2020">@ramsey2020</span> discusses a dream argument from al-Ghazālī. There are other articles on <em>1000-Word Philosophy</em> relevant to this chapter: search for “epistemology”, “skepticism”, “induction”, and “dream”.</p>
+<p>There are several <em>Wireless Philosophy</em> videos on the topics introduced in this chapter: <span class="citation" data-cites="nagel2016">@nagel2016</span> <span class="citation" data-cites="nagel2016c">@nagel2016c</span> <span class="citation" data-cites="nagel2016b">@nagel2016b</span> are on skepticism; <span class="citation" data-cites="greco2014a">@greco2014a</span> <span class="citation" data-cites="greco2014">@greco2014</span> are on Hume’s skepticism specifically.</p>
+<p><span class="citation" data-cites="nagel2014">@nagel2014</span> is part Oxford’s “Very Short Introduction” series of books. It is a nice self-contained introduction to epistemology, the theory of knowledge.</p>
 <p>For the history of skepticism, you might look the <em>History of Philosophy without any Gaps</em> podcast. Here are some key episodes:</p>
 <ul>
 <li><a href="https://historyofphilosophy.net/podcast/later-antiquity/hellenistic/pyrrho">Beyond Belief: Pyrrho and Skepticism</a>: the first of several episodes of ancient Greek skepticism.</li>
@@ -923,87 +901,10 @@ You are currently lying down in bed dreaming about sitting down reading a philos
 <li><a href="https://historyofphilosophy.net/podcast/medieval/fourteenth-century/autrecourt-skepticism">Seeing is Believing: Nicholas of Autrecourt’s Skeptical Challenge</a>: a late Medieval debate about the possibility of certain knowledge</li>
 <li><a href="https://historyofphilosophy.net/podcast/early-modern/france-and-netherlands/descartes-skeptical-method">Perchance to Dream: Descartes’ Skeptical Method</a></li>
 </ul>
-<p>For a more thorough overview of the history of skepticism in the “Western” tradition descending from Greek philosophy, see <span class="citation" data-cites="lagerlund2020--74b2ecfa983dee78978473d5b1627d07adb62c0e">Lagerlund (<a href="#ref-lagerlund2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2020</a>)</span>. For a history of skepticism in the Buddhist tradition, see <span class="citation" data-cites="stoltz2021--74b2ecfa983dee78978473d5b1627d07adb62c0e">Stoltz (<a href="#ref-stoltz2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2021</a>)</span>, especially chapter 7. For a deep dive on Descartes specifically, see <span class="citation" data-cites="wilson2003--74b2ecfa983dee78978473d5b1627d07adb62c0e">Wilson (<a href="#ref-wilson2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2003</a>)</span>.</p>
-<p>For more on the problem of induction, see <span class="citation" data-cites="salmon1975--74b2ecfa983dee78978473d5b1627d07adb62c0e">Salmon (<a href="#ref-salmon1975--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1975</a>)</span> and <span class="citation" data-cites="weintraub2008--74b2ecfa983dee78978473d5b1627d07adb62c0e">Weintraub (<a href="#ref-weintraub2008--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2008</a>)</span>. For some responses to the Dreaming Argument, see <span class="citation" data-cites="moore1939a--74b2ecfa983dee78978473d5b1627d07adb62c0e moore1925a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Moore (<a href="#ref-moore1939a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1939</a>; <a href="#ref-moore1925a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1925</a>)</span>, <span class="citation" data-cites="markosian2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Markosian (<a href="#ref-markosian2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014</a>)</span>, and <span class="citation" data-cites="stine1976b--74b2ecfa983dee78978473d5b1627d07adb62c0e">Stine (<a href="#ref-stine1976b--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1976</a>)</span>. For an argument that external world skepticism is self-defeating, see <span class="citation" data-cites="rinard2018--74b2ecfa983dee78978473d5b1627d07adb62c0e">Rinard (<a href="#ref-rinard2018--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2018</a>)</span>.</p>
+<p>For a more thorough overview of the history of skepticism in the “Western” tradition descending from Greek philosophy, see <span class="citation" data-cites="lagerlund2020">@lagerlund2020</span>. For a history of skepticism in the Buddhist tradition, see <span class="citation" data-cites="stoltz2021">@stoltz2021</span>, especially chapter 7. For a deep dive on Descartes specifically, see <span class="citation" data-cites="wilson2003">@wilson2003</span>.</p>
+<p>For more on the problem of induction, see <span class="citation" data-cites="salmon1975">@salmon1975</span> and <span class="citation" data-cites="weintraub2008">@weintraub2008</span>. For some responses to the Dreaming Argument, see <span class="citation" data-cites="moore1939a moore1925a">@moore1939a [-@moore1925a]</span>, <span class="citation" data-cites="markosian2014a">@markosian2014a</span>, and <span class="citation" data-cites="stine1976b">@stine1976b</span>. For an argument that external world skepticism is self-defeating, see <span class="citation" data-cites="rinard2018">@rinard2018</span>.</p>
 
 
-<section id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</h3>
-<div id="refs--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-chapman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Chapman, Andrew. 2014. <span>“External World Skepticism.”</span> <em>1000-Word Philosophy</em>, February 6. <a href="https://1000wordphilosophy.com/2014/02/06/external-world-skepticism/">https://1000wordphilosophy.com/2014/02/06/external-world-skepticism/</a>.
-</div>
-<div id="ref-descartes1996a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Descartes, René. 1996. <em>Meditations on First Philosophy</em>. Edited by John Cottingham. Cambridge University Press.
-</div>
-<div id="ref-dretske2013--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Dretske, Fred. 2013. <span>“Is <span>Knowledge</span> <span>Closed</span> <span>Under</span> <span>Known</span> <span>Entailment?</span> <span>The</span> <span>Case</span> <span>Against</span> <span>Closure</span>.”</span> In <em>Contemporary Debates in Epistemology</em>, edited by Matthias Steup and John Turri. Wiley-Blackwell.
-</div>
-<div id="ref-fumerton1995--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Fumerton, Richard. 1995. <em>Metaepistemology and <span>Skepticism</span></em>. Rowman &amp; Littlefield.
-</div>
-<div id="ref-greco2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Greco, Daniel. 2014a. <em>Hume’s <span>Skepticism</span> <span>Part</span> 1</em>. <a href="https://www.wi-phi.com/videos/humes-skepticism-part-1/">https://www.wi-phi.com/videos/humes-skepticism-part-1/</a>.
-</div>
-<div id="ref-greco2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Greco, Daniel. 2014b. <em>Hume’s <span>Skepticism</span> <span>Part</span> 2</em>. <a href="https://www.wi-phi.com/videos/humes-skepticism-part-2/">https://www.wi-phi.com/videos/humes-skepticism-part-2/</a>.
-</div>
-<div id="ref-hume1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Hume, David. 1999. <em>An Enquiry Concerning Human Understanding</em>. Edited by Tom L. Beauchamp. Oxford University Press.
-</div>
-<div id="ref-lagerlund2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Lagerlund, Henrik. 2020. <em>Skepticism in Philosophy: A Comprehensive, Historical Introduction</em>. Routledge.
-</div>
-<div id="ref-markosian2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Markosian, Ned. 2014. <span>“Do You Know That You Are Not a Brain in a Vat?”</span> <em>Logos and Episteme</em> 5 (2): 161–81. https://doi.org/<a href="https://doi.org/10.5840/logos-episteme20145214">https://doi.org/10.5840/logos-episteme20145214</a>.
-</div>
-<div id="ref-moore1939a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Moore, G. E. 1939. <span>“Proof of an <span>External</span> <span>World</span>.”</span> <em>Proceedings of the British Academy</em> 25: 273–300.
-</div>
-<div id="ref-moore1925a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Moore, George Edward. 1925. <span>“A Defence of Common Sense.”</span> In <em>Contemporary British Philosophy, Second Series</em>, edited by J. H. Muirhead. George Allen; Unwin.
-</div>
-<div id="ref-nagel2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Nagel, Jennifer. 2014. <em>Knowledge: A Very Short Introduction</em>. First edition. Very Short Introductions 400. Oxford University Press.
-</div>
-<div id="ref-nagel2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Nagel, Jennifer. 2016a. <em>Epistemology: 2. <span>The</span> <span>Problem</span> of <span>Skepticism</span></em>. <a href="https://www.wi-phi.com/videos/the-problem-of-skepticism/">https://www.wi-phi.com/videos/the-problem-of-skepticism/</a>.
-</div>
-<div id="ref-nagel2016c--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Nagel, Jennifer. 2016b. <em>Epistemology: 3. <span>Three</span> <span>Responses</span> to <span>Skepticism</span></em>. <a href="https://www.wi-phi.com/videos/three-responses-to-skepticism/">https://www.wi-phi.com/videos/three-responses-to-skepticism/</a>.
-</div>
-<div id="ref-nagel2016b--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Nagel, Jennifer. 2016c. <em>Epistemology: 4. <span>New</span> <span>Responses</span> to <span>Skepticism</span></em>. <a href="https://www.wi-phi.com/videos/new-responses-to-skepticism/">https://www.wi-phi.com/videos/new-responses-to-skepticism/</a>.
-</div>
-<div id="ref-ramsey2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Ramsey, John. 2020. <span>“Al-Ghazālī’s Dream Argument for Skepticism.”</span> <em>1000-Word Philosophy</em>, July 25. <a href="https://1000wordphilosophy.com/2020/07/25/al-ghazalis-dream-argument/">https://1000wordphilosophy.com/2020/07/25/al-ghazalis-dream-argument/</a>.
-</div>
-<div id="ref-rinard2018--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Rinard, Susanna. 2018. <span>“Reasoning <span class="nocase">One’s</span> <span>Way</span> <span>Out</span> of <span>Skepticism</span>.”</span> In <em>The Mystery of Skepticism: New Explorations</em>, edited by Kevin McCain and Ted Poston. Brill.
-</div>
-<div id="ref-salmon1975--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Salmon, Wesley. 1975. <span>“An <span>Encounter</span> with <span>David</span> <span>Hume</span>.”</span> In <em>Reason and Responsibility</em>, 3rd ed., edited by Joel Feinberg. Dickenson Publishing.
-</div>
-<div id="ref-smullyan1983--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Smullyan, Raymond M. 1983. <em>5000 <span>B.C.</span> And Other Philosophical Fantasies</em>. St. Martin’s Press.
-</div>
-<div id="ref-stine1976b--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Stine, Gail. C. 1976. <span>“Skepticism, Relevant Alternatives, and Deductive Closure.”</span> <em>Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition</em> 29 (4): 249–61. <a href="http://www.jstor.org/stable/4319027">http://www.jstor.org/stable/4319027</a>.
-</div>
-<div id="ref-stoltz2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Stoltz, Jonathan. 2021. <em>Illuminating the Mind: An Introduction to <span>Buddhist</span> Epistemology</em>. Buddhist Philosophy for Philosophers. Oxford University Press.
-</div>
-<div id="ref-weintraub2008--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Weintraub, Ruth. 2008. <span>“Skepticism <span>About</span> <span>Induction</span>.”</span> In <em>The Oxford Handbook of Skepticism</em>, edited by John Greco. Oxford University Press. <a href="https://philarchive.org/rec/WEISAI">https://philarchive.org/rec/WEISAI</a>.
-</div>
-<div id="ref-wilson2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Wilson, Catherine. 2003. <em>Descartes’s <span>Meditations:</span> An Introduction</em>. Cambridge Introductions to Key Philosophical Texts. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511805004">https://doi.org/10.1017/CBO9780511805004</a>.
-</div>
-<div id="ref-zhuangzi2013a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Zhuangzi. 2013. <span>“Discussion on Making All Things Equal.”</span> In <em>The Complete Works of Zhuangzi</em>, translated by Burton Watson. Columbia University Press. <a href="zotero://open-pdf/library/items/9HDASIYA?page=NaN&amp;annotation=QMS62NMV">zotero://open-pdf/library/items/9HDASIYA?page=NaN&amp;annotation=QMS62NMV</a>.
-</div>
-</div>
-</section>
 </section>
 
 </main> <!-- /main -->

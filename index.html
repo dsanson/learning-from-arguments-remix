@@ -6,8 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Daniel Z. Korman">
-<meta name="author" content="hacked up by David Sanson">
+<meta name="author" content="Daniel Z. Korman (original)">
+<meta name="author" content="David Sanson (remix)">
 <meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
 
 <title>Learning from Arguments</title>
@@ -29,26 +29,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -75,9 +56,12 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd767eeae809193642c1a10f1fdfa364.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -106,17 +90,6 @@ div.csl-indent {
   }
 }</script>
 <style>
-div.callout-argument.callout {
-  border-left-color: yellow;
-}
-div.callout-argument.callout-style-default .callout-header {
-  background-color: rgb(from yellow r g b / 13%);
-}
-div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
-  content: '🥊';
-  background-image: none;
-}
 div.callout-example.callout {
   border-left-color: purple;
 }
@@ -126,6 +99,17 @@ div.callout-example.callout-style-default .callout-header {
 div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
   content: '💭';
+  background-image: none;
+}
+div.callout-argument.callout {
+  border-left-color: yellow;
+}
+div.callout-argument.callout-style-default .callout-header {
+  background-color: rgb(from yellow r g b / 13%);
+}
+div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
+  content: '🥊';
   background-image: none;
 }
 </style>
@@ -497,10 +481,7 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a>
-  <ul class="collapse">
-  <li><a href="#bibliography--6b21fb791ac05170893860c248401cd24a59b732" id="toc-bibliography--6b21fb791ac05170893860c248401cd24a59b732" class="nav-link" data-scroll-target="#bibliography--6b21fb791ac05170893860c248401cd24a59b732">References</a></li>
-  </ul></li>
+  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/index.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -511,12 +492,12 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Preface</a></li><li class="breadcrumb-item"><a href="./index.html">About</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Learning from Arguments</h1>
-<p class="subtitle lead">(hacked up version)</p>
+<p class="subtitle lead">Remixed Version</p>
 </div>
 
 <div>
   <div class="description">
-    A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments
+    A modified version of Dan Korman’s open source intro philosophy textbook, <em>Learning from Arguments</em>
   </div>
 </div>
 
@@ -526,8 +507,8 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
     <div>
     <div class="quarto-title-meta-heading">Authors</div>
     <div class="quarto-title-meta-contents">
-             <p>Daniel Z. Korman </p>
-             <p>hacked up by David Sanson </p>
+             <p>Daniel Z. Korman (original) </p>
+             <p>David Sanson (remix) </p>
           </div>
   </div>
     
@@ -542,26 +523,20 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 
 <section id="about" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="about">About</h2>
-<p>This is a hacked up version of <span class="citation" data-cites="korman2022--6b21fb791ac05170893860c248401cd24a59b732">Korman (<a href="#ref-korman2022--6b21fb791ac05170893860c248401cd24a59b732" role="doc-biblioref">2022</a>)</span>. The original PDF version of Korman’s book is available on <a href="https://philarchive.org/rec/KORLFA">PhilPapers</a>.</p>
-<p>This version is currently unstable. I am using it for the first time in the classroom, and making changes and fixes as I go. If you are interested in adopting this version of Korman’s book for your own classroom, I would recommend that you <a href="https://github.com/dsanson/learning-from-arguments-remix">fork the project</a> and host it yourself. If you make fixes, improvements, or additions, pull requests are always appreciated.</p>
-<p>Korman’s book was published “open access” by the PhilPapers Foundation, under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. This license allows users to copy and redistribute the material for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as they give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
-<p>Changes have been made. Like the original, they are also made available under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. So you are free to copy and redistribute this hacked up version for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as you also give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
-<p>The cover of Korman’s book features a lovely portrait of the philosopher Ruth Barcan Marcus, entitled “Converse Formula,” by the philosopher and artist <a href="https://www.reneebolinger.com/">Renée Jørgensen</a>. You can see the portrait on her <a href="https://www.reneebolinger.com/portraits.html">Philosophy Portraits page</a>. I (David Sanson) see no reason to think that permission to use this painting is included in the CC BY-NC license that covers the book. So it has been removed from this hacked up version.</p>
+<p>This is a remixed version of <span class="citation" data-cites="korman2022">@korman2022</span>. Korman’s original version is published through <a href="https://philarchive.org/rec/KORLFA">PhilPapers</a>, as a freely available PDF.</p>
+<p>It is published using <a href="https://quarto.org/">Quarto</a> and hosted on <a href="https://github.com/dsanson/learning-from-arguments-remix">Github</a>.</p>
+<p>The content of this remix is currently unstable. I am actively teaching from it, and making changes as needed to fit with my classroom goals. If you are interested in adopting this remix in your own classroom, I would recommend that you fork the project on Github and host it yourself, so that you can change it as needed to fit with your own classroom goals.</p>
+<p>The original book was published “open access” by the PhilPapers Foundation, under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. This license allows users to copy and redistribute the material for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as they give appropriate credit, provide a link to the license, and indicate if changes were made. That is what I am doing here.</p>
+<p>Changes have been made. Some of them are minor. Converting the book into Quarto’s markdown required several small formatting changes. I also took the opportunity to rework the section at the end of each chapter, adding links to the sources and resources recommended by Korman, and adding additional sources and resources of my own. Other changes are more ambitious. The chapter on skepticism has been divided into two chapters, as has the chapter on free will. I have added a section of very short chapters, entitled “Extra Topics.”</p>
+<p>This remix, like the original, is available under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. So you are free to copy and redistribute this remix version for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as you also give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
+<p>The cover of Korman’s book features a lovely portrait of the philosopher Ruth Barcan Marcus, entitled “Converse Formula,” by the philosopher and artist <a href="https://www.reneebolinger.com/">Renée Jørgensen</a>. You can see the portrait on her <a href="https://www.reneebolinger.com/portraits.html">Philosophy Portraits page</a>. I see no reason to think that permission to use this painting is included in the CC BY-NC license that covers the book. So it has been removed from this remix.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="media/by-nc.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="CC BY NC license badge" width="100"></p>
+<p><a href="media/by-nc.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="media/by-nc.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="CC BY NC license badge" width="100"></a></p>
 </figure>
 </div>
 
 
-<section id="bibliography--6b21fb791ac05170893860c248401cd24a59b732" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="bibliography--6b21fb791ac05170893860c248401cd24a59b732">References</h3>
-<div id="refs--6b21fb791ac05170893860c248401cd24a59b732" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-korman2022--6b21fb791ac05170893860c248401cd24a59b732" class="csl-entry" role="listitem">
-Korman, Daniel. 2022. <em>Learning from Arguments: An Introduction to Philosophy</em>. <a href="https://philarchive.org/rec/KORLFA">https://philarchive.org/rec/KORLFA</a>.
-</div>
-</div>
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -1099,8 +1074,40 @@ Korman, Daniel. 2022. <em>Learning from Arguments: An Introduction to Philosophy
   </div>
 </nav>
 </div> <!-- /content -->
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/index.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/index.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>
+</body></html>

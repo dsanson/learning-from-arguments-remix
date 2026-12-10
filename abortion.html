@@ -27,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -74,9 +55,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd767eeae809193642c1a10f1fdfa364.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,17 +86,6 @@ div.csl-indent {
   }
 }</script>
 <style>
-div.callout-example.callout {
-  border-left-color: purple;
-}
-div.callout-example.callout-style-default .callout-header {
-  background-color: rgb(from purple r g b / 13%);
-}
-div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
-  content: '💭';
-  background-image: none;
-}
 div.callout-argument.callout {
   border-left-color: yellow;
 }
@@ -125,6 +95,17 @@ div.callout-argument.callout-style-default .callout-header {
 div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
   content: '🥊';
+  background-image: none;
+}
+div.callout-example.callout {
+  border-left-color: purple;
+}
+div.callout-example.callout-style-default .callout-header {
+  background-color: rgb(from purple r g b / 13%);
+}
+div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
+  content: '💭';
   background-image: none;
 }
 </style>
@@ -505,10 +486,7 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
   <li><a href="#sec-making-exceptions" id="toc-sec-making-exceptions" class="nav-link" data-scroll-target="#sec-making-exceptions"><span class="header-section-number">8.11</span> Making Exceptions</a></li>
   <li><a href="#sec-making-laws" id="toc-sec-making-laws" class="nav-link" data-scroll-target="#sec-making-laws"><span class="header-section-number">8.12</span> Making Laws</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions"><span class="header-section-number">8.13</span> Reflection Questions</a></li>
-  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a>
-  <ul class="collapse">
-  <li><a href="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" id="toc-bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="nav-link" data-scroll-target="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</a></li>
-  </ul></li>
+  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/abortion.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -1171,22 +1149,22 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
 <p>I am still working on reorganizing this section.</p>
 </div>
 </div>
-<p>The Violinist argument and the critique of the Right to Life argument are drawn from <span class="citation" data-cites="thomson1971--74b2ecfa983dee78978473d5b1627d07adb62c0e">Thomson (<a href="#ref-thomson1971--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1971</a>)</span>. The FLO argument is drawn from <span class="citation" data-cites="marquis1989--74b2ecfa983dee78978473d5b1627d07adb62c0e">Marquis (<a href="#ref-marquis1989--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1989</a>)</span>, as are many of the criticisms of bad pro-life and pro-choice arguments discussed in sections <a href="#sec-bad-pro-choice-arguments" class="quarto-xref"><span>8.3</span></a> and <a href="#sec-bad-pro-life-arguments" class="quarto-xref"><span>8.4</span></a>.</p>
+<p>The Violinist argument and the critique of the Right to Life argument are drawn from <span class="citation" data-cites="thomson1971">@thomson1971</span>. The FLO argument is drawn from <span class="citation" data-cites="marquis1989">@marquis1989</span>, as are many of the criticisms of bad pro-life and pro-choice arguments discussed in sections <a href="#sec-bad-pro-choice-arguments" class="quarto-xref"><span>8.3</span></a> and <a href="#sec-bad-pro-life-arguments" class="quarto-xref"><span>8.4</span></a>.</p>
 <p>Here are several other articles on the topic, all of which are worth reading:</p>
 <ul>
-<li><span class="citation" data-cites="boonin2019--74b2ecfa983dee78978473d5b1627d07adb62c0e">Boonin (<a href="#ref-boonin2019--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2019</a>)</span></li>
-<li><span class="citation" data-cites="boonin2003--74b2ecfa983dee78978473d5b1627d07adb62c0e">Boonin (<a href="#ref-boonin2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2003</a>)</span></li>
-<li><span class="citation" data-cites="cudd1990--74b2ecfa983dee78978473d5b1627d07adb62c0e">Cudd (<a href="#ref-cudd1990--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1990</a>)</span></li>
-<li><span class="citation" data-cites="english1975--74b2ecfa983dee78978473d5b1627d07adb62c0e">English (<a href="#ref-english1975--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1975</a>)</span></li>
-<li><span class="citation" data-cites="callahan1986--74b2ecfa983dee78978473d5b1627d07adb62c0e">Callahan (<a href="#ref-callahan1986--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1986</a>)</span></li>
-<li><span class="citation" data-cites="harman1999--74b2ecfa983dee78978473d5b1627d07adb62c0e">Harman (<a href="#ref-harman1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1999</a>)</span></li>
-<li><span class="citation" data-cites="harman2003--74b2ecfa983dee78978473d5b1627d07adb62c0e">Harman (<a href="#ref-harman2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2003</a>)</span></li>
-<li><span class="citation" data-cites="harman2021--74b2ecfa983dee78978473d5b1627d07adb62c0e">Harman (<a href="#ref-harman2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2021</a>)</span></li>
-<li><span class="citation" data-cites="harris1986--74b2ecfa983dee78978473d5b1627d07adb62c0e">Harris (<a href="#ref-harris1986--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1986</a>)</span></li>
-<li><span class="citation" data-cites="little1999--74b2ecfa983dee78978473d5b1627d07adb62c0e">Little (<a href="#ref-little1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1999</a>)</span></li>
-<li><span class="citation" data-cites="norcross1990--74b2ecfa983dee78978473d5b1627d07adb62c0e">Norcross (<a href="#ref-norcross1990--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1990</a>)</span></li>
-<li><span class="citation" data-cites="tooley1972--74b2ecfa983dee78978473d5b1627d07adb62c0e">Tooley (<a href="#ref-tooley1972--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1972</a>)</span></li>
-<li><span class="citation" data-cites="warren1973--74b2ecfa983dee78978473d5b1627d07adb62c0e">Warren (<a href="#ref-warren1973--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1973</a>)</span></li>
+<li><span class="citation" data-cites="boonin2019">@boonin2019</span></li>
+<li><span class="citation" data-cites="boonin2003">@boonin2003</span></li>
+<li><span class="citation" data-cites="cudd1990">@cudd1990</span></li>
+<li><span class="citation" data-cites="english1975">@english1975</span></li>
+<li><span class="citation" data-cites="callahan1986">@callahan1986</span></li>
+<li><span class="citation" data-cites="harman1999">@harman1999</span></li>
+<li><span class="citation" data-cites="harman2003">@harman2003</span></li>
+<li><span class="citation" data-cites="harman2021">@harman2021</span></li>
+<li><span class="citation" data-cites="harris1986">@harris1986</span></li>
+<li><span class="citation" data-cites="little1999">@little1999</span></li>
+<li><span class="citation" data-cites="norcross1990">@norcross1990</span></li>
+<li><span class="citation" data-cites="tooley1972">@tooley1972</span></li>
+<li><span class="citation" data-cites="warren1973">@warren1973</span></li>
 </ul>
 <!--
 Boonin, David. 2019. *Beyond Roe: Why Abortion Should Be Legal-Even If
@@ -1238,56 +1216,6 @@ Warren, Mary Anne. 1973. "On the Moral and Legal Status of Abortion."
 -->
 
 
-<section id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</h3>
-<div id="refs--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-boonin2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Boonin, David. 2003. <em>A Defense of Abortion</em>. Cambridge University Press.
-</div>
-<div id="ref-boonin2019--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Boonin, David. 2019. <em>Beyond Roe: Why Abortion Should Be Legal--Even If the Fetus Is a Person</em>. Oxford University Press.
-</div>
-<div id="ref-callahan1986--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Callahan, Sydney. 1986. <span>“Abortion and the Sexual Agenda: <span>A</span> Case for Pro-Life Feminism.”</span> <em>Commonweal</em> 113 (April): 232–38.
-</div>
-<div id="ref-cudd1990--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Cudd, Ann E. 1990. <span>“Enforced <span>Pregnancy,</span> <span>Rape,</span> and the <span>Image</span> of <span>Woman</span>.”</span> <em>Philosophical Studies</em> 60 (1–2): 47–59. <a href="https://doi.org/10.1007/bf00370976">https://doi.org/10.1007/bf00370976</a>.
-</div>
-<div id="ref-english1975--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-English, Jane. 1975. <span>“Abortion and the <span>Concept</span> of a <span>Person</span>.”</span> <em>Canadian Journal of Philosophy</em> 5 (2): 233–43. <a href="https://www.jstor.org/stable/40230568">https://www.jstor.org/stable/40230568</a>.
-</div>
-<div id="ref-harman1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Harman, Elizabeth. 1999. <span>“Creation <span>Ethics:</span> <span>The</span> <span>Moral</span> <span>Status</span> of <span>Early</span> <span>Fetuses</span> and the <span>Ethics</span> of <span>Abortion</span>.”</span> <em>Philosophy and Public Affairs</em> 28 (4): 310–24. <a href="https://doi.org/10.1111/j.1088-4963.1999.00310.x">https://doi.org/10.1111/j.1088-4963.1999.00310.x</a>.
-</div>
-<div id="ref-harman2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Harman, Elizabeth. 2003. <span>“The <span>Potentiality</span> <span>Problem</span>.”</span> <em>Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition</em> 114 (1/2): 173–98. <a href="https://www.jstor.org/stable/4321378">https://www.jstor.org/stable/4321378</a>.
-</div>
-<div id="ref-harman2021--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Harman, Elizabeth. 2021. <span>“What <span>Amy</span> <span>Coney</span> <span>Barrett</span> Doesn’t Understand about Abortion.”</span> <em>New York Daily News</em>, December 9. <a href="https://www.nydailynews.com/2021/12/09/what-amy-coney-barrett-doesnt-understand-about-abortion/">https://www.nydailynews.com/2021/12/09/what-amy-coney-barrett-doesnt-understand-about-abortion/</a>.
-</div>
-<div id="ref-harris1986--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Harris, George W. 1986. <span>“Fathers and <span>Fetuses</span>.”</span> <em>Ethics</em> 96 (3): 594–603. <a href="https://www.jstor.org/stable/2381073">https://www.jstor.org/stable/2381073</a>.
-</div>
-<div id="ref-little1999--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Little, Margaret Olivia. 1999. <span>“Abortion, <span>Intimacy,</span> and the <span>Duty</span> to <span>Gestate</span>.”</span> <em>Ethical Theory and Moral Practice</em> 2 (3): 295–312. <a href="https://www.jstor.org/stable/27504096">https://www.jstor.org/stable/27504096</a>.
-</div>
-<div id="ref-marquis1989--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Marquis, Don. 1989. <span>“Why <span>Abortion</span> Is <span>Immoral</span>.”</span> <em>The Journal of Philosophy</em> 86 (4): 183–202. <a href="https://doi.org/10.2307/2026961">https://doi.org/10.2307/2026961</a>.
-</div>
-<div id="ref-norcross1990--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Norcross, Alastair. 1990. <span>“Killing, <span>Abortion,</span> and <span>Contraception:</span> <span>A</span> <span>Reply</span> to <span>Marquis</span>.”</span> <em>The Journal of Philosophy</em> 87 (5): 268–77. <a href="https://doi.org/10.2307/2026835">https://doi.org/10.2307/2026835</a>.
-</div>
-<div id="ref-thomson1971--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Thomson, Judith Jarvis. 1971. <span>“A Defense of Abortion.”</span> <em>Philosophy &amp; Public Affairs</em> 1 (1): 47–66. <a href="https://www.jstor.org/stable/2265091">https://www.jstor.org/stable/2265091</a>.
-</div>
-<div id="ref-tooley1972--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Tooley, Michael. 1972. <span>“Abortion and <span>Infanticide</span>.”</span> <em>Philosophy &amp; Public Affairs</em> 2 (1): 37–65. <a href="https://www.jstor.org/stable/2264919">https://www.jstor.org/stable/2264919</a>.
-</div>
-<div id="ref-warren1973--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Warren, Mary Anne. 1973. <span>“On the <span>Moral</span> and <span>Legal</span> <span>Status</span> of <span>Abortion</span>.”</span> <em>The Monist</em> 57 (1): 43–61. <a href="https://www.jstor.org/stable/27902294">https://www.jstor.org/stable/27902294</a>.
-</div>
-</div>
-</section>
 </section>
 
 </main> <!-- /main -->

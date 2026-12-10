@@ -27,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -74,9 +55,9 @@ div.csl-indent {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dd767eeae809193642c1a10f1fdfa364.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-8dcda30b90e07a5886ed329989a2a068.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -105,17 +86,6 @@ div.csl-indent {
   }
 }</script>
 <style>
-div.callout-argument.callout {
-  border-left-color: yellow;
-}
-div.callout-argument.callout-style-default .callout-header {
-  background-color: rgb(from yellow r g b / 13%);
-}
-div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
-  content: '🥊';
-  background-image: none;
-}
 div.callout-example.callout {
   border-left-color: purple;
 }
@@ -125,6 +95,17 @@ div.callout-example.callout-style-default .callout-header {
 div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
   content: '💭';
+  background-image: none;
+}
+div.callout-argument.callout {
+  border-left-color: yellow;
+}
+div.callout-argument.callout-style-default .callout-header {
+  background-color: rgb(from yellow r g b / 13%);
+}
+div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
+  content: '🥊';
   background-image: none;
 }
 </style>
@@ -542,10 +523,7 @@ window.Quarto = {
   <li><a href="#sec-combined-answers" id="toc-sec-combined-answers" class="nav-link" data-scroll-target="#sec-combined-answers"><span class="header-section-number">3.7</span> Combining the Psychological and Bodily Accounts</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">3.8</span> Conclusion</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
-  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a>
-  <ul class="collapse">
-  <li><a href="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" id="toc-bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="nav-link" data-scroll-target="#bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</a></li>
-  </ul></li>
+  <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/personal-identity.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -956,95 +934,21 @@ If <span class="math inline">\(A\)</span> is numerically the same as B, then at 
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
-<p>The debate over personal identity largely traces back to <span class="citation" data-cites="locke1975--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-locke1975--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref"><strong>locke1975--74b2ecfa983dee78978473d5b1627d07adb62c0e?</strong></a>)</span>, <a href="https://www.gutenberg.org/files/10615/10615-h/10615-h.htm#chap2.27">Book II, Chapter 27: “Of Identity and Diversity”</a>, which advances a psychological account of personal identity and presents a version of the Body Swap Argument as well as an argument against the Same Soul Account. See <span class="citation" data-cites="parfit1971a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Parfit (<a href="#ref-parfit1971a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1971</a>)</span> for a classic discussion of fission cases, and see <span class="citation" data-cites="demarest2016--74b2ecfa983dee78978473d5b1627d07adb62c0e">Demarest (<a href="#ref-demarest2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016</a>)</span> for an exploration of the “one person, two bodies” strategy.</p>
-<p>If you are looking for additional introductory material on the topic, <span class="citation" data-cites="crashcourse2016--74b2ecfa983dee78978473d5b1627d07adb62c0e"><em>Personal <span>Identity:</span> <span>Crash</span> <span>Course</span> <span>Philosophy</span> #19</em> (<a href="#ref-crashcourse2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016</a>)</span> is not a bad place to start:</p>
+<p>The debate over personal identity largely traces back to <span class="citation" data-cites="locke1975">@locke1975</span>, <a href="https://www.gutenberg.org/files/10615/10615-h/10615-h.htm#chap2.27">Book II, Chapter 27: “Of Identity and Diversity”</a>, which advances a psychological account of personal identity and presents a version of the Body Swap Argument as well as an argument against the Same Soul Account. See <span class="citation" data-cites="parfit1971a">@parfit1971a</span> for a classic discussion of fission cases, and see <span class="citation" data-cites="demarest2016">@demarest2016</span> for an exploration of the “one person, two bodies” strategy.</p>
+<p>If you are looking for additional introductory material on the topic, <span class="citation" data-cites="crashcourse2016">@crashcourse2016</span> is not a bad place to start:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/trqDnLNRuSc" title="Personal Identity" aria-label="Crashcourse Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>There is also <span class="citation" data-cites="vance2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">Vance (<a href="#ref-vance2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014</a>)</span> (<em>1000-Word Philosophy</em>).</p>
-<p><span class="citation" data-cites="kind2015--74b2ecfa983dee78978473d5b1627d07adb62c0e">Kind (<a href="#ref-kind2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2015</a>)</span> is a book-length introduction, of the sort that might be assigned for an undergraduate course on the topic. <span class="citation" data-cites="perry1978a--74b2ecfa983dee78978473d5b1627d07adb62c0e">Perry (<a href="#ref-perry1978a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1978</a>)</span> presents the basic issues in the form of a dialogue.</p>
-<p>There are several <em>Wireless Philosophy</em> videos on different aspects of the topic: <span class="citation" data-cites="camp2016--74b2ecfa983dee78978473d5b1627d07adb62c0e">Camp (<a href="#ref-camp2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016</a>)</span>, <span class="citation" data-cites="strohminger2015--74b2ecfa983dee78978473d5b1627d07adb62c0e">Strohminger and Nichols (<a href="#ref-strohminger2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2015</a>)</span>, and <span class="citation" data-cites="dellarocca2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">Della Rocca (<a href="#ref-dellarocca2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014a</a>)</span>, <span class="citation" data-cites="dellarocca2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-dellarocca2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014b</a>)</span>, <span class="citation" data-cites="dellarocca2014b--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-dellarocca2014b--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014c</a>)</span>.</p>
-<p>For a classic take-down of the “soul” view, see <span class="citation" data-cites="darrow1929--74b2ecfa983dee78978473d5b1627d07adb62c0e">Darrow (<a href="#ref-darrow1929--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1929</a>)</span> (yes, the same Darrow who defended John Thomas Scopes for teaching evolution in the Scopes “Monkey” Trial).</p>
-<p><span class="citation" data-cites="casati2008i--74b2ecfa983dee78978473d5b1627d07adb62c0e">Casati and Varzi (<a href="#ref-casati2008i--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2008a</a>)</span> and <span class="citation" data-cites="casati2008j--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-casati2008j--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2008b</a>)</span> are thought experiments presented in the form of short stories. <span class="citation" data-cites="dennett1978--74b2ecfa983dee78978473d5b1627d07adb62c0e">Dennett (<a href="#ref-dennett1978--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1978</a>)</span> is too.</p>
-<p>One popular idea not discussed above is the “narrative view of the self”. Broadly, this is the idea that a person constructs their own identity by integrating their experiences into a coherent narrative. An immediate objection to this view, as a solution to the problem of discussed above, is that it appears to be circular. <span class="citation" data-cites="schechtman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e">Schechtman (<a href="#ref-schechtman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2014</a>)</span> defends a version of this view, which she calls the “person-life view”—to be a person is to live a “person life,” a life with a distinctive structure. Camp’s <em>Wireless Philosophy</em> video offers an overview of the basic idea:</p>
+<p>There is also <span class="citation" data-cites="vance2014">@vance2014</span> (<em>1000-Word Philosophy</em>).</p>
+<p><span class="citation" data-cites="kind2015">@kind2015</span> is a book-length introduction, of the sort that might be assigned for an undergraduate course on the topic. <span class="citation" data-cites="perry1978a">@perry1978a</span> presents the basic issues in the form of a dialogue.</p>
+<p>There are several <em>Wireless Philosophy</em> videos on different aspects of the topic: <span class="citation" data-cites="camp2016">@camp2016</span>, <span class="citation" data-cites="strohminger2015">@strohminger2015</span>, and <span class="citation" data-cites="dellarocca2014">@dellarocca2014</span>, <span class="citation" data-cites="dellarocca2014a">@dellarocca2014a</span>, <span class="citation" data-cites="dellarocca2014b">@dellarocca2014b</span>.</p>
+<p>For a classic take-down of the “soul” view, see <span class="citation" data-cites="darrow1929">@darrow1929</span> (yes, the same Darrow who defended John Thomas Scopes for teaching evolution in the Scopes “Monkey” Trial).</p>
+<p><span class="citation" data-cites="casati2008i">@casati2008i</span> and <span class="citation" data-cites="casati2008j">@casati2008j</span> are thought experiments presented in the form of short stories. <span class="citation" data-cites="dennett1978">@dennett1978</span> is too.</p>
+<p>One popular idea not discussed above is the “narrative view of the self”. Broadly, this is the idea that a person constructs their own identity by integrating their experiences into a coherent narrative. An immediate objection to this view, as a solution to the problem of discussed above, is that it appears to be circular. <span class="citation" data-cites="schechtman2014">@schechtman2014</span> defends a version of this view, which she calls the “person-life view”—to be a person is to live a “person life,” a life with a distinctive structure. Camp’s <em>Wireless Philosophy</em> video offers an overview of the basic idea:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/lcIqoN9oRgo" title="Who Am I?" aria-label="Wireless Philosophy video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>For an exploration of the problem from the perspective of Buddhist philosophy, see <span class="citation" data-cites="siderits2003--74b2ecfa983dee78978473d5b1627d07adb62c0e">Siderits (<a href="#ref-siderits2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2003</a>)</span> and <a href="https://historyofphilosophy.net/podcast/india/origins/buddhism-gethin">this episode</a> from the <em>History of Philosophy without any Gaps</em> podcast.</p>
-<p>For discussion of traditional African conceptions of persons, see <span class="citation" data-cites="coetzee2003--74b2ecfa983dee78978473d5b1627d07adb62c0e">Coetzee and Roux (<a href="#ref-coetzee2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2003, 203–6</a>)</span> and <span class="citation" data-cites="gyekye1978--74b2ecfa983dee78978473d5b1627d07adb62c0e">Gyekye (<a href="#ref-gyekye1978--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1978</a>)</span> (reprinted as <span class="citation" data-cites="gyekye1984--74b2ecfa983dee78978473d5b1627d07adb62c0e">(<a href="#ref-gyekye1984--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">1984</a>)</span>),along with <a href="https://historyofphilosophy.net/podcast/africana/precolonial-africa/african-person">this episode</a> of the <em>History of Philosophy without any Gaps</em> podcast.</p>
-<p>For more on the philosophical significance of the case of dicephalic twins, see <span class="citation" data-cites="campbell2016--74b2ecfa983dee78978473d5b1627d07adb62c0e">Campbell and McMahan (<a href="#ref-campbell2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2016</a>)</span> and <span class="citation" data-cites="boyle2020--74b2ecfa983dee78978473d5b1627d07adb62c0e">Boyle (<a href="#ref-boyle2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2020</a>)</span>. <span class="citation" data-cites="pihlaja2007--74b2ecfa983dee78978473d5b1627d07adb62c0e"><em>The Twins Who Share a Body</em> (<a href="#ref-pihlaja2007--74b2ecfa983dee78978473d5b1627d07adb62c0e" role="doc-biblioref">2007</a>)</span> is a documentary on Abby and Brittany Hensel.</p>
+<p>For an exploration of the problem from the perspective of Buddhist philosophy, see <span class="citation" data-cites="siderits2003">@siderits2003</span> and <a href="https://historyofphilosophy.net/podcast/india/origins/buddhism-gethin">this episode</a> from the <em>History of Philosophy without any Gaps</em> podcast.</p>
+<p>For discussion of traditional African conceptions of persons, see <span class="citation" data-cites="coetzee2003">@coetzee2003 [p. 203--206]</span> and <span class="citation" data-cites="gyekye1978">@gyekye1978</span> (reprinted as <span class="citation" data-cites="gyekye1984">@gyekye1984</span>),along with <a href="https://historyofphilosophy.net/podcast/africana/precolonial-africa/african-person">this episode</a> of the <em>History of Philosophy without any Gaps</em> podcast.</p>
+<p>For more on the philosophical significance of the case of dicephalic twins, see <span class="citation" data-cites="campbell2016">@campbell2016</span> and <span class="citation" data-cites="boyle2020">@boyle2020</span>. <span class="citation" data-cites="pihlaja2007">@pihlaja2007</span> is a documentary on Abby and Brittany Hensel.</p>
 
 
-<section id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="bibliography--74b2ecfa983dee78978473d5b1627d07adb62c0e">References</h3>
-<div id="refs--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-boyle2020--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Boyle, Alexandria. 2020. <span>“Conjoined <span>Twinning</span> &amp; <span>Biological</span> <span>Individuation</span>.”</span> <em>Philosophical Studies</em> 177 (8): 2395–415. <a href="https://doi.org/10.1007/s11098-019-01316-x">https://doi.org/10.1007/s11098-019-01316-x</a>.
-</div>
-<div id="ref-camp2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Camp, Elisabeth. 2016. <em>Personal <span>Identity</span> <span>(The</span> <span>Narrative</span> <span>Self)</span></em>. <a href="https://www.wi-phi.com/videos/personal-identity-the-narrative-self/">https://www.wi-phi.com/videos/personal-identity-the-narrative-self/</a>.
-</div>
-<div id="ref-campbell2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Campbell, Tim, and Jeff McMahan. 2016. <span>“Animalism and the Varieties of Conjoined Twinning.”</span> In <em>Animalism: New Essays on Persons, Animals, and Identity</em>, edited by Stephan Blatti and Paul F. Snowdon. Oxford University Press USA - OSO. <a href="zotero://open-pdf/library/items/6ITX5YXB?page=238&amp;annotation=NQKLWJCD">zotero://open-pdf/library/items/6ITX5YXB?page=238&amp;annotation=NQKLWJCD</a>.
-</div>
-<div id="ref-casati2008i--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Casati, Roberto, and Achille C Varzi. 2008a. <span>“Partial Amnesia.”</span> In <em>Insurmountable Simplicities: Thirty-Nine Philosophical Conundrums</em>. Columbia University Press. <a href="zotero://open-pdf/library/items/3ZHFMHHP?page=26&amp;annotation=WIDMAK7F">zotero://open-pdf/library/items/3ZHFMHHP?page=26&amp;annotation=WIDMAK7F</a>.
-</div>
-<div id="ref-casati2008j--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Casati, Roberto, and Achille C Varzi. 2008b. <span>“Person Transplant.”</span> In <em>Insurmountable Simplicities: Thirty-Nine Philosophical Conundrums</em>. Columbia University Press. <a href="zotero://open-pdf/library/items/3ZHFMHHP?page=29&amp;annotation=5Z9Q6Q8G">zotero://open-pdf/library/items/3ZHFMHHP?page=29&amp;annotation=5Z9Q6Q8G</a>.
-</div>
-<div id="ref-coetzee2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Coetzee, P. H., and A. P. J. Roux, eds. 2003. <em>The <span>African</span> Philosophy Reader: A Text with Readings</em>. 2nd ed. Routledge.
-</div>
-<div id="ref-darrow1929--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Darrow, Clarence. 1929. <em>The Myth of the Soul</em>. Haldeman-Julius Publications. <a href="http://archive.org/details/mythofsoul1404darr">http://archive.org/details/mythofsoul1404darr</a>.
-</div>
-<div id="ref-dellarocca2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Della Rocca, Michael. 2014a. <em>Locke on <span>Personal</span> <span>Identity</span> <span>Part</span> 1</em>. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-1/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-1/</a>.
-</div>
-<div id="ref-dellarocca2014a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Della Rocca, Michael. 2014b. <em>Locke on <span>Personal</span> <span>Identity</span> <span>Part</span> 2</em>. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-2/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-2/</a>.
-</div>
-<div id="ref-dellarocca2014b--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Della Rocca, Michael. 2014c. <em>Locke on <span>Personal</span> <span>Identity</span> <span>Part</span> 3</em>. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-3/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-3/</a>.
-</div>
-<div id="ref-demarest2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Demarest, Heather. 2016. <span>“Fission <span>May</span> <span>Kill</span> <span>You</span> <span>(But</span> <span>Not</span> for the <span>Reasons</span> <span>You</span> <span>Thought)</span>.”</span> <em>Philosophy and Phenomenological Research</em> 93 (3): 565–82. <a href="https://doi.org/10.1111/phpr.12192">https://doi.org/10.1111/phpr.12192</a>.
-</div>
-<div id="ref-dennett1978--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Dennett, Daniel C. 1978. <span>“Where <span>Am</span> <span>I?</span>”</span> In <em>Brainstorms</em>. MIT Press.
-</div>
-<div id="ref-gyekye1978--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Gyekye, Kwame. 1978. <span>“The <span>Akan</span> Concept of a Person.”</span> <em>International Philosophical Quarterly</em> 18 (3): 277–87. <a href="https://doi.org/10.5840/ipq197818329">https://doi.org/10.5840/ipq197818329</a>.
-</div>
-<div id="ref-gyekye1984--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Gyekye, Kwame. 1984. <span>“Akan <span>Concept</span> of a <span>Person</span>.”</span> In <em>African Philosophy: An Introduction</em>, 3rd ed., edited by Richard A. Wright. University Press of America.
-</div>
-<div id="ref-kind2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Kind, Amy. 2015. <em>Persons and <span>Personal</span> <span>Identity</span></em>. Polity.
-</div>
-<div id="ref-parfit1971a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Parfit, Derek. 1971. <span>“Personal Identity.”</span> <em>Philosophical Review</em> 80 (January): 3–27. <a href="https://doi.org/10.2307/2184309">https://doi.org/10.2307/2184309</a>.
-</div>
-<div id="ref-perry1978a--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Perry, John R. 1978. <em>A Dialogue on Personal Identity and Immortality</em>. Hackett.
-</div>
-<div id="ref-crashcourse2016--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-<em>Personal <span>Identity:</span> <span>Crash</span> <span>Course</span> <span>Philosophy</span> #19</em>. 2016. <a href="https://www.youtube.com/watch?v=trqDnLNRuSc">https://www.youtube.com/watch?v=trqDnLNRuSc</a>.
-</div>
-<div id="ref-schechtman2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Schechtman, Marya. 2014. <em>Staying Alive: Personal Identity, Practical Concerns, and the Unity of a Life</em>. Oxford University Press.
-</div>
-<div id="ref-siderits2003--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Siderits, Mark. 2003. <em>Personal Identity and <span>Buddhist</span> Philosophy: Empty Persons</em>. Ashgate.
-</div>
-<div id="ref-strohminger2015--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Strohminger, Nina, and Shaun Nichols. 2015. <em>Personal <span>Identity</span> <span>(The</span> <span>Essential</span> <span>Moral</span> <span>Self)</span></em>. <a href="https://www.wi-phi.com/videos/personal-identity-the-essential-moral-self/">https://www.wi-phi.com/videos/personal-identity-the-essential-moral-self/</a>.
-</div>
-<div id="ref-pihlaja2007--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-<em>The Twins Who Share a Body</em>. 2007. Figure 8 Films, True North Productions. <a href="https://youtu.be/K57IcN9DWXo">https://youtu.be/K57IcN9DWXo</a>.
-</div>
-<div id="ref-vance2014--74b2ecfa983dee78978473d5b1627d07adb62c0e" class="csl-entry" role="listitem">
-Vance, Chad. 2014. <span>“Personal Identity: How We Exist over Time.”</span> <em>1000-Word Philosophy</em>, February 10. <a href="https://1000wordphilosophy.com/2014/02/10/personal-identity/">https://1000wordphilosophy.com/2014/02/10/personal-identity/</a>.
-</div>
-</div>
-</section>
 </section>
 
 </main> <!-- /main -->
