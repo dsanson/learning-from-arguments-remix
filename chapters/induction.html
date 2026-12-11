@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 
-<title>Appendix A — Logic – Learning from Arguments</title>
+<title>7&nbsp; Nobody Knows What’s Next – Learning from Arguments</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,37 +27,56 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./writing.html" rel="next">
-<link href="./utilitarianism.html" rel="prev">
-<link href="./media/favicon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/quarto-axe/axe.min.js"></script>
-<script src="site_libs/quarto-axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/skepticism.html" rel="next">
+<link href="../chapters/freedom-desire.html" rel="prev">
+<link href="../media/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-axe/axe.min.js"></script>
+<script src="../site_libs/quarto-axe/axe-check.js" type="module"></script>
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9685c81a013e1e5718ae049b1100eead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -86,17 +105,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>
-div.callout-argument.callout {
-  border-left-color: yellow;
-}
-div.callout-argument.callout-style-default .callout-header {
-  background-color: rgb(from yellow r g b / 13%);
-}
-div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
-  content: '🥊';
-  background-image: none;
-}
 div.callout-example.callout {
   border-left-color: purple;
 }
@@ -108,14 +116,25 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   content: '💭';
   background-image: none;
 }
+div.callout-argument.callout {
+  border-left-color: yellow;
+}
+div.callout-argument.callout-style-default .callout-header {
+  background-color: rgb(from yellow r g b / 13%);
+}
+div.callout-argument .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-argument.callout-style-default .callout-icon::before, div.callout-argument.callout-titled .callout-icon::before {
+  content: '🥊';
+  background-image: none;
+}
 </style>
 
 
-<meta property="og:title" content="Appendix A — Logic – Learning from Arguments">
-<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta property="og:title" content="7&nbsp; Nobody Knows What’s Next – Learning from Arguments">
+<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta property="og:site_name" content="Learning from Arguments">
-<meta name="twitter:title" content="Appendix A — Logic – Learning from Arguments">
-<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="twitter:title" content="7&nbsp; Nobody Knows What’s Next – Learning from Arguments">
+<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -308,7 +327,7 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./logic.html">Appendices</a></li><li class="breadcrumb-item"><a href="./logic.html"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/induction.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -323,9 +342,26 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Learning from Arguments</a> 
-        <div class="sidebar-tools-main">
+      <a href="../">Learning from Arguments</a> 
+        <div class="sidebar-tools-main tools-wide">
     <a href="https://github.com/dsanson/learning-from-arguments-remix" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
     </div>
@@ -337,6 +373,12 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -345,19 +387,13 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">About</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./preface-students.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-students.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Students</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./preface-instructors.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-instructors.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Instructors</span></a>
   </div>
 </li>
@@ -371,68 +407,80 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./introduction.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/introduction.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./evil.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/evil.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./wager.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/wager.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./personal-identity.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/personal-identity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./death.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/death.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./no-freedom.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/freedom-determinism.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./skepticism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
+  <a href="../chapters/freedom-desire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./coercion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
+  <a href="../chapters/induction.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./abortion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  <a href="../chapters/skepticism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./eating-animals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  <a href="../chapters/coercion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./utilitarianism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
+  <a href="../chapters/abortion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/eating-animals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/utilitarianism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
   </div>
 </li>
       </ul>
@@ -445,19 +493,19 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./logic.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/logic.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./writing.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./arguments.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/arguments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Arguments</span></span></a>
   </div>
 </li>
@@ -473,26 +521,24 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#valid-arguments" id="toc-valid-arguments" class="nav-link active" data-scroll-target="#valid-arguments"><span class="header-section-number">A.1</span> Valid Arguments</a></li>
-  <li><a href="#how-to-check-for-validity" id="toc-how-to-check-for-validity" class="nav-link" data-scroll-target="#how-to-check-for-validity"><span class="header-section-number">A.2</span> How to Check for Validity</a>
-  <ul class="collapse">
-  <li><a href="#modus-ponens" id="toc-modus-ponens" class="nav-link" data-scroll-target="#modus-ponens"><span class="header-section-number">A.2.1</span> Modus Ponens</a></li>
-  <li><a href="#modus-tollens" id="toc-modus-tollens" class="nav-link" data-scroll-target="#modus-tollens"><span class="header-section-number">A.2.2</span> Modus Tollens</a></li>
-  <li><a href="#chained-conditionals" id="toc-chained-conditionals" class="nav-link" data-scroll-target="#chained-conditionals"><span class="header-section-number">A.2.3</span> Chained Conditionals</a></li>
-  <li><a href="#universal-instantiation" id="toc-universal-instantiation" class="nav-link" data-scroll-target="#universal-instantiation"><span class="header-section-number">A.2.4</span> Universal Instantiation</a></li>
-  </ul></li>
-  <li><a href="#challenging-modus-ponens-and-modus-tollens" id="toc-challenging-modus-ponens-and-modus-tollens" class="nav-link" data-scroll-target="#challenging-modus-ponens-and-modus-tollens"><span class="header-section-number">A.3</span> Challenging Modus Ponens and Modus Tollens</a></li>
+  <li><a href="#sec-future" id="toc-sec-future" class="nav-link active" data-scroll-target="#sec-future"><span class="header-section-number">7.1</span> Observation, Induction, and the Future</a></li>
+  <li><a href="#sec-knowing-future" id="toc-sec-knowing-future" class="nav-link" data-scroll-target="#sec-knowing-future"><span class="header-section-number">7.2</span> What It Takes to Know the Future</a></li>
+  <li><a href="#sec-why-flp" id="toc-sec-why-flp" class="nav-link" data-scroll-target="#sec-why-flp"><span class="header-section-number">7.3</span> Why Believe the Future Will Be Like the Past?</a></li>
+  <li><a href="#sec-inductive-arg-for-flp" id="toc-sec-inductive-arg-for-flp" class="nav-link" data-scroll-target="#sec-inductive-arg-for-flp"><span class="header-section-number">7.4</span> No Inductive Argument for FLP</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">7.5</span> Conclusion</a></li>
+  <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
   <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
+  <li><a href="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" id="toc-bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="nav-link" data-scroll-target="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/logic.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/induction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./logic.html">Appendices</a></li><li class="breadcrumb-item"><a href="./logic.html"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/induction.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-logic" class="quarto-section-identifier">Appendix A — Logic</span></h1>
+<h1 class="title"><span id="sec-induction" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></h1>
 </div>
 
 
@@ -509,474 +555,212 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 </header>
 
 
-<p>Throughout this book, I present arguments, defend their premises, and then claim that the conclusions of those arguments <em>follow from</em> the premises. In this appendix, I’ll explain what it means for a conclusion to follow from some premises and how you can tell when a conclusion follows from some premises. In section 1, I introduce the notion of a <em>valid</em> argument, that is, an argument whose conclusion follows from its premises. Then, in section 2, I identify four types of valid arguments. Finally, in section 3—because nothing is sacred in philosophy—I show how even claims about which types of arguments are valid can be called into question.</p>
-<section id="valid-arguments" class="level2">
-<h2 class="anchored" data-anchor-id="valid-arguments"><span class="header-section-number">A.1</span> Valid Arguments</h2>
-<p>Suppose you and I have gotten our hands on a live chicken. I want to keep it as a pet, and I’ve already even given it a name: ‘Camilla’. You want to slaughter it and eat it. I’m trying to convince you that we shouldn’t eat Camilla, and I give you the following two arguments:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
+<div class="authorial-intent">
+<p><em>Views and arguments advanced in this chapter are not necessarily endorsed by the author of the textbook, nor are they original to the author, nor are they meant to be consistent with arguments advanced in other chapters. Different chapters represent different philosophical perspectives.</em></p>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Cuteness Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">CA1.</span> Camilla is cute.</li>
-<li><span class="li-label">CA2.</span> It’s wrong to eat cute things.</li>
-<li><span class="li-label">CA3.</span> So, it’s wrong to eat Camilla.</li>
-</ul>
-</div>
-</div>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Feathers Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">FA1.</span> Camilla has feathers.</li>
-<li><span class="li-label">FA2.</span> Feathers are soft.</li>
-<li><span class="li-label">FA3.</span> So, it’s wrong to eat Camilla.</li>
-</ul>
-</div>
-</div>
-<p>You probably aren’t convinced by either argument. Why not?</p>
-<p>It’s easy to say what goes wrong with the Cuteness Argument. You might say the first premise is false, because chickens are ugly. Or you might deny the second premise, saying that just because something is cute doesn’t mean it’s wrong to eat it. Or maybe you’ll deny both. Either way, the problem with the argument is that its premises aren’t true.</p>
-<p>But what about the Feathers Argument? You probably don’t find it any more convincing than the Cuteness Argument. But both of its premises are true. So, what <em>is</em> the problem with the Feathers Argument? The problem is that the conclusion doesn’t <em>follow</em> from the premises. Or, as philosophers like to say, the argument is not valid.</p>
-<p>A <em>valid</em> argument is an argument whose conclusion is a <em>logical consequence</em> of its premises. When an argument is valid, the premises guarantee the truth of the conclusion; it’s impossible for the premises to be true without the conclusion being true. You would be contradicting yourself if you accepted all the premises but denied the conclusion.</p>
-<div id="thesis-validity" class="thesis">
+<p>You probably think you know all sorts of things about the future based on past observations: that the weather will be colder come winter, just as it has been in the past; that the sun will rise tomorrow, just as it has in the past; that the emeralds we mine this year will be green, just like the emeralds we have mined in the past. I will argue that you don’t know any of these things. That is, I will argue that you cannot know anything about how the future will go based upon what you have observed in the past.</p>
+<section id="sec-future" class="level2">
+<h2 class="anchored" data-anchor-id="sec-future"><span class="header-section-number">7.1</span> Observation, Induction, and the Future</h2>
+<p>There are two ways we can know things about the world. The first way is by <em>direct observation</em>. This is just what it sounds like: using your sense organs to obtain information that’s immediately available to you. That is how you know that you’re holding a book (or a laptop) in your hands right now, that you’re wearing a bracelet, that the room smells like grandma for some reason, and so on.</p>
+<p>But not everything we take ourselves to know about the world can be known on the basis of direct observation. Here’s an example. You wake up in the morning, look out the window, and see that everything is wet: the trees are dripping, the lawn is soaked, there are puddles in the street, and so on. You conclude that it rained overnight. But you didn’t directly observe it raining. Rather, you <em>infer</em> that it rained from things that you’ve directly observed in the past. In the past, you’ve observed this sort of watery result being caused by rain falling from the sky. So, you infer that that’s how it happened this time.</p>
+<p>This sort of reasoning is called <em>induction</em>: reasoning from the fact that certain things you’ve directly observed are always or usually a certain way to the conclusion that certain things you haven’t directly observed are that way too. Inductive reasoning isn’t foolproof. It’s possible that a plane dropped all that water to put out a fire, and that’s why everything is soaked. But the mere fact that induction can sometimes lead us astray doesn’t (by itself) show that it’s irrational to rely on it.</p>
+<p>Your beliefs about how the world will be in the future are also based on induction. Why do you expect the sun to set in the west tomorrow? Because you have directly observed the sun set <em>in the past</em>, and every time, it set in the west. So you infer that it will do the same tomorrow.</p>
+<p>Or maybe you’re some kind of nerd, and your belief is based on some calculations using the laws of planetary motion. But why do assume that those laws of planetary motion will still be in effect tomorrow? Because they’ve always been in effect in the past.</p>
+<p>Now that we have a handle on what induction is, let’s get to the argument. The argument is going to turn on the status of a certain principle, which I’ll call the <em>Future Like Past</em> principle, or FLP for short:</p>
+<div id="thesis-FLP" class="thesis">
 <dl>
-<dt>Validity</dt>
+<dt>Future Like Past (FLP)</dt>
 <dd>
-An argument is <strong>valid</strong> just in case the premises guarantee the truth of the conclusion: it’s impossible for the premises to be true without the conclusion being true.
+Future states of the world will be like past states of the world.
 </dd>
 </dl>
 </div>
-<p>The problem with the Feathers Argument is that it’s invalid: it doesn’t follow from Camilla’s having feathers and feathers’ being soft that it’s wrong to eat her. There’s no contradiction in accepting the premises of that argument while denying its conclusion. The Cuteness Argument, by contrast, is valid: the claim that it’s wrong to eat Camilla <em>is</em> a logical consequence of the claim that Camilla is cute and the claim that it’s wrong to eat cute things. Anyone who accepts the premises of the Cuteness Argument is logically required to accept the conclusion as well, on pain of contradicting themselves.</p>
-<p>You might be surprised that I just called the Cuteness Argument ‘valid’. But look again at my definition of ‘valid’. That definition doesn’t require the premises of a valid argument to be true, or even plausible. All that’s required is that <em>if</em> the premises are true, then the conclusion is guaranteed to be true as well. An argument can be valid and still be a pretty bad argument, like the Cuteness Argument, because its premises are implausible. (Philosophers have a different word for arguments that are valid <em>and</em> all of whose premises are true. We call them <em>sound</em> arguments.) Also, as defined above, validity can only ever be a feature of <em>arguments</em>. So, at least in philosophical discussions, it’s best to avoid calling premises or points ‘valid’. Only arguments should be described as valid or invalid.</p>
-<p>One more word of warning: don’t confuse <em>following</em> and <em>following from</em>. To see what I have in mind, consider this argument from <a href="death.html" class="quarto-xref"><span>Chapter 4</span></a>:</p>
+<p>The argument, in short, is that we can’t know anything about the future because we’re not justified in believing FLP, that is, we have no good reason to believe that FLP is true.</p>
+<p>Using your belief that the sun will set in the west tomorrow as an illustration, the argument runs as follows:</p>
 <div class="callout callout-style-simple callout-argument no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Against Fearing Death
+<span class="screen-reader-only">Argument</span>Against Knowing the Future
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><span class="li-label">FD1.</span> You cease to be conscious when you die.</li>
-<li><span class="li-label">FD2.</span> If you cease to be conscious when you die, then being dead isn’t bad for you.</li>
-<li><span class="li-label">FD3.</span> So, being dead isn’t bad for you.</li>
-<li><span class="li-label">FD4.</span> If being dead isn’t bad for you, then you shouldn’t fear death.</li>
-<li><span class="li-label">FD5.</span> So, you shouldn’t fear death.</li>
+<li><span class="li-label">KF1.</span> If you are not justified in believing that FLP is true, then your belief that the sun will set in the west tomorrow is unjustified.</li>
+<li><span class="li-label">KF2.</span> You are not justified in believing that FLP is true.</li>
+<li><span class="li-label">KF3.</span> So, your belief that the sun will set in the west tomorrow is unjustified.</li>
+<li><span class="li-label">KF4.</span> If your belief that the sun will set in the west tomorrow is unjustified, then you don’t know that the sun will set in the west tomorrow.</li>
+<li><span class="li-label">KF5.</span> So, you don’t know that the sun will set in the west tomorrow.</li>
 </ul>
 </div>
 </div>
-<p>It’s true that FD2 follows FD1. That is, it comes immediately after FD1. But FD2 does not follow <em>from</em> FD1. To say that it follows from FD1 is to say that there’s a valid argument whose conclusion is FD2 and whose only premise is FD1. That, in turn, implies that you would be contradicting yourself if you accepted FD1 while at the same time denying FD2. But notice that this isn’t at all contradictory. You can agree that you cease to be conscious when you die (FD1), and yet reject FD2 on the grounds that you don’t have to be consciously aware of bad things in order for them to be bad for you. What <em>is</em> true is that FD3 follows from FD1 and FD2. But FD2 doesn’t itself follow from FD1.</p>
+<p>I’ll explain the rationale behind KF1 and KF2 in the following two sections. (Though you may find it worthwhile to pause for a moment right now and ask yourself: what reason <em>do</em> you have for believing FLP?) As for KF4, the idea is that <em>being justified</em> in believing something—having good reason for believing it—is a bare minimum requirement for counting as knowing it. For instance, if you think that there are sparrows in Australia, but this is just a guess and you don’t actually have any evidence that there are, then you obviously don’t <em>know</em> that there are sparrows in Australia, even if you happen to have guessed right.</p>
 </section>
-<section id="how-to-check-for-validity" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-check-for-validity"><span class="header-section-number">A.2</span> How to Check for Validity</h2>
-<p>Many of the arguments in this book have conclusions you won’t like. If the arguments were invalid then, as with the Feathers Argument, you could just reject the conclusion without having to find a premise to reject. But since the arguments <em>are</em> all valid—I made sure of it!—rejecting the conclusion of any one of them always requires finding some premise to deny.</p>
-<p>But what did I <em>do</em> to ensure that the arguments were all valid? How can you tell if an argument is valid? One way is to eyeball it: look at the premises, and check whether it seems like the conclusion follows from them. But we can do better than that. We can identify certain recurring forms or patterns whose presence guarantees that an argument is valid, regardless of what the argument is about. Accordingly, another way to check for validity is to see if the argument has one of these forms. If it does, then it’s valid. I’ll give four examples.</p>
-<section id="modus-ponens" class="level3">
-<h3 class="anchored" data-anchor-id="modus-ponens"><span class="header-section-number">A.2.1</span> Modus Ponens</h3>
-<p>To see what I have in mind by a “form” of argument, compare these two arguments:</p>
+<section id="sec-knowing-future" class="level2">
+<h2 class="anchored" data-anchor-id="sec-knowing-future"><span class="header-section-number">7.2</span> What It Takes to Know the Future</h2>
+<p>Premise KF1 says that your belief that the sun will rise tomorrow is justified <em>only if</em> you have good reason to think that that FLP is true. Here’s the argument for that premise:</p>
 <div class="callout callout-style-simple callout-argument no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Drinking Age Argument
+<span class="screen-reader-only">Argument</span>The Faulty Foundation Argument
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><span class="li-label">DK1.</span> Kristina is twenty years old.</li>
-<li><span class="li-label">DK2.</span> If Kristina is twenty years old, then Kristina is not allowed to buy alcohol in the US.</li>
-<li><span class="li-label">DK3.</span> So, Kristina is not allowed to buy alcohol in the US.</li>
+<li><span class="li-label">FF1.</span> Your belief that the sun will set in the west tomorrow is based on FLP.</li>
+<li><span class="li-label">FF2.</span> If a belief is based on something that you aren’t justified in believing, then that belief itself is unjustified.</li>
+<li><span class="li-label">KF1.</span> So, if you are not justified in believing that FLP is true, then your belief that the sun will set in the west tomorrow is unjustified.</li>
 </ul>
 </div>
 </div>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Moral Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">MA1.</span> There are objective moral values.</li>
-<li><span class="li-label">MA2.</span> If there are objective moral values, then God exists.</li>
-<li><span class="li-label">MA3.</span> So, God exists.</li>
-</ul>
-</div>
-</div>
-<p>In some ways, the arguments are pretty different: one is about Kristina and drinking, the other is about God and morality. But there’s also something they have in common, something structural.</p>
-<p>To see what they have in common, let’s recall some vocabulary that we learned in <a href="introduction.html#sec-premises-and-conditionals" class="quarto-xref"><span>Section 3</span></a> of the Introduction. Claims of the form ‘if… then…’, like DK2 and MA2, are called <em>conditionals</em>. The bit that comes between the ‘if’ and the ‘then’ is the <em>antecedent</em> of the conditional, and the bit that comes after the ‘then’ is the <em>consequent</em> of the conditional.</p>
-<p>What the Drinking Age Argument and the Moral Argument have in common is that each contains one premise that’s a conditional, another premise that’s the same as the antecedent of that conditional, and a conclusion that’s the same as the consequent of that conditional. In other words, they both have the following form:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Modus Ponens
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li>If P, then Q.</li>
-<li><span class="blah"></span>P.</li>
-<li>So, Q.</li>
-</ul>
-</div>
-</div>
-<p>Arguments with this form are called <em>modus ponens</em> arguments. (‘Modus ponens’ is Latin for <em>method of affirming</em>: you reach the conclusion by taking a conditional premise and combining it with a premise that affirms its antecedent.) Every modus ponens argument is a valid argument.</p>
-<p>Here are two things to note about modus ponens arguments. First, it doesn’t matter whether the conditional premise comes first or second. For example, this is also a modus ponens argument:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Rearranged Drinking Age Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">RD1.</span> If Kristina is twenty years old, then Kristina is not allowed to buy alcohol in the US.</li>
-<li><span class="li-label">RD2.</span> Kristina is twenty years old.</li>
-<li><span class="li-label">RD3.</span> So, Kristina is not allowed to buy alcohol in the US.</li>
-</ul>
-</div>
-</div>
-<p>That said, you do have to “mind your Ps and Qs” and how they’re distributed in the argument. This, for instance, is <em>not</em> a modus ponens argument:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Mangled Drinking Age Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">MD1.</span> Jean Blanc is not allowed to buy alcohol in the US.</li>
-<li><span class="li-label">MD2.</span> If Jean Blanc is twenty years old, then Jean Blanc is not allowed to buy alcohol in the US.</li>
-<li><span class="li-label">MD3.</span> So, Jean Blanc is twenty years old.</li>
-</ul>
-</div>
-</div>
-<p>This one doesn’t have the form “P, if P then Q, so Q” but rather “P, if Q then P, so Q.” This other argument form is called ‘affirming the consequent’, and is clearly invalid. Think about it. You can consistently accept MD1 and MD2 while denying MD3, for instance if you thought Jean Blanc was 18 years old. (You’d still accept MD2, that <em>if</em> he’s twenty, he’s still not allowed to buy alcohol.) By contrast, you can’t consistently accept RD1 and RD2 while denying RD3. That’s because the argument for RD3 is valid, whereas the argument for MD3 is invalid.</p>
-</section>
-<section id="modus-tollens" class="level3">
-<h3 class="anchored" data-anchor-id="modus-tollens"><span class="header-section-number">A.2.2</span> Modus Tollens</h3>
-<p>Another form that guarantees the validity of an argument is what’s called <em>modus tollens</em>, Latin for <em>method of denying</em>. A modus tollens argument is an argument with one premise that’s a conditional, another premise that’s a denial of the consequent of that conditional, and whose conclusion is the denial of the conditional’s antecedent. Using the ‘~’ symbol to symbolize denial, we can display the form of modus tollens arguments as follows:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Modus Tollens
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li>If P then Q.</li>
-<li>~Q.</li>
-<li>So, ~P.</li>
-</ul>
-</div>
-</div>
-<p>Here are some examples of modus tollens arguments:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Whales Aren’t Fish
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">WF1.</span> If whales are fish, then whales use gills to breathe.</li>
-<li><span class="li-label">WF2.</span> Whales don’t use gills to breathe.</li>
-<li><span class="li-label">WF3.</span> So whales aren’t fish.</li>
-</ul>
-</div>
-</div>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Flipped Moral Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">FM1.</span> If God does not exist, then there are no objective moral values.</li>
-<li><span class="li-label">FM2.</span> There are objective moral values.</li>
-<li><span class="li-label">FM3.</span> So, God exists.</li>
-</ul>
-</div>
-</div>
-<p>Again, the arguments are about entirely different topics but share a common structure. Also, as with modus ponens arguments, the order of the premises doesn’t matter: it would still be a modus tollens argument if WF2 came first and WF1 came second. But the order within the premises does matter. You’ve got to have the denial of the conditional’s consequent as a premise and a denial of its antecedent as the conclusion, not vice versa.</p>
-<p>One other thing to notice here is that the same basic line of thought can be presented either as a modus ponens or as a modus tollens argument. The Moral Argument (from section 2.1) and the Flipped Moral Argument (just above) are really just two ways of packaging one and the same idea: that God must exist because objective morality presupposes the existence of God.</p>
-<p>With these two types of valid arguments in hand, one can also construct more complicated arguments that involve both. For instance:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Foreknowledge Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">FK1.</span> God knew before you were born that you were going to read this book.</li>
-<li><span class="li-label">FK2.</span> If God knew before you were born that you were going to read this book, then you couldn’t have chosen not to read this book.</li>
-<li><span class="li-label">FK3.</span> So, you couldn’t have chosen not to read this book.</li>
-<li><span class="li-label">FK4.</span> If you freely choose to read this book, then you could have chosen not to read this book.</li>
-<li><span class="li-label">FK5.</span> So, you didn’t freely choose to read this book.</li>
-</ul>
-</div>
-</div>
-<p>This argument combines a modus ponens argument and a modus tollens argument. The subconclusion FK3 follows, by modus ponens, from FK1 and FK2. And the conclusion FK5 follows, by modus tollens, from FK3 and FK4. Looking back at the Against Fearing Death argument in section 1, you can see that that argument combines two instances of modus ponens: a modus ponens argument from FD1 and FD2 to FD3, and another modus ponens argument from FD3 and FD4 to FD5.</p>
-</section>
-<section id="chained-conditionals" class="level3">
-<h3 class="anchored" data-anchor-id="chained-conditionals"><span class="header-section-number">A.2.3</span> Chained Conditionals</h3>
-<p>Here is a third type of valid argument, which I’ll call a <em>chained conditional</em>, since the conclusion chains together the antecedent of one conditional premise with the consequent of another conditional premise.</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Chained Conditional
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li>If P then Q.</li>
-<li>If Q then R.</li>
-<li>So, if P then R.</li>
-</ul>
-</div>
-</div>
-<p>This form of argument is especially useful when you want to argue for a conditional claim, that is, when you want to give an argument that has a whole conditional as its conclusion.</p>
-<p>Here are two examples of arguments with this form:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Against Fearing Non-Existence
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">FN1.</span> If you stop existing when you die, then being dead is not bad for you.</li>
-<li><span class="li-label">FN2.</span> If being dead is not bad for you, then you shouldn’t fear death.</li>
-<li><span class="li-label">FN3.</span> So, if you stop existing when you die, then you shouldn’t fear death.</li>
-</ul>
-</div>
-</div>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Right to the Womb Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">RW1.</span> If the embryo has a right to life, then the embryo has a right to use the mother’s womb.</li>
-<li><span class="li-label">RW2.</span> If the embryo has a right to use the mother’s womb, then abortion is immoral.</li>
-<li><span class="li-label">RW3.</span> So, if the embryo has a right to life, then abortion is immoral.</li>
-</ul>
-</div>
-</div>
-</section>
-<section id="universal-instantiation" class="level3">
-<h3 class="anchored" data-anchor-id="universal-instantiation"><span class="header-section-number">A.2.4</span> Universal Instantiation</h3>
-<p>I’ll mention one more form that a valid argument can have. This one is called <em>universal instantiation</em>, since it involves a “universal” premise claiming that everything belonging to one category also belongs to some second category. Together with an additional premise that one or more particular things belong to the first category, what follows is that those particular things also belong to the second category. Here it is schematically:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>Universal Instantiation
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li>All Fs are Gs.</li>
-<li>o is F.</li>
-<li>So, o is G</li>
-</ul>
-</div>
-</div>
-<p>To get a valid argument of this form, you plug in some category for ‘F’, some second category for ‘G’, and a person or object for ‘o’. (This makes it unlike the previous three types of valid arguments, where you plug in whole sentences for the variables ‘P’, ‘Q’, and ‘R’.)</p>
-<p>Here’s an example of an argument by universal instantiation:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Philosophical Genius Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">PG1.</span> All philosophers are geniuses.</li>
-<li><span class="li-label">PG2.</span> Korman is a philosopher.</li>
-<li><span class="li-label">PG3.</span> So, Korman is a genius.</li>
-</ul>
-</div>
-</div>
-<p>The argument is valid, and what makes the argument valid is not the truth or the plausibility of the premises, but rather that the conclusion is a logical consequence of the premises. If you affirm the premises and yet deny the conclusion, you’ve contradicted yourself.</p>
-<p>Universal instantiation arguments don’t always wear their form right on their sleeve. Take the Cuteness Argument:</p>
-<p>TODO: repeated argument</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Cuteness Argument
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">CA1.</span> Camilla is cute.</li>
-<li><span class="li-label">CA2.</span> It’s wrong to eat cute things.</li>
-<li><span class="li-label">CA3.</span> So, it’s wrong to eat Camilla.</li>
-</ul>
-</div>
-</div>
-<p>Superficially, this doesn’t match the form of a universal instantiation argument, specified above. But with just a bit of rewording and rearranging, we can see that it’s a universal instantiation in disguise:</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Cuteness Argument Reworded
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">CA2*.</span> All cute things are things that are wrong to eat.</li>
-<li><span class="li-label">CA1*.</span> Camilla is a cute thing.</li>
-<li><span class="li-label">CA3*.</span> So, Camilla is a thing that is wrong to eat.</li>
-</ul>
-</div>
-</div>
-</section>
-</section>
-<section id="challenging-modus-ponens-and-modus-tollens" class="level2">
-<h2 class="anchored" data-anchor-id="challenging-modus-ponens-and-modus-tollens"><span class="header-section-number">A.3</span> Challenging Modus Ponens and Modus Tollens</h2>
-<p>We have now seen four types of valid arguments: modus ponens arguments, modus tollens arguments, chained conditionals, and universal instantiations. These are not the <em>only</em> types of valid argument, and there’s some controversy (in the philosophy of logic) about what would go on a complete list of valid forms of argument. But when you’re constructing arguments of your own, so long as they have one of these four forms—or combine together arguments of these forms in the way suggested in section 2.2—you can be confident that your own argument is valid.</p>
-<p>That said, because I apparently cannot go ten pages without arguing for some outrageous conclusion, I’m now going to argue—contrary to what virtually every philosopher and logician will tell you—that modus ponens and modus tollens arguments are not always valid.</p>
-<p>Let’s start with modus tollens. Consider the following case:</p>
+<p>To see the idea behind FF1, let’s again ask: why do you believe that the sun will set in the west tomorrow? You infer it from the fact that in the past it has always set in the west. But, implicitly, the inference relies on FLP. In other words, you’re at least implicitly running through a line of reasoning something like this:</p>
+<p><em>In the past the sun has always set in the west Future states of the world will be like past states of the world So, tomorrow the sun will set in the west</em></p>
+<p>Likewise for your belief that eating that whole McDonalds extra value meal is going to make you sleepy.</p>
+<p><em>In the past eating an entire extra value meal always made me sleepy Future states of the world will be like past states of the world So, eating this entire extra value meal will make me sleepy</em></p>
+<p>Implicitly or explicitly, you arrive at all your beliefs about future states of the world in this way.</p>
+<p>I don’t mean to suggest that we treat FLP as a hard and fast rule. No one thinks that the future will be like the past <em>in every respect</em>. We wouldn’t use it to infer that there will never be flying cars or a cure for cancer. The principle we actually rely on in our reasoning is more nuanced, perhaps something like this:</p>
+<div id="thesis-FLP-star" class="thesis">
+<dl>
+<dt>Future Like Past in Expected Ways (FLP*)</dt>
+<dd>
+Future states of the world will be like past states of the world <em>except in respects in which we can expect them to differ</em>.
+</dd>
+</dl>
+</div>
+<p>These complications needn’t concern us here. All I need for the argument for FF1 is that we always rely on <em>some</em> principle like this in our reasoning about the future, and that much seems indisputable. You can feel free to replace FLP with FLP*—or whichever other inductive principle you prefer—in the arguments below.</p>
+<p>How about FF2? The idea there is that a justified belief can’t be built on a faulty foundation: if your reasons for believing something are no good, then that belief itself is no good. To help see this, consider the following case:</p>
 <div class="callout callout-style-simple callout-example no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Example</span>FLIGHT CONFUSION
+<span class="screen-reader-only">Example</span>POWER POSE
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>I know that Olivia is due to fly from New York to Chicago, but I can’t remember if the flight was this morning, or if she’s flying tomorrow. So, I know she’s either in Chicago or New York right now, but I don’t know which.</p>
+<p>Jared is getting ready for a job interview, and thinks it will help his chances if he spends five minutes “power posing” in front of the mirror. When his fiancée Ashley asks him why he thinks that will help, Jared tells her that scientists have shown that power posing releases performance-enhancing hormones into your bloodstream. Skeptical, Ashley does some Googling and informs Jared that the power-posing study has been completely discredited and is now widely regarded as “pseudo-science.”</p>
 </div>
 </div>
-<p>Now, consider the following argument, which looks to be a counterexample to the thesis that all modus tollens arguments are valid:</p>
+<p>When Jared finds out that the study has been discredited, that renders his belief that power posing releases performance-enhancing hormones unjustified. But if <em>that</em> belief is unjustified, then any belief based on it is going to be unjustified as well. It would obviously be irrational for Jared to go on believing that power posing will help him in the interview once he admits that he has no good reason to believe that power posing releases performance-enhancing hormones. That’s the idea behind FF2.</p>
+</section>
+<section id="sec-why-flp" class="level2">
+<h2 class="anchored" data-anchor-id="sec-why-flp"><span class="header-section-number">7.3</span> Why Believe the Future Will Be Like the Past?</h2>
+<p>What we have just seen is that your belief about tomorrow’s sunset is justified <em>only if</em> you’re justified in believing FLP, the Future Like Past principle. That means that, if I can establish that you’re <em>not</em> justified in believing FLP, it follows that your beliefs about tomorrow’s sunset aren’t justified either. So, let’s turn now to KF2, which says that you indeed aren’t justified in believing FLP.</p>
+<p>The idea behind KF2 is that there are only two possible ways for a belief in FLP to be justified, and it isn’t justified in either of those ways. Here is the argument:</p>
 <div class="callout callout-style-simple callout-argument no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Defective Tollens
+<span class="screen-reader-only">Argument</span>FLP is Unjustified
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><span class="li-label">DT1.</span> If Olivia is in Chicago, then Olivia must be in Illinois.</li>
-<li><span class="li-label">DT2.</span> It’s not the case that Olivia must be in Illinois.</li>
-<li><span class="li-label">DT3.</span> So, Olivia isn’t in Chicago.</li>
+<li><span class="li-label">UJ1.</span> If your belief in FLP is justified, then it is either justified by direct observation or by inductive reasoning.</li>
+<li><span class="li-label">UJ2.</span> Your belief in FLP isn’t justified by direct observation.</li>
+<li><span class="li-label">UJ3.</span> Your belief in FLP isn’t justified by inductive reasoning.</li>
+<li><span class="li-label">KF2.</span> So, your belief in FLP is unjustified.</li>
 </ul>
 </div>
 </div>
-<p>This does appear to be a modus tollens argument: the first premise is a conditional, the second is a denial of its consequent, and the conclusion is a denial of its antecedent. Moreover, the premises are both true. DT1 is true because Chicago is in Illinois, so Olivia can’t very well be in Chicago without being in Illinois. DT2 is true too. If someone were to say “she must be in Illinois,” I could rightly respond: no, she might still be in New York. So DT2 rightly denies that she <em>must</em> be in Illinois.</p>
-<p>But surely the argument is not valid. If it were, then DT3 would follow from those premises, and I would be able to use this argument to figure out where she is: she isn’t in Chicago, so she must be in New York. Clearly, though, I can’t know that Olivia is not in Chicago by using this argument. So, the argument must not be valid. In other words, this looks to be a counterexample to the claim that all modus tollens arguments are valid.</p>
-<p>Now for modus ponens. Consider the following case:</p>
+<p>I’ll quickly explain why we should accept UJ1 and UJ2, and then in <a href="#sec-inductive-arg-for-flp" class="quarto-xref"><span>Section 7.4</span></a> we’ll turn to UJ3.</p>
+<p>Why accept UJ1? You might worry that direct observation and inductive reasoning aren’t the <em>only</em> possible sources of justification. For instance, your beliefs about your own mental life—that you’re having certain thoughts and feelings right now—aren’t based on any inference (inductive or otherwise) and also aren’t based on direct observation (using your sense organs). Rather, they seem to have some further source of justification, as do beliefs about nonphysical things like numbers (for instance, that 3+4=7).</p>
+<p>I don’t deny that there are other possible sources of justification, for instance introspection or mathematical intuitions. Still, it is hard to see what other than direct observation and induction could justify the beliefs I am targeting here, namely <em>beliefs about the external physical world</em>. Introspection and mathematical intuitions can tell you about internal states like thoughts and feelings and nonphysical things like numbers, but they don’t by themselves tell us anything about the external physical world. (Of course, they can tell you something about the external world when <em>combined</em> with direct observation. For instance, if you saw three slices of pizza, and then you see two of them get eaten, mathematical intuition, together with these direct observations, can tell you that there’s one slice left.) And since FLP is a claim about the external physical world—it tells us that future physical states of the external world resemble past physical states of the external world—a belief in FLP would have to be justified by direct observation or inductive inference. Just as UJ1 says.</p>
+<p>To see the idea behind UJ2, notice that FLP is a claim about similarity. It’s claiming that two things (the past and the future) are similar to one another. Plausibly, in order for direct observation to justify you in believing that two things are similar, you have to be able to directly observe both of them. But you <em>can’t</em> directly observe the future. (Maybe you could if you had a time machine but, drat, you don’t.) So, you can’t be justified in believing that the future will be like the past on the basis of direct observation. That’s UJ2.</p>
+</section>
+<section id="sec-inductive-arg-for-flp" class="level2">
+<h2 class="anchored" data-anchor-id="sec-inductive-arg-for-flp"><span class="header-section-number">7.4</span> No Inductive Argument for FLP</h2>
+<p>All that remains to be done is to defend UJ3. If I can show that it’s true that FLP can’t be justified by inductive inference—then we have a well-motivated argument that your belief in FLP isn’t justified, and an argument from there to the conclusion that you don’t know that the sun will set in the west tomorrow. The idea behind UJ3 is that any inductive justification for FLP would be circular, and circularity is bad. Unpacking that a bit:</p>
+<div class="callout callout-style-simple callout-argument no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Argument</span>The Anti-Circularity Argument
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><span class="li-label">AC1.</span> All inductive reasoning about the future assumes the truth of FLP.</li>
+<li><span class="li-label">AC2.</span> If all inductive reasoning about the future assumes the truth of FLP, then any inductive reasoning about FLP is circular.</li>
+<li><span class="li-label">AC3.</span> No belief can be justified by circular reasoning.</li>
+<li><span class="li-label">UJ3.</span> So, FLP isn’t justified by inductive reasoning.</li>
+</ul>
+</div>
+</div>
+<p>Let’s take it one premise at a time.</p>
+<p>The case for AC1 is the same as the case for premise FF1 of the Faulty Foundation Argument. All inductive reasoning about what’s going to happen in the future either explicitly or at least implicitly relies on FLP. In the past the sun has set in the west, and future states of the world will be like past states of the world, so in the future it’ll set in the west. The laws of planetary motion have always been this way in the past, and future states of the world will be like past states of the world, so in the future they’ll be like this. In the past, beer before liquor makes you sicker, and future states of the world will be like past states of the world, so… you get the idea. All of these lines of reasoning rely on FLP. That’s what AC1 says.</p>
+<p>AC2 involves the notion of <em>circularity</em>. A circular line of reasoning is one whose conclusion also appears as a premise of that reasoning. To see the idea behind AC2, suppose it’s true that inductive reasoning about future states of the world always assumes the truth of FLP. Well, FLP itself is about future states of the world: it says that future states are going to be like past states. So, it follows that inductive reasoning about FLP assumes the truth of FLP. In other words, FLP will be both a premise and the conclusion of that line of reasoning, thus qualifying as circular.</p>
+<p>To illustrate, the inductive defense of induction might look something like this:</p>
+<p><em>In the past, each day resembled the day that preceded it. Future states of the world will be like past states of the world. So, future days will resemble days in the past.</em></p>
+<p>The conclusion of this line of reasoning, “Future days will resemble days in the past,” is just another way of saying “Future states of the world will be like past states of the world,” which is the second premise of the reasoning. That means that you’ve got one and the same claim showing up both as a premise and as the conclusion of the reasoning. That fits our definition of circularity.</p>
+<p>As for AC3, it’s easy to see that circular reasoning is terrible reasoning. As an illustration, consider the following case, involving a Magic 8-Ball toy (which randomly displays answers like Yes, No, and Maybe when you shake it up):</p>
 <div class="callout callout-style-simple callout-example no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Example</span>TALENT SHOW
+<span class="screen-reader-only">Example</span>MAGIC 8-BALL
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Celeste, Grant, and Esmée are the three finalists in a talent show. Celeste’s performance was a complete disaster. Grant did a pretty good job. Esmée gave the performance of a lifetime, and she receives a standing ovation from the audience as well as all the judges. The judges are about to announce the winner.</p>
+<p>Madhu shakes up his Magic 8-Ball, asks whether Smitha has a crush on him, and it issues its verdict: <em>yes</em>. Madhu’s excitement lasts only for a moment, as he suddenly realizes that he has no reason to believe that the 8-ball can be trusted. So, he decides to check. He shakes up the 8- Ball, asks it whether it can be trusted, and it issues its verdict: <em>yes</em>. “That settles it,” Madhu thinks to himself, “the 8-ball can be trusted, and Smitha does have a crush on me!”</p>
 </div>
 </div>
-<p>Now consider the following argument, which looks to be a counterexample to the thesis that all modus ponens arguments are valid.</p>
-<div class="callout callout-style-simple callout-argument no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Argument</span>The Defective Ponens
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><span class="li-label">DP1.</span> A woman is going to win.</li>
-<li><span class="li-label">DP2.</span> If a woman is going to win, then: if Esmée loses, then Celeste will win.</li>
-<li><span class="li-label">DP3.</span> So, if Esmée loses, then Celeste will win.</li>
-</ul>
-</div>
-</div>
-<p>This is a modus ponens argument. One premise is a conditional (albeit one that has a whole conditional as its consequent); another premise affirms the antecedent of that conditional; and the conclusion is the consequent of the first conditional. Moreover, the premises are both true. Esmée is clearly going to win, and she is a woman. So DP1 is true. DP2 is true as well. If a woman wins and it isn’t Esmée then it has to be Celeste, since she is the only other woman still in the running. But DP3 is false: if Esmée loses, then it’s <em>Grant</em> who’s going to win. Celeste’s performance was a disaster, so if Esmée lost, it would certainly be because a majority of the judges voted for Grant, not because they voted for Celeste.</p>
-<p>If the argument were valid, then the truth of the premises would guarantee the truth of the conclusion. But since the premises are true and the conclusion is false, the premises clearly <em>don’t</em> guarantee the truth of the conclusion. So, the argument isn’t valid. Thus, not all modus ponens arguments are valid.</p>
-<p>I’ll leave it to you to figure out what (if anything) goes wrong in these arguments against the validity of modus ponens and modus tollens.</p>
+<p>Obviously, Madhu’s reasoning here is deeply problematic. The first time he shakes up the toy, he reasons from <em>it said she has a crush on me</em> to <em>she does have a crush on me</em>, implicitly relying on the assumption that the 8-Ball can be trusted—which he has no good reason to assume. The second time he shakes it up, he reasons from <em>it said it can be trusted</em> to <em>it indeed can be trusted</em>, again relying on the assumption that he can trust what it says. The first time was bad enough, since the assumption was unfounded. The second time is even worse, and the natural diagnosis of why that line of reasoning is so bad is that it’s circular: <em>the 8-ball can be trusted</em> appears both as the conclusion and as a premise of Madhu’s reasoning. Surely you can’t be justified in believing anything on the basis of reasoning like that. And that’s just what AC3 is saying.</p>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion"><span class="header-section-number">7.5</span> Conclusion</h2>
+<p>This concludes my argument that you don’t know that the sun will set in the west tomorrow. But the example of tomorrow’s sunset was chosen more or less at random. I could have chosen virtually any belief you have about the future and used the same reasoning to show that it is justified only if your belief in FLP is justified. Accordingly, if KF2 is true—and I have just argued at length that it <em>is</em>true—then all of your beliefs about how things will be in the future are unjustified. You don’t know what’s going to happen one year from now, one hour from now, or even one second from now.</p>
+</section>
+<section id="reflection-questions" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="reflection-questions">Reflection Questions</h2>
+<ol type="1">
+<li>The argument in <a href="#sec-why-flp" class="quarto-xref"><span>Section 7.3</span></a> turns on the claim that induction and direct observation are the only ways of knowing about the world. Is that true? When a detective solves a crime unlike any crime she’s ever seen before, is she using resources other than induction and direct observation? If so, how might that help with resisting the argument?</li>
+<li>At the end of <a href="#sec-inductive-arg-for-flp" class="quarto-xref"><span>Section 7.4</span></a>, I say that the argument extends to all of your beliefs about the future. Is that true? Can it be used to undermine the belief that 1+1 will still be equal to 2 tomorrow? If not, why not?</li>
+<li>Can you think of a way of modifying some of the arguments from this chapter to produce an argument that we can’t know anything about the <em>past</em>?</li>
+</ol>
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
-<p>The argument against modus tollens is drawn from <span class="citation" data-cites="kolodny2010">@kolodny2010</span>. The argument against modus ponens is drawn from <span class="citation" data-cites="mcgee1985">@mcgee1985</span>. For more on the philosophy of logic, see <span class="citation" data-cites="haack2007">@haack2007</span> or <span class="citation" data-cites="sainsbury2001">@sainsbury2001</span>.</p>
+<p>The Against Knowing the Future Argument—more commonly known as the problem of induction—can be found in <span class="citation" data-cites="hume1999">Hume (<a href="#ref-hume1999" role="doc-biblioref">[1777] 1999, sec. 4</a>)</span> (<a href="https://www.gutenberg.org/files/9662/9662-h/9662-h.htm#section4">free text</a>). The Magic 8-Ball example is drawn from <span class="citation" data-cites="fumerton1995">Fumerton (<a href="#ref-fumerton1995" role="doc-biblioref">1995</a>)</span>.</p>
+<p><em>Wireless Philosophy</em> has a two-video series on Hume’s skepticism: <span class="citation" data-cites="greco2014a">Greco (<a href="#ref-greco2014a" role="doc-biblioref">2014a</a>)</span> <span class="citation" data-cites="greco2014">(<a href="#ref-greco2014" role="doc-biblioref">2014b</a>)</span>.</p>
+<p>For more on the problem of induction, see <span class="citation" data-cites="salmon1975">Salmon (<a href="#ref-salmon1975" role="doc-biblioref">1975</a>)</span> and <span class="citation" data-cites="weintraub2008">Weintraub (<a href="#ref-weintraub2008" role="doc-biblioref">2008</a>)</span>.</p>
 
 
+</section>
+<section id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</h2>
+<div id="refs--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-fumerton1995" class="csl-entry" role="listitem">
+Fumerton, Richard. 1995. <em>Metaepistemology and Skepticism</em>. Rowman &amp; Littlefield.
+</div>
+<div id="ref-greco2014a" class="csl-entry" role="listitem">
+Greco, Daniel. 2014a. <span>“Hume’s Skepticism Part 1.”</span> <em>Wireless Philosophy</em>, November 20. <a href="https://www.wi-phi.com/videos/humes-skepticism-part-1/">https://www.wi-phi.com/videos/humes-skepticism-part-1/</a>.
+</div>
+<div id="ref-greco2014" class="csl-entry" role="listitem">
+Greco, Daniel. 2014b. <span>“Hume’s Skepticism Part 2.”</span> <em>Wireless Philosophy</em>, November 28. <a href="https://www.wi-phi.com/videos/humes-skepticism-part-2/">https://www.wi-phi.com/videos/humes-skepticism-part-2/</a>.
+</div>
+<div id="ref-hume1999" class="csl-entry" role="listitem">
+Hume, David. (1777) 1999. <em>An Enquiry Concerning Human Understanding</em>. Edited by Tom L. Beauchamp. Oxford University Press.
+</div>
+<div id="ref-salmon1975" class="csl-entry" role="listitem">
+Salmon, Wesley. 1975. <span>“An Encounter with David Hume.”</span> In <em>Reason and Responsibility</em>, 3rd ed., edited by Joel Feinberg. Dickenson Publishing.
+</div>
+<div id="ref-weintraub2008" class="csl-entry" role="listitem">
+Weintraub, Ruth. 2008. <span>“Skepticism About Induction.”</span> In <em>The Oxford Handbook of Skepticism</em>, edited by John Greco. Oxford University Press. <a href="https://philarchive.org/rec/WEISAI">https://philarchive.org/rec/WEISAI</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1506,13 +1290,13 @@ An argument is <strong>valid</strong> just in case the premises guarantee the tr
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="./utilitarianism.html" class="pagination-link" aria-label="What Makes Things Right">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span>
+      <a href="../chapters/freedom-desire.html" class="pagination-link" aria-label="Freedom and Desire">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./writing.html" class="pagination-link" aria-label="Writing">
-        <span class="nav-page-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/skepticism.html" class="pagination-link" aria-label="You Know Nothing">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1521,4 +1305,4 @@ An argument is <strong>valid</strong> just in case the premises guarantee the tr
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/logic.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/induction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>

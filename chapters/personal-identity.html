@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 
 <title>3&nbsp; What Makes You You – Learning from Arguments</title>
 <style>
@@ -27,37 +27,56 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./death.html" rel="next">
-<link href="./wager.html" rel="prev">
-<link href="./media/favicon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/quarto-axe/axe.min.js"></script>
-<script src="site_libs/quarto-axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/death.html" rel="next">
+<link href="../chapters/wager.html" rel="prev">
+<link href="../media/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-axe/axe.min.js"></script>
+<script src="../site_libs/quarto-axe/axe-check.js" type="module"></script>
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9685c81a013e1e5718ae049b1100eead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -141,10 +160,10 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="3&nbsp; What Makes You You – Learning from Arguments">
-<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta property="og:site_name" content="Learning from Arguments">
 <meta name="twitter:title" content="3&nbsp; What Makes You You – Learning from Arguments">
-<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -337,7 +356,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./personal-identity.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/personal-identity.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -352,9 +371,26 @@ window.Quarto = {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Learning from Arguments</a> 
-        <div class="sidebar-tools-main">
+      <a href="../">Learning from Arguments</a> 
+        <div class="sidebar-tools-main tools-wide">
     <a href="https://github.com/dsanson/learning-from-arguments-remix" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
     </div>
@@ -366,6 +402,12 @@ window.Quarto = {
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -374,19 +416,13 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">About</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./preface-students.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-students.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Students</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./preface-instructors.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-instructors.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Instructors</span></a>
   </div>
 </li>
@@ -400,68 +436,80 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./introduction.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/introduction.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./evil.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/evil.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./wager.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/wager.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./personal-identity.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/personal-identity.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./death.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/death.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./no-freedom.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/freedom-determinism.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./skepticism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
+  <a href="../chapters/freedom-desire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./coercion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
+  <a href="../chapters/induction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./abortion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  <a href="../chapters/skepticism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./eating-animals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  <a href="../chapters/coercion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./utilitarianism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
+  <a href="../chapters/abortion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/eating-animals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/utilitarianism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
   </div>
 </li>
       </ul>
@@ -474,19 +522,19 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./logic.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/logic.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./writing.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./arguments.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/arguments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Arguments</span></span></a>
   </div>
 </li>
@@ -524,14 +572,15 @@ window.Quarto = {
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">3.8</span> Conclusion</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
   <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
+  <li><a href="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" id="toc-bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="nav-link" data-scroll-target="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/personal-identity.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/personal-identity.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./personal-identity.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/personal-identity.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-personal-identity" class="quarto-section-identifier"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></h1>
 </div>
@@ -934,21 +983,98 @@ If <span class="math inline">\(A\)</span> is numerically the same as B, then at 
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
-<p>The debate over personal identity largely traces back to <span class="citation" data-cites="locke1975">@locke1975</span>, <a href="https://www.gutenberg.org/files/10615/10615-h/10615-h.htm#chap2.27">Book II, Chapter 27: “Of Identity and Diversity”</a>, which advances a psychological account of personal identity and presents a version of the Body Swap Argument as well as an argument against the Same Soul Account. See <span class="citation" data-cites="parfit1971a">@parfit1971a</span> for a classic discussion of fission cases, and see <span class="citation" data-cites="demarest2016">@demarest2016</span> for an exploration of the “one person, two bodies” strategy.</p>
-<p>If you are looking for additional introductory material on the topic, <span class="citation" data-cites="crashcourse2016">@crashcourse2016</span> is not a bad place to start:</p>
+<p>The debate over personal identity largely traces back to <span class="citation" data-cites="locke1975">Locke (<a href="#ref-locke1975" role="doc-biblioref">[1690] 1975</a>)</span>, <a href="https://www.gutenberg.org/files/10615/10615-h/10615-h.htm#chap2.27">Book II, Chapter 27: “Of Identity and Diversity”</a>, which advances a psychological account of personal identity and presents a version of the Body Swap Argument as well as an argument against the Same Soul Account. See <span class="citation" data-cites="parfit1971a">Parfit (<a href="#ref-parfit1971a" role="doc-biblioref">1971</a>)</span> for a classic discussion of fission cases, and see <span class="citation" data-cites="demarest2016">Demarest (<a href="#ref-demarest2016" role="doc-biblioref">2016</a>)</span> for an exploration of the “one person, two bodies” strategy.</p>
+<p>If you are looking for additional introductory material on the topic, <span class="citation" data-cites="crashcourse2016">CrashCourse (<a href="#ref-crashcourse2016" role="doc-biblioref">2016</a>)</span> is not a bad place to start:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/trqDnLNRuSc" title="Personal Identity" aria-label="Crashcourse Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>There is also <span class="citation" data-cites="vance2014">@vance2014</span> (<em>1000-Word Philosophy</em>).</p>
-<p><span class="citation" data-cites="kind2015">@kind2015</span> is a book-length introduction, of the sort that might be assigned for an undergraduate course on the topic. <span class="citation" data-cites="perry1978a">@perry1978a</span> presents the basic issues in the form of a dialogue.</p>
-<p>There are several <em>Wireless Philosophy</em> videos on different aspects of the topic: <span class="citation" data-cites="camp2016">@camp2016</span>, <span class="citation" data-cites="strohminger2015">@strohminger2015</span>, and <span class="citation" data-cites="dellarocca2014">@dellarocca2014</span>, <span class="citation" data-cites="dellarocca2014a">@dellarocca2014a</span>, <span class="citation" data-cites="dellarocca2014b">@dellarocca2014b</span>.</p>
-<p>For a classic take-down of the “soul” view, see <span class="citation" data-cites="darrow1929">@darrow1929</span> (yes, the same Darrow who defended John Thomas Scopes for teaching evolution in the Scopes “Monkey” Trial).</p>
-<p><span class="citation" data-cites="casati2008i">@casati2008i</span> and <span class="citation" data-cites="casati2008j">@casati2008j</span> are thought experiments presented in the form of short stories. <span class="citation" data-cites="dennett1978">@dennett1978</span> is too.</p>
-<p>One popular idea not discussed above is the “narrative view of the self”. Broadly, this is the idea that a person constructs their own identity by integrating their experiences into a coherent narrative. An immediate objection to this view, as a solution to the problem of discussed above, is that it appears to be circular. <span class="citation" data-cites="schechtman2014">@schechtman2014</span> defends a version of this view, which she calls the “person-life view”—to be a person is to live a “person life,” a life with a distinctive structure. Camp’s <em>Wireless Philosophy</em> video offers an overview of the basic idea:</p>
+<p>There is also <span class="citation" data-cites="vance2014">Vance (<a href="#ref-vance2014" role="doc-biblioref">2014</a>)</span> (<em>1000-Word Philosophy</em>).</p>
+<p><span class="citation" data-cites="kind2015">Kind (<a href="#ref-kind2015" role="doc-biblioref">2015</a>)</span> is a book-length introduction, of the sort that might be assigned for an undergraduate course on the topic. <span class="citation" data-cites="perry1978a">Perry (<a href="#ref-perry1978a" role="doc-biblioref">1978</a>)</span> presents the basic issues in the form of a dialogue.</p>
+<p>There are several <em>Wireless Philosophy</em> videos on different aspects of the topic: <span class="citation" data-cites="camp2016">Camp (<a href="#ref-camp2016" role="doc-biblioref">2016</a>)</span>, <span class="citation" data-cites="strohminger2015">Strohminger and Nichols (<a href="#ref-strohminger2015" role="doc-biblioref">2015</a>)</span>, and <span class="citation" data-cites="dellarocca2014">Della Rocca (<a href="#ref-dellarocca2014" role="doc-biblioref">2014a</a>)</span>, <span class="citation" data-cites="dellarocca2014a">(<a href="#ref-dellarocca2014a" role="doc-biblioref">2014b</a>)</span>, <span class="citation" data-cites="dellarocca2014b">(<a href="#ref-dellarocca2014b" role="doc-biblioref">2014c</a>)</span>.</p>
+<p>For a classic take-down of the “soul” view, see <span class="citation" data-cites="darrow1929">Darrow (<a href="#ref-darrow1929" role="doc-biblioref">1929</a>)</span> (yes, the same Darrow who defended John Thomas Scopes for teaching evolution in the Scopes “Monkey” Trial).</p>
+<p><span class="citation" data-cites="casati2008i">Casati and Varzi (<a href="#ref-casati2008i" role="doc-biblioref">2008a</a>)</span> and <span class="citation" data-cites="casati2008j">(<a href="#ref-casati2008j" role="doc-biblioref">2008b</a>)</span> are thought experiments presented in the form of short stories. <span class="citation" data-cites="dennett1978">Dennett (<a href="#ref-dennett1978" role="doc-biblioref">1978</a>)</span> is too.</p>
+<p>One popular idea not discussed above is the “narrative view of the self”. Broadly, this is the idea that a person constructs their own identity by integrating their experiences into a coherent narrative. An immediate objection to this view, as a solution to the problem of discussed above, is that it appears to be circular. <span class="citation" data-cites="schechtman2014">Schechtman (<a href="#ref-schechtman2014" role="doc-biblioref">2014</a>)</span> defends a version of this view, which she calls the “person-life view”—to be a person is to live a “person life,” a life with a distinctive structure. Camp’s <em>Wireless Philosophy</em> video offers an overview of the basic idea:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/lcIqoN9oRgo" title="Who Am I?" aria-label="Wireless Philosophy video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>For an exploration of the problem from the perspective of Buddhist philosophy, see <span class="citation" data-cites="siderits2003">@siderits2003</span> and <a href="https://historyofphilosophy.net/podcast/india/origins/buddhism-gethin">this episode</a> from the <em>History of Philosophy without any Gaps</em> podcast.</p>
-<p>For discussion of traditional African conceptions of persons, see <span class="citation" data-cites="coetzee2003">@coetzee2003 [p. 203--206]</span> and <span class="citation" data-cites="gyekye1978">@gyekye1978</span> (reprinted as <span class="citation" data-cites="gyekye1984">@gyekye1984</span>),along with <a href="https://historyofphilosophy.net/podcast/africana/precolonial-africa/african-person">this episode</a> of the <em>History of Philosophy without any Gaps</em> podcast.</p>
-<p>For more on the philosophical significance of the case of dicephalic twins, see <span class="citation" data-cites="campbell2016">@campbell2016</span> and <span class="citation" data-cites="boyle2020">@boyle2020</span>. <span class="citation" data-cites="pihlaja2007">@pihlaja2007</span> is a documentary on Abby and Brittany Hensel.</p>
+<p>For an exploration of the problem from the perspective of Buddhist philosophy, see <span class="citation" data-cites="siderits2003">Siderits (<a href="#ref-siderits2003" role="doc-biblioref">2003</a>)</span> and <a href="https://historyofphilosophy.net/podcast/india/origins/buddhism-gethin">this episode</a> from the <em>History of Philosophy without any Gaps</em> podcast.</p>
+<p>For discussion of traditional African conceptions of persons, see <span class="citation" data-cites="coetzee2003">Coetzee and Roux (<a href="#ref-coetzee2003" role="doc-biblioref">2003, 203–6</a>)</span> and <span class="citation" data-cites="gyekye1978">Gyekye (<a href="#ref-gyekye1978" role="doc-biblioref">1978</a>)</span> (reprinted as <span class="citation" data-cites="gyekye1984">(<a href="#ref-gyekye1984" role="doc-biblioref">[1978] 1984</a>)</span>),along with <a href="https://historyofphilosophy.net/podcast/africana/precolonial-africa/african-person">this episode</a> of the <em>History of Philosophy without any Gaps</em> podcast.</p>
+<p>For more on the philosophical significance of the case of dicephalic twins, see <span class="citation" data-cites="campbell2016">Campbell and McMahan (<a href="#ref-campbell2016" role="doc-biblioref">2016</a>)</span> and <span class="citation" data-cites="boyle2020">Boyle (<a href="#ref-boyle2020" role="doc-biblioref">2020</a>)</span>. <span class="citation" data-cites="pihlaja2007">Pihlaja (<a href="#ref-pihlaja2007" role="doc-biblioref">2007</a>)</span> is a documentary on Abby and Brittany Hensel.</p>
 
 
+</section>
+<section id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</h2>
+<div id="refs--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-boyle2020" class="csl-entry" role="listitem">
+Boyle, Alexandria. 2020. <span>“Conjoined Twinning &amp; Biological Individuation.”</span> <em>Philosophical Studies</em> 177 (8): 2395–415. <a href="https://doi.org/10.1007/s11098-019-01316-x">https://doi.org/10.1007/s11098-019-01316-x</a>.
+</div>
+<div id="ref-camp2016" class="csl-entry" role="listitem">
+Camp, Elisabeth. 2016. <span>“Personal Identity (The Narrative Self).”</span> <em>Wireless Philosophy</em>, February 5. <a href="https://www.wi-phi.com/videos/personal-identity-the-narrative-self/">https://www.wi-phi.com/videos/personal-identity-the-narrative-self/</a>.
+</div>
+<div id="ref-campbell2016" class="csl-entry" role="listitem">
+Campbell, Tim, and Jeff McMahan. 2016. <span>“Animalism and the Varieties of Conjoined Twinning.”</span> In <em>Animalism: New Essays on Persons, Animals, and Identity</em>, edited by Stephan Blatti and Paul F. Snowdon. Oxford University Press USA - OSO. <a href="zotero://open-pdf/library/items/6ITX5YXB?page=238&amp;annotation=NQKLWJCD">zotero://open-pdf/library/items/6ITX5YXB?page=238&amp;annotation=NQKLWJCD</a>.
+</div>
+<div id="ref-casati2008i" class="csl-entry" role="listitem">
+Casati, Roberto, and Achille C Varzi. 2008a. <span>“Partial Amnesia.”</span> In <em>Insurmountable Simplicities: Thirty-Nine Philosophical Conundrums</em>. Columbia University Press. <a href="zotero://open-pdf/library/items/3ZHFMHHP?page=26&amp;annotation=WIDMAK7F">zotero://open-pdf/library/items/3ZHFMHHP?page=26&amp;annotation=WIDMAK7F</a>.
+</div>
+<div id="ref-casati2008j" class="csl-entry" role="listitem">
+Casati, Roberto, and Achille C Varzi. 2008b. <span>“Person Transplant.”</span> In <em>Insurmountable Simplicities: Thirty-Nine Philosophical Conundrums</em>. Columbia University Press. <a href="zotero://open-pdf/library/items/3ZHFMHHP?page=29&amp;annotation=5Z9Q6Q8G">zotero://open-pdf/library/items/3ZHFMHHP?page=29&amp;annotation=5Z9Q6Q8G</a>.
+</div>
+<div id="ref-coetzee2003" class="csl-entry" role="listitem">
+Coetzee, P. H., and A. P. J. Roux, eds. 2003. <em>The African Philosophy Reader: A Text with Readings</em>. 2nd ed. Routledge.
+</div>
+<div id="ref-crashcourse2016" class="csl-entry" role="listitem">
+CrashCourse, dir. 2016. <em>Personal Identity: Crash Course Philosophy #19</em>. 8:32. <a href="https://www.youtube.com/watch?v=trqDnLNRuSc">https://www.youtube.com/watch?v=trqDnLNRuSc</a>.
+</div>
+<div id="ref-darrow1929" class="csl-entry" role="listitem">
+Darrow, Clarence. 1929. <em>The Myth of the Soul</em>. Haldeman-Julius Publications. <a href="http://archive.org/details/mythofsoul1404darr">http://archive.org/details/mythofsoul1404darr</a>.
+</div>
+<div id="ref-dellarocca2014" class="csl-entry" role="listitem">
+Della Rocca, Michael. 2014a. <span>“Locke on Personal Identity Part 1.”</span> <em>Wireless Philosophy</em>, August 29. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-1/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-1/</a>.
+</div>
+<div id="ref-dellarocca2014a" class="csl-entry" role="listitem">
+Della Rocca, Michael. 2014b. <span>“Locke on Personal Identity Part 2.”</span> <em>Wireless Philosophy</em>, August 29. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-2/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-2/</a>.
+</div>
+<div id="ref-dellarocca2014b" class="csl-entry" role="listitem">
+Della Rocca, Michael. 2014c. <span>“Locke on Personal Identity Part 3.”</span> <em>Wireless Philosophy</em>, August 29. <a href="https://www.wi-phi.com/videos/locke-on-personal-identity-part-3/">https://www.wi-phi.com/videos/locke-on-personal-identity-part-3/</a>.
+</div>
+<div id="ref-demarest2016" class="csl-entry" role="listitem">
+Demarest, Heather. 2016. <span>“Fission May Kill You (But Not for the Reasons You Thought).”</span> <em>Philosophy and Phenomenological Research</em> 93 (3): 565–82. <a href="https://doi.org/10.1111/phpr.12192">https://doi.org/10.1111/phpr.12192</a>.
+</div>
+<div id="ref-dennett1978" class="csl-entry" role="listitem">
+Dennett, Daniel C. 1978. <span>“Where Am I?”</span> In <em>Brainstorms</em>. MIT Press.
+</div>
+<div id="ref-gyekye1978" class="csl-entry" role="listitem">
+Gyekye, Kwame. 1978. <span>“The Akan Concept of a Person.”</span> <em>International Philosophical Quarterly</em> 18 (3): 277–87. <a href="https://doi.org/10.5840/ipq197818329">https://doi.org/10.5840/ipq197818329</a>.
+</div>
+<div id="ref-gyekye1984" class="csl-entry" role="listitem">
+Gyekye, Kwame. (1978) 1984. <span>“Akan Concept of a Person.”</span> In <em>African Philosophy: An Introduction</em>, 3rd ed., edited by Richard A. Wright. International Philosophical Quarterly. 3rd ed. University Press of America.
+</div>
+<div id="ref-kind2015" class="csl-entry" role="listitem">
+Kind, Amy. 2015. <em>Persons and Personal Identity</em>. Polity.
+</div>
+<div id="ref-locke1975" class="csl-entry" role="listitem">
+Locke, John. (1690) 1975. <em>An Essay Concerning Human Understanding</em>. Edited by P. H. Nidditch. Clarendon Press.
+</div>
+<div id="ref-parfit1971a" class="csl-entry" role="listitem">
+Parfit, Derek. 1971. <span>“Personal Identity.”</span> <em>Philosophical Review</em> 80 (January): 3–27. <a href="https://doi.org/10.2307/2184309">https://doi.org/10.2307/2184309</a>.
+</div>
+<div id="ref-perry1978a" class="csl-entry" role="listitem">
+Perry, John R. 1978. <em>A Dialogue on Personal Identity and Immortality</em>. Hackett.
+</div>
+<div id="ref-pihlaja2007" class="csl-entry" role="listitem">
+Pihlaja, Rachael, dir. 2007. <span>“The Twins Who Share a Body.”</span> <em>Extraordinary People</em>. Figure 8 Films, True North Productions, February 19. 1h. <a href="https://youtu.be/K57IcN9DWXo">https://youtu.be/K57IcN9DWXo</a>.
+</div>
+<div id="ref-schechtman2014" class="csl-entry" role="listitem">
+Schechtman, Marya. 2014. <em>Staying Alive: Personal Identity, Practical Concerns, and the Unity of a Life</em>. Oxford University Press.
+</div>
+<div id="ref-siderits2003" class="csl-entry" role="listitem">
+Siderits, Mark. 2003. <em>Personal Identity and Buddhist Philosophy: Empty Persons</em>. Ashgate.
+</div>
+<div id="ref-strohminger2015" class="csl-entry" role="listitem">
+Strohminger, Nina, and Shaun Nichols. 2015. <span>“Personal Identity (The Essential Moral Self).”</span> <em>Wireless Philosophy</em>, June 8. <a href="https://www.wi-phi.com/videos/personal-identity-the-essential-moral-self/">https://www.wi-phi.com/videos/personal-identity-the-essential-moral-self/</a>.
+</div>
+<div id="ref-vance2014" class="csl-entry" role="listitem">
+Vance, Chad. 2014. <span>“Personal Identity: How We Exist over Time.”</span> <em>1000-Word Philosophy</em>, February 10. <a href="https://1000wordphilosophy.com/2014/02/10/personal-identity/">https://1000wordphilosophy.com/2014/02/10/personal-identity/</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1478,12 +1604,12 @@ If <span class="math inline">\(A\)</span> is numerically the same as B, then at 
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="./wager.html" class="pagination-link" aria-label="Why You Should Bet on God">
+      <a href="../chapters/wager.html" class="pagination-link" aria-label="Why You Should Bet on God">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./death.html" class="pagination-link" aria-label="Don't Fear the Reaper">
+      <a href="../chapters/death.html" class="pagination-link" aria-label="Don't Fear the Reaper">
         <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
@@ -1493,4 +1619,4 @@ If <span class="math inline">\(A\)</span> is numerically the same as B, then at 
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/personal-identity.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/personal-identity.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>

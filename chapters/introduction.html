@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 
 <title>Introduction – Learning from Arguments</title>
 <style>
@@ -27,37 +27,56 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./evil.html" rel="next">
-<link href="./preface-instructors.html" rel="prev">
-<link href="./media/favicon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/quarto-axe/axe.min.js"></script>
-<script src="site_libs/quarto-axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/evil.html" rel="next">
+<link href="../chapters/preface-instructors.html" rel="prev">
+<link href="../media/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-axe/axe.min.js"></script>
+<script src="../site_libs/quarto-axe/axe-check.js" type="module"></script>
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9685c81a013e1e5718ae049b1100eead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -112,10 +131,10 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 
 
 <meta property="og:title" content="Introduction – Learning from Arguments">
-<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta property="og:site_name" content="Learning from Arguments">
 <meta name="twitter:title" content="Introduction – Learning from Arguments">
-<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -308,7 +327,7 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./introduction.html">Introduction</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/introduction.html">Introduction</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -323,9 +342,26 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Learning from Arguments</a> 
-        <div class="sidebar-tools-main">
+      <a href="../">Learning from Arguments</a> 
+        <div class="sidebar-tools-main tools-wide">
     <a href="https://github.com/dsanson/learning-from-arguments-remix" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
     </div>
@@ -337,6 +373,12 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -345,19 +387,13 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">About</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./preface-students.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-students.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Students</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./preface-instructors.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-instructors.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Instructors</span></a>
   </div>
 </li>
@@ -371,68 +407,80 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./introduction.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/introduction.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./evil.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/evil.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./wager.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/wager.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./personal-identity.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/personal-identity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./death.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/death.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./no-freedom.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/freedom-determinism.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./skepticism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
+  <a href="../chapters/freedom-desire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./coercion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
+  <a href="../chapters/induction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./abortion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  <a href="../chapters/skepticism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./eating-animals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  <a href="../chapters/coercion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./utilitarianism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
+  <a href="../chapters/abortion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/eating-animals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/utilitarianism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
   </div>
 </li>
       </ul>
@@ -445,19 +493,19 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./logic.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/logic.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./writing.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./arguments.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/arguments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Arguments</span></span></a>
   </div>
 </li>
@@ -482,14 +530,15 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <li><a href="#sec-thought-experiments" id="toc-sec-thought-experiments" class="nav-link" data-scroll-target="#sec-thought-experiments">Thought Experiments</a></li>
   <li><a href="#sec-what-is-philosophy" id="toc-sec-what-is-philosophy" class="nav-link" data-scroll-target="#sec-what-is-philosophy">What is Philosophy?</a></li>
   <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
+  <li><a href="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" id="toc-bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="nav-link" data-scroll-target="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/introduction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/introduction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./introduction.html">Introduction</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/introduction.html">Introduction</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Introduction</h1>
 </div>
@@ -516,12 +565,12 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 <p>In <a href="wager.html" class="quarto-xref"><span>2&nbsp; Why You Should Bet on God</span></a>, I advance an argument that you should believe in God because it is in your best interest: you’re putting yourself in the running for an eternity in heaven without risking losing anything of comparable value. I defend the argument against a variety of objections, for instance that it is incredibly unlikely that God exists, that <em>merely</em> believing in God isn’t enough to gain entry into heaven, and that it’s impossible to change one’s beliefs at will.</p>
 <p>In <a href="personal-identity.html" class="quarto-xref"><span>3&nbsp; What Makes You You</span></a>, What Makes You You, I criticize a number of attempts to answer the question of personal identity: under what conditions are a person at one time and a person at another time one and the same person? I reject the suggestion that personal identity is a matter of having the same body, on the basis of an argument from conjoined twins and an argument from the possibility of two people swapping bodies. I also reject the suggestion that personal identity can be defined in terms of psychological factors on the strength of “fission” cases in which a single person’s mental life is transferred into two separate bodies.</p>
 <p>In <a href="death.html" class="quarto-xref"><span>4&nbsp; Don’t Fear the Reaper</span></a>, I advance an argument that death cannot be bad for you, since you don’t experience any painful sensations while dead, and that since death is not bad for you it would be irrational to fear it. I argue that you don’t experience any painful sensations while dead by way of arguing that physical organisms cease to be conscious when they die and that you are a physical organism. I also address the suggestion that what makes death bad for you is that it deprives you of pleasant experiences you would otherwise have had.</p>
-<p>In <a href="no-freedom.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, I advance two arguments for the conclusion that no one ever acts freely. The first turns on the idea that all of our actions are determined by something that lies outside our control, namely the strength of our desires. The second turns on the idea that our actions are all consequences of exceptionless, “deterministic” laws of nature. In response to the concern that the laws may not be deterministic, I argue that undetermined, random actions wouldn’t be free either. Finally, I address attempts to show that there can be free will even in a deterministic universe.</p>
-<p>In <a href="skepticism.html" class="quarto-xref"><span>6&nbsp; You Know Nothing</span></a>, I argue for two skeptical conclusions. First, I advance an argument that we cannot know anything about the future. That’s so, I argue, because all of our reasoning about the future relies on an assumption that we have no good reason to accept, namely that the future will resemble the past. Second, I advance an argument that we cannot know anything about how things presently are in the world around us, since we cannot rule out the possibility that we are currently having an incredibly vivid dream.</p>
-<p>In <a href="coercion.html" class="quarto-xref"><span>7&nbsp; Against Prisons and Taxes</span></a>, I argue that it is wrong for governments to tax or imprison their citizens, on the grounds that these practices are not relevantly different from a vigilante locking vandals in her basement and robbing her neighbors to pay for her makeshift prison. I address a variety of putative differences, with special attention to the suggestion that we have tacitly consented to following the law and paying taxes and thereby entered into a “social contract” with the government.</p>
-<p>In <a href="abortion.html" class="quarto-xref"><span>8&nbsp; The Ethics of Abortion</span></a>, I examine a number of arguments both for and against the immorality of abortion. I argue that the question cannot be settled by pointing to the fact that the embryo isn’t self-sufficient or conscious or rational, nor by pointing to the fact that it has human DNA, that it is a potential person, or that life begins at conception. I then examine the argument that abortion is immoral because the embryo has a right to life, and I show that the argument fails since having a right to life doesn’t entail having a right to use the mother’s womb. Finally, I advance an alternative argument for the immorality of abortion, according to which this killing, like other killings, is wrong because it deprives its victim of a valuable future. I close the chapter by arguing that, although immoral, abortion should not be illegal.</p>
-<p>In <a href="eating-animals.html" class="quarto-xref"><span>9&nbsp; Eating Animals is Immoral</span></a>, I defend the view that it is immoral to eat meat that comes from so-called “factory farms.” I begin by criticizing three common reasons for thinking that eating meat is morally acceptable: because people have always eaten meat, because eating meat is necessary, and because eating meat is natural. I then argue that eating factory-farmed meat is immoral, on the grounds that it would be immoral to raise and slaughter puppies in similar ways and for similar reasons.</p>
-<p>In <a href="utilitarianism.html" class="quarto-xref"><span>10&nbsp; What Makes Things Right</span></a>, I advance a “utilitarian” theory of morality, according to which the rightness or wrongness of an action is always entirely a matter of the extent to which it increases or decreases overall levels of happiness in the world. I defend the theory against the objection that it wrongly permits killing one person to save five. Along the way, I consider the ways in which morality is and isn’t subjective and variable across cultures, and what to say about the notorious “trolley cases.”</p>
+<p>In <a href="freedom-determinism.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, I advance two arguments for the conclusion that no one ever acts freely. The first turns on the idea that all of our actions are determined by something that lies outside our control, namely the strength of our desires. The second turns on the idea that our actions are all consequences of exceptionless, “deterministic” laws of nature. In response to the concern that the laws may not be deterministic, I argue that undetermined, random actions wouldn’t be free either. Finally, I address attempts to show that there can be free will even in a deterministic universe.</p>
+<p>In <a href="skepticism.html" class="quarto-xref"><span>8&nbsp; You Know Nothing</span></a>, I argue for two skeptical conclusions. First, I advance an argument that we cannot know anything about the future. That’s so, I argue, because all of our reasoning about the future relies on an assumption that we have no good reason to accept, namely that the future will resemble the past. Second, I advance an argument that we cannot know anything about how things presently are in the world around us, since we cannot rule out the possibility that we are currently having an incredibly vivid dream.</p>
+<p>In <a href="coercion.html" class="quarto-xref"><span>9&nbsp; Against Prisons and Taxes</span></a>, I argue that it is wrong for governments to tax or imprison their citizens, on the grounds that these practices are not relevantly different from a vigilante locking vandals in her basement and robbing her neighbors to pay for her makeshift prison. I address a variety of putative differences, with special attention to the suggestion that we have tacitly consented to following the law and paying taxes and thereby entered into a “social contract” with the government.</p>
+<p>In <a href="abortion.html" class="quarto-xref"><span>10&nbsp; The Ethics of Abortion</span></a>, I examine a number of arguments both for and against the immorality of abortion. I argue that the question cannot be settled by pointing to the fact that the embryo isn’t self-sufficient or conscious or rational, nor by pointing to the fact that it has human DNA, that it is a potential person, or that life begins at conception. I then examine the argument that abortion is immoral because the embryo has a right to life, and I show that the argument fails since having a right to life doesn’t entail having a right to use the mother’s womb. Finally, I advance an alternative argument for the immorality of abortion, according to which this killing, like other killings, is wrong because it deprives its victim of a valuable future. I close the chapter by arguing that, although immoral, abortion should not be illegal.</p>
+<p>In <a href="eating-animals.html" class="quarto-xref"><span>11&nbsp; Eating Animals is Immoral</span></a>, I defend the view that it is immoral to eat meat that comes from so-called “factory farms.” I begin by criticizing three common reasons for thinking that eating meat is morally acceptable: because people have always eaten meat, because eating meat is necessary, and because eating meat is natural. I then argue that eating factory-farmed meat is immoral, on the grounds that it would be immoral to raise and slaughter puppies in similar ways and for similar reasons.</p>
+<p>In <a href="utilitarianism.html" class="quarto-xref"><span>12&nbsp; What Makes Things Right</span></a>, I advance a “utilitarian” theory of morality, according to which the rightness or wrongness of an action is always entirely a matter of the extent to which it increases or decreases overall levels of happiness in the world. I defend the theory against the objection that it wrongly permits killing one person to save five. Along the way, I consider the ways in which morality is and isn’t subjective and variable across cultures, and what to say about the notorious “trolley cases.”</p>
 <p>In <a href="logic.html" class="quarto-xref"><span>Appendix A — Logic</span></a>, I examine one of the features that makes an argument a good argument, namely <em>validity</em>. I explain what it means for an argument to be valid, and I provide illustrations of different types of valid arguments.</p>
 <p>In <a href="writing.html" class="quarto-xref"><span>Appendix B — Writing</span></a>, I present a model for writing papers for philosophy courses: introduce the view or argument you plan to criticize (<a href="writing.html#sec-target" class="quarto-xref"><span>Introducing Your Target</span></a>) advance your objections (<a href="writing.html#sec-advancing" class="quarto-xref"><span>Advancing Your Argument</span></a>), and address likely responses to your objections (<a href="writing.html#sec-anticipating" class="quarto-xref"><span>Anticipating Possible Responses</span></a>). I explain the importance of clear and unpretentious writing that is charitable towards opposing viewpoints; I offer advice for editing rough drafts; I identify some criteria that philosophy instructors commonly use when evaluating papers; and I explain the difference between consulting online sources and plagiarizing them.</p>
 <p>In <a href="arguments.html" class="quarto-xref"><span>Appendix C — Arguments</span></a>, I collect together the key arguments, thought experiments, and theses discussed in the book. Readers may find it helpful to have a printed copy of this appendix at hand, or have it open in a separate tab, while reading through the chapters.</p>
@@ -738,7 +787,7 @@ Something is bad for you if and only if it’s painful.
 </section>
 <section id="sec-argument-by-analogy" class="level2">
 <h2 class="anchored" data-anchor-id="sec-argument-by-analogy">Argument by Analogy</h2>
-<p>Another common argumentative strategy is argument by analogy. We’ll encounter such arguments repeatedly in this book. Here is an example from <a href="coercion.html" class="quarto-xref"><span>7&nbsp; Against Prisons and Taxes</span></a>, which is meant to show that it’s wrong for the government to tax and imprison its citizens:</p>
+<p>Another common argumentative strategy is argument by analogy. We’ll encounter such arguments repeatedly in this book. Here is an example from <a href="coercion.html" class="quarto-xref"><span>9&nbsp; Against Prisons and Taxes</span></a>, which is meant to show that it’s wrong for the government to tax and imprison its citizens:</p>
 <div class="callout callout-style-simple callout-example no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -778,7 +827,7 @@ Something is bad for you if and only if it’s painful.
 <section id="sec-thought-experiments" class="level2">
 <h2 class="anchored" data-anchor-id="sec-thought-experiments">Thought Experiments</h2>
 <p>The VIGILANTE case is what’s called a <em>thought experiment</em>. In a thought experiment, a fictional scenario is presented—some more realistic than others—and then readers are asked for their intuitive reactions to the case. We’ll see many more examples throughout the book.</p>
-<p>Thought experiments can be put to work in defending or challenging an argument in a number of different ways. We just saw how they can play a role in argument by analogy. They also often play a supporting role in arguments by counterexample. In <a href="no-freedom.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, for instance, we’ll encounter the following argument for the idea that we sometimes do things of our own free will:</p>
+<p>Thought experiments can be put to work in defending or challenging an argument in a number of different ways. We just saw how they can play a role in argument by analogy. They also often play a supporting role in arguments by counterexample. In <a href="freedom-determinism.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, for instance, we’ll encounter the following argument for the idea that we sometimes do things of our own free will:</p>
 <div class="callout callout-style-simple callout-argument no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -796,7 +845,7 @@ Something is bad for you if and only if it’s painful.
 </ul>
 </div>
 </div>
-<p>The second premise, FR2, says that so long as someone does what they decided to do, that by itself suffices for it to count as a free action. Later on, in <a href="no-freedom.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, I try to cast doubt on this premise with the following thought experiment:</p>
+<p>The second premise, FR2, says that so long as someone does what they decided to do, that by itself suffices for it to count as a free action. Later on, in <a href="freedom-determinism.html" class="quarto-xref"><span>5&nbsp; No Freedom</span></a>, I try to cast doubt on this premise with the following thought experiment:</p>
 <div class="callout callout-style-simple callout-example no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -813,7 +862,7 @@ Something is bad for you if and only if it’s painful.
 <p>Colton did do exactly what he decided to do, namely tackle Kabir. But when we think about this case, it seems to us, intuitively, that Colton did not <em>freely</em> tackle Kabir; this isn’t something he did of his own free will. So HYPNOTIC DECISION looks to be a counterexample to FR2, which is reason to reject FR2 and think that the Argument for Freedom fails.</p>
 <p>When it comes to thought experiments, the details matter, and the cases we’ll use in this book are carefully constructed with an eye to the work they’re intended to do. HYPNOTIC DECISION, for example, is carefully constructed to serve as a counterexample to FR2, and in order for it do so it’s crucial that Colton tackles Kabir as a result of Tia’s hypnotic suggestion.</p>
 <p>At times, you might naturally wonder what happens if we vary the details of a case. For instance, you may wonder: what if Colton snaps out of Tia’s hypnotic control at the last second, but still decides to tackle Kabir? Well, that’s a different case. Let’s call it HYPNOTIC BREAK. HYPNOTIC BREAK isn’t a counterexample to FR2, since intuitively Colton <em>is</em> acting freely in this new case. But that doesn’t change the fact that the original case, HYPNOTIC DECISION, <em>is</em> a counterexample to FR2. And so long as there’s <em>one</em> counterexample to FR2, that’s enough to show that it’s false.</p>
-<p>At times, you may find that the description of the thought experiment leaves out some important details, and you may be tempted to fill in the details in ways that make them more interesting. For instance, in <a href="utilitarianism.html" class="quarto-xref"><span>10&nbsp; What Makes Things Right</span></a> you’ll be asked whether Corrine did the right thing in the following case:</p>
+<p>At times, you may find that the description of the thought experiment leaves out some important details, and you may be tempted to fill in the details in ways that make them more interesting. For instance, in <a href="utilitarianism.html" class="quarto-xref"><span>12&nbsp; What Makes Things Right</span></a> you’ll be asked whether Corrine did the right thing in the following case:</p>
 <div class="callout callout-style-simple callout-example no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -841,17 +890,17 @@ Something is bad for you if and only if it’s painful.
 <p>Honestly, I’m not sure how to give necessary and sufficient conditions for a topic’s being philosophical. Philosophers have lots of interesting things to say about biology, physics, sociology, and psychology, and it can be difficult (and probably unnecessary) to say where the science ends and the philosophy begins.</p>
 <p>Perhaps a more promising approach to saying what makes some inquiries and not others philosophical would be to look, not for what unites the topics studied, but rather at <em>how</em> they are studied. Philosophers try to answer questions and make sense of things just by thinking carefully about them, attempting to resolve controversial questions and assess challenges to commonsense assumptions using rational argumentation alone. (Though this doesn’t mean that philosophical argumentation <em>can’t</em> be informed by scientific discoveries and other worldly observations.) As Delia Graff Fara puts it,</p>
 <blockquote class="blockquote">
-<p>By doing philosophy we can discover eternal and mind-independent truths about the nature of the world by investigating our own conceptions of it, and by subjecting our most commonly or firmly held beliefs to what would otherwise be perversely strict scrutiny. <span class="citation" data-cites="pyke2011">[@pyke2011]</span></p>
+<p>By doing philosophy we can discover eternal and mind-independent truths about the nature of the world by investigating our own conceptions of it, and by subjecting our most commonly or firmly held beliefs to what would otherwise be perversely strict scrutiny. <span class="citation" data-cites="pyke2011">(<a href="#ref-pyke2011" role="doc-biblioref">Pyke 2011</a>)</span></p>
 </blockquote>
 <p>After finishing this book, I think you’ll have a pretty good sense of what Professor Fara means by “perversely strict scrutiny.” And I don’t think she meant this as a criticism. Done well, philosophy can sometimes feel like thinking in slow motion. Even when an idea or argument seems clear enough, philosophers like to break it down into its component parts; separate out all of the different premises and assess the plausibility of each individually; identify challenges to the premises and break <em>them</em> down into their component parts; see whether arguments can be strengthened by small changes to how they are formulated; and so on. Some things can only be figured out by paying the closest attention to the smallest details.</p>
 </section>
 <section id="sources-and-resources" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
 <p>Every chapter of this book ends with a section of “Sources and Resources.” This is where I briefly explain where the arguments in the chapter came from, and offer suggestions for further exploration.</p>
-<p>One useful resource is <a href="https://wp.me/P4dj0W-1n">1000 Word Philosophy</a>, which offers accessible introductory articles covering a wide range of topics, all under 1000 words. For example, <span class="citation" data-cites="metcalf2020">@metcalf2020</span> is a short introductory overview of different views about what philosophy is. Some of the articles, including this one, are also presented in video form.</p>
-<p>(Note that the “2020” in “<span class="citation" data-cites="metcalf2020">@metcalf2020</span>” is a link. Click on it (or hover over it) to access the the full reference, which includes a link the article.)</p>
-<p>Another incredibly useful resource is the <a href="https://plato.stanford.edu/index.html">Stanford Encyclopedia of Philosophy</a>, with peer-reviewed overview articles covering a wide range of topics. These articles can be technical and challenging—they are pitched to advanced undergrads and grad students. For example, <span class="citation" data-cites="brown2026">@brown2026</span> is an in-depth overview of philosophical work on thought experiments, and <span class="citation" data-cites="devine2023">@devine2023</span> is an overview of work on the philosophy of sport.</p>
-<p><a href="https://compass.onlinelibrary.wiley.com/journal/17479991">Philosophy Compass</a> is a peer-reviewed journal that publishes opinionated accessible topical surveys. For example, <span class="citation" data-cites="nguyen2017">@nguyen2017</span>, on the philosophy of games, <span class="citation" data-cites="meskin2011">@meskin2011</span>, on the philosophy of comics, and <span class="citation" data-cites="marino2014">@marino2014</span>, on the philosophy of sex. (Yes, I picked those examples because I thought one of them might intrigue you enough that you’d follow the link.) Philosophy Compass requires a paid subscription. Our library has paid for this. Use the “Institutional Login” option to access the full text of these articles.</p>
+<p>One useful resource is <a href="https://wp.me/P4dj0W-1n">1000 Word Philosophy</a>, which offers accessible introductory articles covering a wide range of topics, all under 1000 words. For example, <span class="citation" data-cites="metcalf2020">Metcalf (<a href="#ref-metcalf2020" role="doc-biblioref">2020</a>)</span> is a short introductory overview of different views about what philosophy is. Some of the articles, including this one, are also presented in video form.</p>
+<p>(Note that the “2020” in “<span class="citation" data-cites="metcalf2020">Metcalf (<a href="#ref-metcalf2020" role="doc-biblioref">2020</a>)</span>” is a link. Click on it (or hover over it) to access the the full reference, which includes a link the article.)</p>
+<p>Another incredibly useful resource is the <a href="https://plato.stanford.edu/index.html">Stanford Encyclopedia of Philosophy</a>, with peer-reviewed overview articles covering a wide range of topics. These articles can be technical and challenging—they are pitched to advanced undergrads and grad students. For example, <span class="citation" data-cites="brown2026">Brown and Fehige (<a href="#ref-brown2026" role="doc-biblioref">2026</a>)</span> is an in-depth overview of philosophical work on thought experiments, and <span class="citation" data-cites="devine2023">Devine and Lopez Frias (<a href="#ref-devine2023" role="doc-biblioref">2023</a>)</span> is an overview of work on the philosophy of sport.</p>
+<p><a href="https://compass.onlinelibrary.wiley.com/journal/17479991">Philosophy Compass</a> is a peer-reviewed journal that publishes opinionated accessible topical surveys. For example, <span class="citation" data-cites="nguyen2017">Nguyen (<a href="#ref-nguyen2017" role="doc-biblioref">2017</a>)</span>, on the philosophy of games, <span class="citation" data-cites="meskin2011">Meskin (<a href="#ref-meskin2011" role="doc-biblioref">2011</a>)</span>, on the philosophy of comics, and <span class="citation" data-cites="marino2014">Marino (<a href="#ref-marino2014" role="doc-biblioref">2014</a>)</span>, on the philosophy of sex. (Yes, I picked those examples because I thought one of them might intrigue you enough that you’d follow the link.) Philosophy Compass requires a paid subscription. Our library has paid for this. Use the “Institutional Login” option to access the full text of these articles.</p>
 <p><a href="https://www.wi-phi.com/">Wireless Philosophy</a> is a curated collection of video lectures on a range of topics, pitched at a level appropriate to undergraduate courses. The videos at <a href="https://thecrashcourse.com/topic/philosophy/">Crash Course Philosophy</a> are pitched to a broader audience and go into less depth, but can be useful. Here is their video introducing philosophy as a subject:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/1A_CAkYt3GY" title="What is Philosophy?" aria-label="Crashcourse video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <p>For more serious research, you need a good searchable database. For philosophy, this is <a href="https://philpapers.org">PhilPapers</a>. Search a topic, and you will find more or less everything that has been written on that topic. If you are lucky, it will even include a link that gives you access.</p>
@@ -862,6 +911,32 @@ TODO: add sources and resources. Also a good place to explain why these are at t
 -->
 
 
+</section>
+<section id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</h2>
+<div id="refs--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-brown2026" class="csl-entry" role="listitem">
+Brown, James Robert, and Yiftach Fehige. 2026. <span>“Thought Experiments.”</span> In <em>The Stanford Encyclopedia of Philosophy</em>, Summer 2026, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. <a href="https://plato.stanford.edu/archives/sum2026/entrieshought-experiment/">https://plato.stanford.edu/archives/sum2026/entrieshought-experiment/</a>.
+</div>
+<div id="ref-devine2023" class="csl-entry" role="listitem">
+Devine, John William, and Francisco Javier Lopez Frias. 2023. <span>“Philosophy of Sport.”</span> In <em>The Stanford Encyclopedia of Philosophy</em>, Fall 2023, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. <a href="https://plato.stanford.edu/archives/fall2023/entries/sport/">https://plato.stanford.edu/archives/fall2023/entries/sport/</a>.
+</div>
+<div id="ref-marino2014" class="csl-entry" role="listitem">
+Marino, Patricia. 2014. <span>“Philosophy of Sex.”</span> <em>Philosophy Compass</em> 9 (1): 22–32. <a href="https://doi.org/10.1111/phc3.12098">https://doi.org/10.1111/phc3.12098</a>.
+</div>
+<div id="ref-meskin2011" class="csl-entry" role="listitem">
+Meskin, Aaron. 2011. <span>“The Philosophy of Comics.”</span> <em>Philosophy Compass</em> 6 (12): 854–64. <a href="https://doi.org/10.1111/j.1747-9991.2011.00450.x">https://doi.org/10.1111/j.1747-9991.2011.00450.x</a>.
+</div>
+<div id="ref-metcalf2020" class="csl-entry" role="listitem">
+Metcalf, Thomas. 2020. <span>“What Is Philosophy?”</span> <em>1000-Word Philosophy</em>. <a href="https://1000wordphilosophy.com/2020/10/10/philosophy/">https://1000wordphilosophy.com/2020/10/10/philosophy/</a>.
+</div>
+<div id="ref-nguyen2017" class="csl-entry" role="listitem">
+Nguyen, C. Thi. 2017. <span>“Philosophy of Games.”</span> <em>Philosophy Compass</em> 12 (8): e12426. <a href="https://doi.org/10.1111/phc3.12426">https://doi.org/10.1111/phc3.12426</a>.
+</div>
+<div id="ref-pyke2011" class="csl-entry" role="listitem">
+Pyke, Steve. 2011. <em>Philosophers</em>. Oxford University Press.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1391,12 +1466,12 @@ TODO: add sources and resources. Also a good place to explain why these are at t
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="./preface-instructors.html" class="pagination-link" aria-label="Preface for Instructors">
+      <a href="../chapters/preface-instructors.html" class="pagination-link" aria-label="Preface for Instructors">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Preface for Instructors</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./evil.html" class="pagination-link" aria-label="Can God Allow Suffering?">
+      <a href="../chapters/evil.html" class="pagination-link" aria-label="Can God Allow Suffering?">
         <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
@@ -1406,4 +1481,4 @@ TODO: add sources and resources. Also a good place to explain why these are at t
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/introduction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/introduction.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>

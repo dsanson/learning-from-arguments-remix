@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 
 <title>4&nbsp; Don’t Fear the Reaper – Learning from Arguments</title>
 <style>
@@ -27,37 +27,56 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./no-freedom.html" rel="next">
-<link href="./personal-identity.html" rel="prev">
-<link href="./media/favicon.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/quarto-axe/axe.min.js"></script>
-<script src="site_libs/quarto-axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/freedom-determinism.html" rel="next">
+<link href="../chapters/personal-identity.html" rel="prev">
+<link href="../media/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-axe/axe.min.js"></script>
+<script src="../site_libs/quarto-axe/axe-check.js" type="module"></script>
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-9685c81a013e1e5718ae049b1100eead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -112,10 +131,10 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
 
 
 <meta property="og:title" content="4&nbsp; Don’t Fear the Reaper – Learning from Arguments">
-<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta property="og:site_name" content="Learning from Arguments">
 <meta name="twitter:title" content="4&nbsp; Don’t Fear the Reaper – Learning from Arguments">
-<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -308,7 +327,7 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./death.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/death.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -323,9 +342,26 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Learning from Arguments</a> 
-        <div class="sidebar-tools-main">
+      <a href="../">Learning from Arguments</a> 
+        <div class="sidebar-tools-main tools-wide">
     <a href="https://github.com/dsanson/learning-from-arguments-remix" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Learning-from-Arguments.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
     </div>
@@ -337,6 +373,12 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -345,19 +387,13 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">About</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./preface-students.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-students.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Students</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./preface-instructors.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/preface-instructors.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Instructors</span></a>
   </div>
 </li>
@@ -371,68 +407,80 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./introduction.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/introduction.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./evil.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/evil.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./wager.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/wager.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./personal-identity.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/personal-identity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./death.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/death.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./no-freedom.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/freedom-determinism.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./skepticism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
+  <a href="../chapters/freedom-desire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./coercion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
+  <a href="../chapters/induction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./abortion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  <a href="../chapters/skepticism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./eating-animals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  <a href="../chapters/coercion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./utilitarianism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
+  <a href="../chapters/abortion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/eating-animals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/utilitarianism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
   </div>
 </li>
       </ul>
@@ -445,19 +493,19 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./logic.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/logic.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./writing.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./arguments.html" class="sidebar-item-text sidebar-link">
+  <a href="../chapters/arguments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Arguments</span></span></a>
   </div>
 </li>
@@ -481,14 +529,15 @@ div.callout-example.callout-style-default .callout-icon::before, div.callout-exa
   <li><a href="#sec-irrational-fears" id="toc-sec-irrational-fears" class="nav-link" data-scroll-target="#sec-irrational-fears"><span class="header-section-number">4.6</span> Irrational Fears</a></li>
   <li><a href="#reflection-questions" id="toc-reflection-questions" class="nav-link" data-scroll-target="#reflection-questions">Reflection Questions</a></li>
   <li><a href="#sources-and-resources" id="toc-sources-and-resources" class="nav-link" data-scroll-target="#sources-and-resources">Sources and Resources</a></li>
+  <li><a href="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" id="toc-bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="nav-link" data-scroll-target="#bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/death.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/death.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="./death.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/introduction.html">Chapters</a></li><li class="breadcrumb-item"><a href="../chapters/death.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span id="sec-death" class="quarto-section-identifier"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></h1>
 </div>
@@ -723,21 +772,83 @@ Something is bad for you if and only if it results in more pain <em>or less plea
 <h2 class="unnumbered anchored" data-anchor-id="sources-and-resources">Sources and Resources</h2>
 <p>The argument advanced here originates with the ancient Greek philosopher Epicurus, in his “<a href="https://classics.mit.edu/Epicurus/menoec.html">Letter to Menoeceus</a>” (link is to a public domain translation, but translation below is from Long and Sedley):</p>
 <blockquote class="blockquote">
-<p>Accustom yourself to the belief that death is nothing to us. For all good and evil lie in sensation, whereas death is the absence of sensation. Hence a correct understanding that death is nothing to us makes the mortality of life enjoyable, not by adding infinite time, but by ridding us of the desire for immortality. <span class="citation" data-cites="long1987a">[@long1987a, p. 149]</span>.</p>
+<p>Accustom yourself to the belief that death is nothing to us. For all good and evil lie in sensation, whereas death is the absence of sensation. Hence a correct understanding that death is nothing to us makes the mortality of life enjoyable, not by adding infinite time, but by ridding us of the desire for immortality. <span class="citation" data-cites="long1987a">(<a href="#ref-long1987a" role="doc-biblioref">Long and Sedley 1987, 149</a>)</span>.</p>
 </blockquote>
-<p>The <em>History of Philosophy without any Gaps</em> podcast has <a href="https://historyofphilosophy.net/podcast/later-antiquity/hellenistic/epicurus-gods-death">an episode on Epicureans on death</a> ( for a text alternative, see <span class="citation" data-cites="adamson2015a">@adamson2015a [ch. 6]</span>.)</p>
-<p>See <span class="citation" data-cites="feldman1994">@feldman1994</span> for a more in-depth discussion of philosophical questions about death, and in particular chapter 8 of his book for a defense of the idea that death is bad because it deprives one of good things. The Too Many Thinkers argument in <a href="#sec-too-many-thinkers" class="quarto-xref"><span>Section 4.5</span></a> is drawn from <span class="citation" data-cites="olson2009">@olson2009</span>.</p>
-<p><em>1000-Word Philosophy</em> offers not one but two articles on the fear of death, <span class="citation" data-cites="purves2014">@purves2014</span> and <span class="citation" data-cites="kaufman2020">@kaufman2020</span>. <span class="citation" data-cites="cholbi2023">@cholbi2023</span> (<em>Philosophy Compass</em>) offers a more in-depth overview. <span class="citation" data-cites="timmerman2017">@timmerman2017</span> (<em>Wireless Philosophy</em>) is an introductory lecture on the topic:</p>
+<p>The <em>History of Philosophy without any Gaps</em> podcast has <a href="https://historyofphilosophy.net/podcast/later-antiquity/hellenistic/epicurus-gods-death">an episode on Epicureans on death</a> ( for a text alternative, see <span class="citation" data-cites="adamson2015a">Adamson (<a href="#ref-adamson2015a" role="doc-biblioref">2015</a>, ch.&nbsp;6)</span>.)</p>
+<p>See <span class="citation" data-cites="feldman1994">Feldman (<a href="#ref-feldman1994" role="doc-biblioref">1994</a>)</span> for a more in-depth discussion of philosophical questions about death, and in particular chapter 8 of his book for a defense of the idea that death is bad because it deprives one of good things. The Too Many Thinkers argument in <a href="#sec-too-many-thinkers" class="quarto-xref"><span>Section 4.5</span></a> is drawn from <span class="citation" data-cites="olson2009">Olson (<a href="#ref-olson2009" role="doc-biblioref">2009</a>)</span>.</p>
+<p><em>1000-Word Philosophy</em> offers not one but two articles on the fear of death, <span class="citation" data-cites="purves2014">Purves (<a href="#ref-purves2014" role="doc-biblioref">2014</a>)</span> and <span class="citation" data-cites="kaufman2020">Kaufman (<a href="#ref-kaufman2020" role="doc-biblioref">2020</a>)</span>. <span class="citation" data-cites="cholbi2023">Cholbi (<a href="#ref-cholbi2023" role="doc-biblioref">2023</a>)</span> (<em>Philosophy Compass</em>) offers a more in-depth overview. <span class="citation" data-cites="timmerman2017">Timmerman (<a href="#ref-timmerman2017" role="doc-biblioref">2017</a>)</span> (<em>Wireless Philosophy</em>) is an introductory lecture on the topic:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/wbQQxRelC_Q" title="Should We Fear Death?" aria-label="Wireless Philosophy video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p><span class="citation" data-cites="rowland2014">@rowland2014</span> (<em>Wireless Philosophy</em>) is a lecture on hedonism:</p>
+<p><span class="citation" data-cites="rowland2014">Rowland (<a href="#ref-rowland2014" role="doc-biblioref">2014</a>)</span> (<em>Wireless Philosophy</em>) is a lecture on hedonism:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/yJ1dsNauhGE" title="Is Pleasure All the Matters?" aria-label="Wireless Philosophy video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p>For a deeper dive into the issues, <span class="citation" data-cites="kagan2008">@kagan2008</span> is the archive of an entire course on the philosophy of death, offered at Yale in Spring 2007, with taped lectures. Here is the first of several lectures on the badness of death:</p>
+<p>For a deeper dive into the issues, <span class="citation" data-cites="kagan2008">Kagan (<a href="#ref-kagan2008" role="doc-biblioref">2008</a>)</span> is the archive of an entire course on the philosophy of death, offered at Yale in Spring 2007, with taped lectures. Here is the first of several lectures on the badness of death:</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/yJVpJ588ASc" title="Dying alone; The badness of death, Part I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<p><span class="citation" data-cites="nagel1970">@nagel1970</span> is a classic defense of the view that death is bad because it deprives one of future goods. On the possibility of posthumous harm, see <span class="citation" data-cites="grover1989">@grover1989</span>. On the idea that death is a <em>social</em> harm rather than a harm to the individual who dies, see <span class="citation" data-cites="gruen2014">@gruen2014</span>. For a contemporary defense of the view that fear of future non-existence is irrational, see <span class="citation" data-cites="bradley2015">@bradley2015</span>.</p>
-<p>As the Too Many Thinkers argument makes clear, questions about death are closely connected to questions about personal identity. The first half of Kagan’s course on death, linked above, is actually on what it is to be a person. With this in mind, <span class="citation" data-cites="baker2005">@baker2005</span> explores the relationship between answers to that question and how we might understanding the Christian doctrine of bodily resurrection.</p>
-<p>Worries about death are also closely tied to the desire for immortality. But would immortality actually be a good thing? For a short story on the topic, read <span class="citation" data-cites="borges1962">@borges1962</span>. For an influential argument against the desirability of immortality, see <span class="citation" data-cites="williams1973b">@williams1973b</span>. (And for an overview of that argument, see <span class="citation" data-cites="pereira2020">@pereira2020</span> (<em>1000-Word Philosophy</em>). For a challenging article on boredom, mortality, and makes life worth living, see <span class="citation" data-cites="millgram2004">@millgram2004</span>.</p>
+<p><span class="citation" data-cites="nagel1970">Nagel (<a href="#ref-nagel1970" role="doc-biblioref">1970</a>)</span> is a classic defense of the view that death is bad because it deprives one of future goods. On the possibility of posthumous harm, see <span class="citation" data-cites="grover1989">Grover (<a href="#ref-grover1989" role="doc-biblioref">1989</a>)</span>. On the idea that death is a <em>social</em> harm rather than a harm to the individual who dies, see <span class="citation" data-cites="gruen2014">Gruen (<a href="#ref-gruen2014" role="doc-biblioref">2014</a>)</span>. For a contemporary defense of the view that fear of future non-existence is irrational, see <span class="citation" data-cites="bradley2015">Bradley (<a href="#ref-bradley2015" role="doc-biblioref">2015</a>)</span>.</p>
+<p>As the Too Many Thinkers argument makes clear, questions about death are closely connected to questions about personal identity. The first half of Kagan’s course on death, linked above, is actually on what it is to be a person. With this in mind, <span class="citation" data-cites="baker2005">Baker (<a href="#ref-baker2005" role="doc-biblioref">2005</a>)</span> explores the relationship between answers to that question and how we might understanding the Christian doctrine of bodily resurrection.</p>
+<p>Worries about death are also closely tied to the desire for immortality. But would immortality actually be a good thing? For a short story on the topic, read <span class="citation" data-cites="borges1962">Borges (<a href="#ref-borges1962" role="doc-biblioref">1962</a>)</span>. For an influential argument against the desirability of immortality, see <span class="citation" data-cites="williams1973b">Williams (<a href="#ref-williams1973b" role="doc-biblioref">1973</a>)</span>. (And for an overview of that argument, see <span class="citation" data-cites="pereira2020">Pereira (<a href="#ref-pereira2020" role="doc-biblioref">2020</a>)</span> (<em>1000-Word Philosophy</em>). For a challenging article on boredom, mortality, and makes life worth living, see <span class="citation" data-cites="millgram2004">Millgram (<a href="#ref-millgram2004" role="doc-biblioref">2004</a>)</span>.</p>
 
 
+</section>
+<section id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography--da39a3ee5e6b4b0d3255bfef95601890afd80709">References</h2>
+<div id="refs--da39a3ee5e6b4b0d3255bfef95601890afd80709" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-adamson2015a" class="csl-entry" role="listitem">
+Adamson, Peter. 2015. <em>Philosophy in the Hellenistic and Roman Worlds</em>. Vol. 2. A History of Philosophy Without Any Gaps. Oxford University Press.
+</div>
+<div id="ref-baker2005" class="csl-entry" role="listitem">
+Baker, Lynne Rudder. 2005. <span>“Death and the Afterlife.”</span> In <em>The Oxford Handbook of Philosophy of Religion</em>, edited by William Wainwright. Oxford University Press.
+</div>
+<div id="ref-borges1962" class="csl-entry" role="listitem">
+Borges, Jorge Luis. 1962. <span>“The Immortal.”</span> In <em>Labyrinths: Selected Stories &amp; Other Writings</em>, edited by Donald A. Yates and James E. Irby. New Directions. <a href="zotero://open-pdf/library/items/ZBALT9GB?page=NaN&amp;annotation=6S8JRAWE">zotero://open-pdf/library/items/ZBALT9GB?page=NaN&amp;annotation=6S8JRAWE</a>.
+</div>
+<div id="ref-bradley2015" class="csl-entry" role="listitem">
+Bradley, Ben. 2015. <span>“Existential Terror.”</span> <em>The Journal of Ethics</em> 19 (3/4): 409–18. <a href="https://www.jstor.org/stable/43895960">https://www.jstor.org/stable/43895960</a>.
+</div>
+<div id="ref-cholbi2023" class="csl-entry" role="listitem">
+Cholbi, Michael. 2023. <span>“Rationally Facing Death: Fear and Other Alternatives.”</span> <em>Philosophy Compass</em> 18 (6): e12931. <a href="https://doi.org/10.1111/phc3.12931">https://doi.org/10.1111/phc3.12931</a>.
+</div>
+<div id="ref-feldman1994" class="csl-entry" role="listitem">
+Feldman, Fred. 1994. <em>Confrontations with the Reaper: A Philosophical Study of the Nature and Value of Death</em>. Oxford University Press.
+</div>
+<div id="ref-grover1989" class="csl-entry" role="listitem">
+Grover, Dorothy. 1989. <span>“Posthumous Harm.”</span> <em>Philosophical Quarterly</em> 39 (156): 334–53. <a href="https://doi.org/10.2307/2220175">https://doi.org/10.2307/2220175</a>.
+</div>
+<div id="ref-gruen2014" class="csl-entry" role="listitem">
+Gruen, Lori. 2014. <span>“Death as a Social Harm.”</span> <em>Southern Journal of Philosophy</em> 52 (S1): 53–65. <a href="https://doi.org/10.1111/sjp.12064">https://doi.org/10.1111/sjp.12064</a>.
+</div>
+<div id="ref-kagan2008" class="csl-entry" role="listitem">
+Kagan, Shelly. 2008. <span>“Death.”</span> Open Yale Courses. <a href="https://oyc.yale.edu/death/phil-176">https://oyc.yale.edu/death/phil-176</a>.
+</div>
+<div id="ref-kaufman2020" class="csl-entry" role="listitem">
+Kaufman, Frederik. 2020. <span>“Is Death Bad? Epicurus and Lucretius on the Fear of Death.”</span> <em>1000-Word Philosophy</em>. <a href="https://1000wordphilosophy.com/2020/10/02/is-death-bad/">https://1000wordphilosophy.com/2020/10/02/is-death-bad/</a>.
+</div>
+<div id="ref-long1987a" class="csl-entry" role="listitem">
+Long, A. A., and D. N. Sedley. 1987. <em>The Hellenistic Philosophers</em>. I. Cambridge University Press.
+</div>
+<div id="ref-millgram2004" class="csl-entry" role="listitem">
+Millgram, Elijah. 2004. <span>“On Being Bored Out of Your Mind.”</span> <em>Proceedings of the Aristotelian Society</em> 104: 165–86. JSTOR. <a href="https://www.jstor.org/stable/4545411">https://www.jstor.org/stable/4545411</a>.
+</div>
+<div id="ref-nagel1970" class="csl-entry" role="listitem">
+Nagel, Thomas. 1970. <span>“Death.”</span> <em>Noûs</em> 4 (1): 73–80. <a href="https://doi.org/10.2307/2214297">https://doi.org/10.2307/2214297</a>.
+</div>
+<div id="ref-olson2009" class="csl-entry" role="listitem">
+Olson, Eric T. 2009. <span>“An Argument for Animalism.”</span> In <em>Defining the Beginning and End of Life: Readings on Personal Identity and Bioethics</em>, edited by John P. Lizza. Johns Hopkins University Press.
+</div>
+<div id="ref-pereira2020" class="csl-entry" role="listitem">
+Pereira, Felipe. 2020. <span>“Is Immortality Desirable?”</span> <em>1000-Word Philosophy</em>, January 23. <a href="https://1000wordphilosophy.com/2020/01/23/is-immortality-desirable/">https://1000wordphilosophy.com/2020/01/23/is-immortality-desirable/</a>.
+</div>
+<div id="ref-purves2014" class="csl-entry" role="listitem">
+Purves, Duncan. 2014. <span>“The Badness of Death.”</span> <em>1000-Word Philosophy</em>. <a href="https://1000wordphilosophy.com/2014/05/01/the-badness-of-death/">https://1000wordphilosophy.com/2014/05/01/the-badness-of-death/</a>.
+</div>
+<div id="ref-rowland2014" class="csl-entry" role="listitem">
+Rowland, Richard. 2014. <span>“Hedonism and the Experience Machine.”</span> <em>Wireless Philosophy</em>, September 5. <a href="https://www.wi-phi.com/videos/hedonism-and-the-experience-machine/">https://www.wi-phi.com/videos/hedonism-and-the-experience-machine/</a>.
+</div>
+<div id="ref-timmerman2017" class="csl-entry" role="listitem">
+Timmerman, Travis. 2017. <span>“Symmetry Argument Against the Badness of Death.”</span> <em>Wireless Philosophy</em>, September 1. <a href="https://www.wi-phi.com/videos/symmetry-argument-against-the-badness-of-death/">https://www.wi-phi.com/videos/symmetry-argument-against-the-badness-of-death/</a>.
+</div>
+<div id="ref-williams1973b" class="csl-entry" role="listitem">
+Williams, Bernard. 1973. <span>“The Makropulos Case: Reflections on the Tedium of Immortality.”</span> In <em>Problems of the Self - Philosophical Papers 1956-1972</em>. Cambridge University Press. <a href="zotero://open-pdf/library/items/4GJX9CHQ?page=90&amp;annotation=NHK89NDS">zotero://open-pdf/library/items/4GJX9CHQ?page=90&amp;annotation=NHK89NDS</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1267,12 +1378,12 @@ Something is bad for you if and only if it results in more pain <em>or less plea
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="./personal-identity.html" class="pagination-link" aria-label="What Makes You You">
+      <a href="../chapters/personal-identity.html" class="pagination-link" aria-label="What Makes You You">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./no-freedom.html" class="pagination-link" aria-label="No Freedom">
+      <a href="../chapters/freedom-determinism.html" class="pagination-link" aria-label="No Freedom">
         <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
@@ -1282,4 +1393,4 @@ Something is bad for you if and only if it results in more pain <em>or less plea
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/death.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/chapters/death.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div></div></footer></body></html>

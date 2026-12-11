@@ -8,7 +8,7 @@
 
 <meta name="author" content="Daniel Z. Korman (original)">
 <meta name="author" content="David Sanson (remix)">
-<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 
 <title>Learning from Arguments</title>
 <style>
@@ -29,7 +29,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -39,7 +58,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./preface-students.html" rel="next">
+<link href="./chapters/preface-students.html" rel="next">
 <link href="./media/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -56,9 +75,9 @@ ul.task-list li input[type="checkbox"] {
 <script id="quarto-axe-checker-options" type="text/plain">dHJ1ZQ==</script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d754dca81802de9a0525410d4aa3819.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9b929f3276d18e3ac512fa4d3fd0932a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9685c81a013e1e5718ae049b1100eead.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-806be0e8c9cc83710c8e259c4fdab35a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -90,17 +109,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>
-div.callout-example.callout {
-  border-left-color: purple;
-}
-div.callout-example.callout-style-default .callout-header {
-  background-color: rgb(from purple r g b / 13%);
-}
-div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
-  content: '💭';
-  background-image: none;
-}
 div.callout-argument.callout {
   border-left-color: yellow;
 }
@@ -112,16 +120,27 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
   content: '🥊';
   background-image: none;
 }
+div.callout-example.callout {
+  border-left-color: purple;
+}
+div.callout-example.callout-style-default .callout-header {
+  background-color: rgb(from purple r g b / 13%);
+}
+div.callout-example .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-example.callout-style-default .callout-icon::before, div.callout-example.callout-titled .callout-icon::before {
+  content: '💭';
+  background-image: none;
+}
 </style>
 
 
 <meta property="og:title" content="Learning from Arguments">
-<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta property="og:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta property="og:image" content="media/by-nc.png">
 <meta property="og:site_name" content="Learning from Arguments">
 <meta property="og:image:alt" content="CC BY NC license badge">
 <meta name="twitter:title" content="Learning from Arguments">
-<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments">
+<meta name="twitter:description" content="A modified version of Dan Korman’s open source intro philosophy textbook, Learning from Arguments.">
 <meta name="twitter:image" content="media/by-nc.png">
 <meta name="twitter:image:alt" content="CC BY NC license badge">
 <meta name="twitter:card" content="summary_large_image">
@@ -316,7 +335,7 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Preface</a></li><li class="breadcrumb-item"><a href="./index.html">About</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">About</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -332,8 +351,25 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Learning from Arguments</a> 
-        <div class="sidebar-tools-main">
+        <div class="sidebar-tools-main tools-wide">
     <a href="https://github.com/dsanson/learning-from-arguments-remix" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Learning-from-Arguments.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Learning-from-Arguments.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
     </div>
@@ -345,6 +381,12 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">About</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -353,19 +395,13 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">About</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./preface-students.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/preface-students.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Students</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./preface-instructors.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/preface-instructors.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Preface for Instructors</span></a>
   </div>
 </li>
@@ -379,68 +415,80 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./introduction.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/introduction.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./evil.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/evil.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Can God Allow Suffering?</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./wager.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/wager.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Why You Should Bet on God</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./personal-identity.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/personal-identity.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">What Makes You You</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./death.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/death.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Don’t Fear the Reaper</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./no-freedom.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/freedom-determinism.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">No Freedom</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./skepticism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
+  <a href="./chapters/freedom-desire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Freedom and Desire</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./coercion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
+  <a href="./chapters/induction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Nobody Knows What’s Next</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./abortion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  <a href="./chapters/skepticism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">You Know Nothing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./eating-animals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  <a href="./chapters/coercion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Against Prisons and Taxes</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./utilitarianism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
+  <a href="./chapters/abortion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">The Ethics of Abortion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapters/eating-animals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Eating Animals is Immoral</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapters/utilitarianism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">What Makes Things Right</span></span></a>
   </div>
 </li>
       </ul>
@@ -453,19 +501,19 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./logic.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/logic.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Logic</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./writing.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Writing</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./arguments.html" class="sidebar-item-text sidebar-link">
+  <a href="./chapters/arguments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Arguments</span></span></a>
   </div>
 </li>
@@ -481,7 +529,22 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a></li>
+  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a>
+  <ul class="collapse">
+  <li><a href="#copyright-and-license" id="toc-copyright-and-license" class="nav-link" data-scroll-target="#copyright-and-license">Copyright and License</a></li>
+  <li><a href="#why-remix" id="toc-why-remix" class="nav-link" data-scroll-target="#why-remix">Why remix?</a></li>
+  <li><a href="#changes" id="toc-changes" class="nav-link" data-scroll-target="#changes">Changes</a></li>
+  <li><a href="#versions-and-instability" id="toc-versions-and-instability" class="nav-link" data-scroll-target="#versions-and-instability">Versions and Instability</a></li>
+  <li><a href="#building-and-hosting" id="toc-building-and-hosting" class="nav-link" data-scroll-target="#building-and-hosting">Building and Hosting</a>
+  <ul class="collapse">
+  <li><a href="#less-technical-options" id="toc-less-technical-options" class="nav-link" data-scroll-target="#less-technical-options">Less Technical Options</a></li>
+  </ul></li>
+  <li><a href="#acknowledgements" id="toc-acknowledgements" class="nav-link" data-scroll-target="#acknowledgements">Acknowledgements</a>
+  <ul class="collapse">
+  <li><a href="#kormans-original-acknowledgments" id="toc-kormans-original-acknowledgments" class="nav-link" data-scroll-target="#kormans-original-acknowledgments">Korman’s Original Acknowledgments</a></li>
+  </ul></li>
+  <li><a href="#bibliography--6b21fb791ac05170893860c248401cd24a59b732" id="toc-bibliography--6b21fb791ac05170893860c248401cd24a59b732" class="nav-link" data-scroll-target="#bibliography--6b21fb791ac05170893860c248401cd24a59b732">References</a></li>
+  </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/dsanson/learning-from-arguments-remix/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li><li><a href="https://github.com/dsanson/learning-from-arguments-remix/blob/main/index.md" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
     </div>
@@ -489,7 +552,7 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Preface</a></li><li class="breadcrumb-item"><a href="./index.html">About</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Learning from Arguments</h1>
 <p class="subtitle lead">Remixed Version</p>
@@ -497,21 +560,35 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
 
 <div>
   <div class="description">
-    A modified version of Dan Korman’s open source intro philosophy textbook, <em>Learning from Arguments</em>
+    A modified version of Dan Korman’s open source intro philosophy textbook, <em>Learning from Arguments</em>.
   </div>
 </div>
 
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Authors</div>
+  <div class="quarto-title-meta-heading">Affiliations</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Daniel Z. Korman (original) </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            UC Santa Barbara
+          </p>
+      </div>
+    <div class="quarto-title-meta-contents">
+    <p class="author"><a href="https://www.davidsanson.com">David Sanson (remix)</a> <a href="mailto:desanso@ilstu.edu" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0009-0002-4562-5090" class="quarto-title-author-orcid" aria-label="ORCID profile for David Sanson (remix)"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Illinois State University
+          </p>
+      </div>
+  </div>
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Authors</div>
-    <div class="quarto-title-meta-contents">
-             <p>Daniel Z. Korman (original) </p>
-             <p>David Sanson (remix) </p>
-          </div>
-  </div>
-    
+      
   
     
   </div>
@@ -521,22 +598,107 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
 </header>
 
 
-<section id="about" class="level2 unnumbered">
-<h2 class="unnumbered anchored" data-anchor-id="about">About</h2>
-<p>This is a remixed version of <span class="citation" data-cites="korman2022">@korman2022</span>. Korman’s original version is published through <a href="https://philarchive.org/rec/KORLFA">PhilPapers</a>, as a freely available PDF.</p>
-<p>It is published using <a href="https://quarto.org/">Quarto</a> and hosted on <a href="https://github.com/dsanson/learning-from-arguments-remix">Github</a>.</p>
-<p>The content of this remix is currently unstable. I am actively teaching from it, and making changes as needed to fit with my classroom goals. If you are interested in adopting this remix in your own classroom, I would recommend that you fork the project on Github and host it yourself, so that you can change it as needed to fit with your own classroom goals.</p>
-<p>The original book was published “open access” by the PhilPapers Foundation, under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. This license allows users to copy and redistribute the material for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as they give appropriate credit, provide a link to the license, and indicate if changes were made. That is what I am doing here.</p>
-<p>Changes have been made. Some of them are minor. Converting the book into Quarto’s markdown required several small formatting changes. I also took the opportunity to rework the section at the end of each chapter, adding links to the sources and resources recommended by Korman, and adding additional sources and resources of my own. Other changes are more ambitious. The chapter on skepticism has been divided into two chapters, as has the chapter on free will. I have added a section of very short chapters, entitled “Extra Topics.”</p>
-<p>This remix, like the original, is available under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. So you are free to copy and redistribute this remix version for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as you also give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
-<p>The cover of Korman’s book features a lovely portrait of the philosopher Ruth Barcan Marcus, entitled “Converse Formula,” by the philosopher and artist <a href="https://www.reneebolinger.com/">Renée Jørgensen</a>. You can see the portrait on her <a href="https://www.reneebolinger.com/portraits.html">Philosophy Portraits page</a>. I see no reason to think that permission to use this painting is included in the CC BY-NC license that covers the book. So it has been removed from this remix.</p>
+<section id="about" class="level1 unnumbered">
+<h1 class="unnumbered">About</h1>
+<p>This is a remixed version of <span class="citation" data-cites="korman2022">Korman (<a href="#ref-korman2022" role="doc-biblioref">2022</a>)</span>. Korman’s original version is published through <a href="https://philarchive.org/rec/KORLFA">PhilPapers</a>, as a freely available PDF. This remix is published using <a href="https://quarto.org/">Quarto</a> and hosted on <a href="https://github.com/dsanson/learning-from-arguments-remix">Github</a>.</p>
+<section id="copyright-and-license" class="level2">
+<h2 class="anchored" data-anchor-id="copyright-and-license">Copyright and License</h2>
+<p>Korman’s original book is generously published “open access” by the PhilPapers Foundation, under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license. This license allows users to copy and redistribute the material for non-commercial use, in any medium or format, and remix, transform, and build upon the material, so long as they give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="media/by-nc.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="media/by-nc.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="CC BY NC license badge" width="100"></a></p>
 </figure>
 </div>
+<p>This remix is also published under a <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> license, under the same conditions.</p>
+<p>The cover of Korman’s book features a lovely portrait of the philosopher Ruth Barcan Marcus, entitled “Converse Formula,” by the philosopher and artist <a href="https://www.reneebolinger.com/">Renée Jørgensen</a>. You can see the portrait on her <a href="https://www.reneebolinger.com/portraits.html">Philosophy Portraits page</a>. I see no reason to think that permission to use this painting is included in the CC BY-NC license that covers the book. So I am not using it for the remix, and have not yet settled on an alternative.</p>
+</section>
+<section id="why-remix" class="level2">
+<h2 class="anchored" data-anchor-id="why-remix">Why remix?</h2>
+<div class="epigraph-wrapper clearfix">
+<figure class="text-end w-50 float-end figure">
+<blockquote class="epigraph blockquote">
+<p>We teach by precept, by example, and by provocation.</p></blockquote>
+<figcaption class="blockquote-footer">Kenneth C. Kennard</figcaption>
+</figure>
+</div>
+
+<p>I really like Korman’s original book. I like its “one-sided” provocative approach. I like its laser focus on getting students to think about which premise to deny, and why.</p>
+<p>The original book is published as a PDF, and, at least as of now, the PDF is not tagged, and so does not meet legal accessibility requirements. Rather than remediating the PDF or reaching out to Dan to see if he can regenerate it, I opted to convert it to markdown and reconstruct it as a Quarto book. This makes it fairly straightforward to support multiple accessible output formats: HTML webpage, typst-generated tagged PDF, and ePub.</p>
+<p>It also makes it easy for me to make changes. I like having complete control over my textbooks. But I also like having a textbook written by someone else. Remixing somebody else’s textbook is the perfect solution.</p>
+</section>
+<section id="changes" class="level2">
+<h2 class="anchored" data-anchor-id="changes">Changes</h2>
+<p>The process of converting the book from PDF to Quarto necessitated several small formatting changes. One thing I worked hard to retain is Korman’s distinctive way of handling the labeling of premises and conclusions in arguments in standard form, e.g.,</p>
+<div class="callout callout-style-simple callout-argument no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Argument</span>Against Fearing Death
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><span class="li-label">FD1.</span> You cease to be conscious when you die.</li>
+<li><span class="li-label">FD2.</span> If you cease to be conscious when you die, then being dead isn’t bad for you.</li>
+<li><span class="li-label">FD3.</span> So, being dead isn’t bad for you.</li>
+<li><span class="li-label">FD4.</span> If being dead isn’t bad for you, then you shouldn’t fear death.</li>
+<li><span class="li-label">FD5.</span> So, you shouldn’t fear death.</li>
+</ul>
+</div>
+</div>
+<p>I also took the opportunity to rework the “Sources” section at the end of each chapter, retaining the sources cited by Korman but also including additional readings and resources, and, where possible, providing links to those resources online.</p>
+<p>I have divided two of the chapters: the chapter on skepticism is now two separate chapters, one on the problem of induction, the other on the dreaming argument. The chapter on free will is also two chapters: one on free will and determinism, the other on free will and desire. The material on free will and desire has been expanded to include material on Frankfurt on second-order desires.</p>
+<p>Other smaller changes made—reworking a paragraph here or there, tweaking a definition, rewriting the prefaces to reflect the fact that it is no longer a single author work. So, while the bulk of the text remains original, you cannot trust that any particular part is.</p>
+<p>Other changes are planned. I teach 15 week terms, and I like to teach one chapter a week. So it would be good to have 2 or 3 additional chapters—more, if I want the freedom to pick and choose topics each term.</p>
+<p>I also plan to add several very short chapters on a range of topics, in something like the style of <span class="citation" data-cites="bruce2011">Bruce and Barbone (<a href="#ref-bruce2011" role="doc-biblioref">2011</a>)</span>. I imagine this will be valuable both as a resource for students who want to explore further, and for weeks when I want to sneak in a few different ideas without committing to an entire chapter’s worth of material.</p>
+</section>
+<section id="versions-and-instability" class="level2">
+<h2 class="anchored" data-anchor-id="versions-and-instability">Versions and Instability</h2>
+<p>If I was starting from scratch, I would work hard to first create a clean and functional version of Korman’s original book, converted to Quarto, before making my own idiosyncratic changes, each tracked by careful versioning. That is not what happened.</p>
+<p>For the moment, the text remains in flux. I am actively teaching from it, and I make changes as I go, subject to the constraint that once a chapter has been assigned for a given term, I cannot make substantive changes to it until the end of that term.</p>
+<p>Version <a href="https://github.com/dsanson/learning-from-arguments-remix/releases/tag/v1.0">1.0</a> is the version I taught from in Fall 2026. Unfortunately, it currently exists only as a tagged commit in Github. Getting Quarto to generate and host multiple versions of the same book is a bit complicated. For the moment, the only version it hosts is the most recent unstable version I am teaching from.</p>
+</section>
+<section id="building-and-hosting" class="level2">
+<h2 class="anchored" data-anchor-id="building-and-hosting">Building and Hosting</h2>
+<p>It is not that complicated to download, build, and host your own version of this remix. Doing so will give you complete control over the text you teach from!</p>
+<p>In order to write up good instructions, I need to spend some time trying to do it from scratch. I plan to do so, but have not made time for this yet.</p>
+<p>If you are comfortable with the terminal, it should not be too hard: clone the github repo and install Quarto. Try running,</p>
+<pre><code>quarto preview</code></pre>
+<p>I think it should just work.</p>
+<p>You will probably want to edit <code>_quarto.yml'. Add yourself to</code>authors<code>. Change the value of</code>repo-url`.</p>
+<p>The pre-render script <code>generate-references.sh</code> uses quarto’s pandoc to extract citations from my Better-BibTeX generated <code>zotero.json</code> database. If you want to do something similar, try replacing <code>$HOME/d/research/zotero.json</code> with the path to your own bibliographic database in a format that pandoc understands.</p>
+<p>Or just disable it, and manage the bibliography manually.</p>
+<p>If you want to host your own version of the book using Github pages, take a look at <code>.github/workflows/publish.yml</code>.</p>
+<section id="less-technical-options" class="level3">
+<h3 class="anchored" data-anchor-id="less-technical-options">Less Technical Options</h3>
+<p>If you are not very technical, you <em>might</em> be able to get away with forking the project on Github and using Github’s web interface to make and commit edits. In the Github settings, you will need to enable Github pages and the workflow action that builds the book on every commit.</p>
+</section>
+</section>
+<section id="acknowledgements" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgements">Acknowledgements</h2>
+<p>Remixing a book can be a somewhat awkward business. It seems appropriate to retain Korman’s original acknowledgements: see below.</p>
+<p>Obviously, as the one doing the remixing, I, David Sanson, am deeply grateful to Korman himself, for writing the original textbook and releasing it under a generous open source license, making this remix possible.</p>
+<section id="kormans-original-acknowledgments" class="level3">
+<h3 class="anchored" data-anchor-id="kormans-original-acknowledgments">Korman’s Original Acknowledgments</h3>
+<p>I’m grateful to Jeff Bagwell, Jacob Berger, Matt Davidson, Nikki Evans, Jason Fishbein, Bill Hartmann, Colton Heiberg, Will Huesser, İrem Kurtsal, Leo Iacono, Jeonggyu Lee, Clayton Littlejohn, Neil Manson, David Mokriski, Charles Perkins, Seán Pierce, Ryan Ross, David Shoemaker, Neil Sinhababu, Dan Sturgis, Joshua Tepley, and Travis Timmerman for helpful suggestions, and to the Facebook Hivemind for help selecting the further readings for the various chapters. Special thanks are due to Chad Carmichael, David King, Jonathan Livengood, and Daniel Story for extensive feedback on earlier drafts of the textbook, and to the students in my 2019 Freshman Seminar: Shreya Acharya, Maile Buckman, Andrea Chavez, Dylan Choi, Lucas Goefft, Mino Han, PK Kottapalli, Mollie Kraus, Mia Lombardo, Dean Mantelzak, Sam Min, Vivian Nguyen, Ariana Pacheco Lara, Kaelen Perrochet, Rijul Singhal, Austin Tam, Jennifer Vargas, Kerry Wang, and Lilly Witonsky. Finally, thanks to Renée Jorgensen for permission to use her portrait of the great 20th century philosopher and logician Ruth Barcan Marcus on the cover. You can see more of her portraits of philosophers here: <a href="https://www.reneebolinger.com/portraits.html">www.reneebolinger.com/portraits.html</a>.</p>
+<p>[DS: As explained above, the remix does not use Jorgensen’s portrait as cover image, but it is a great portrait. If you are my student, you might see it on my office door or my coffee mug!]</p>
 
 
+</section>
+</section>
+<section id="bibliography--6b21fb791ac05170893860c248401cd24a59b732" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography--6b21fb791ac05170893860c248401cd24a59b732">References</h2>
+<div id="refs--6b21fb791ac05170893860c248401cd24a59b732" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bruce2011" class="csl-entry" role="listitem">
+Bruce, Michael, and Steven Barbone. 2011. <em>Just the Arguments: 100 of the Most Important Arguments in Western Philosophy</em>. Wiley-Blackwell. <a href="http://site.ebrary.com/id/10494718">http://site.ebrary.com/id/10494718</a>.
+</div>
+<div id="ref-korman2022" class="csl-entry" role="listitem">
+Korman, Daniel. 2022. <em>Learning from Arguments: An Introduction to Philosophy</em>. <a href="https://philarchive.org/rec/KORLFA">https://philarchive.org/rec/KORLFA</a>.
+</div>
+</div>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -1068,7 +1230,7 @@ div.callout-argument.callout-style-default .callout-icon::before, div.callout-ar
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./preface-students.html" class="pagination-link" aria-label="Preface for Students">
+      <a href="./chapters/preface-students.html" class="pagination-link" aria-label="Preface for Students">
         <span class="nav-page-text">Preface for Students</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
