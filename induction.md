@@ -12,11 +12,6 @@ I will argue that you don't know any of these things. That is, I will argue that
 you cannot know anything about how the future will go based upon what you have
 observed in the past.
 
-I develop my main argument for this conclusion
-in sections [-@sec-future]--[-@sec-inductive-arg-for-flp].
-I develop a secondary, more radical argument, in  @sec-new-riddle.
-
-
 ## Observation, Induction, and the Future {#sec-future}
 
 There are two ways we can know things about the world.
