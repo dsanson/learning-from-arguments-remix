@@ -29,25 +29,23 @@ have not yet settled on an alternative.
 
 ## Why remix? 
 
-First, because I really like the original book. To quote Kenneth C. Kennard,
-former chair of ISU Philosophy Department, in philosophy, "We teach by precept,
-by example, and by provocation." This book, with its distinctive "one-sided"
-provocative approach and laser focus on responding to arguments and thinking
-about thought experiments, embodies that approach.
+{{< epigraph "We teach by precept, by example, and by provocation." source="Kenneth C. Kennard" >}}
 
-Second, because the original book was published as a PDF that does not meet now
-legally required accessibility standards. So if I wanted to continue to use it
-in my teaching, I either needed to bug Dan and get him to regenerate it or go
-through the tedious process of "remediating" the PDF myself. Instead, I opted to
-convert it to markdown and reconstruct it as a Quarto book that supports
-multiple accessible output formats: HTML webpage, typst-generated tagged PDF,
-and ePub.
+I really like Korman's original book. I like its "one-sided" provocative approach. 
+I like its laser focus on getting students to think about which premise to deny, and why.
 
-And third, because I can never teach from a textbook for long before I want to
-start changing it to fit my own teaching style and preferences. I have already
-made some of these changes, and others are planned.
+The original book is published as a PDF, and, at least as of now, the PDF is not
+tagged, and so does not meet legal accessibility requirements. Rather than
+remediating the PDF or reaching out to Dan to see if he can regenerate it, I
+opted to convert it to markdown and reconstruct it as a Quarto book. This makes
+it fairly straightforward to support multiple accessible output formats: HTML
+webpage, typst-generated tagged PDF, and ePub.
 
-## Changes Made
+It also makes it easy for me to make changes. I like having complete control
+over my textbooks. But I also like having a textbook written by someone else.
+Remixing somebody else's textbook is the perfect solution.
+
+## Changes
 
 The process of converting the book from PDF to Quarto necessitated several small
 formatting changes. One thing I worked hard to retain is Korman's distinctive
@@ -77,45 +75,76 @@ desire has been expanded to include material on Frankfurt on second-order
 desires.
 
 Other smaller changes made---reworking a paragraph here or there, tweaking a
-definition. Generally speaking, while the bulk of the remix is drawn from the
-original book, you cannot trust that any particular part follows the original
-exactly.
+definition, rewriting the prefaces to reflect the fact that it is no longer a
+single author work. So, while the bulk of the text remains original, you cannot
+trust that any particular part is.
 
 Other changes are planned. I teach 15 week terms, and I like to teach one
-chapter a week. So I need to write 2 or 3 more chapters on other topics.
-Something on AI and LLMs would be nice. Perhaps something on what gives life
-meaning. Perhaps a chapter on other arguments for the existence of God. Ideally,
-the book should have enough chapters to allow me to choose a slightly different
-set of topics each term.
+chapter a week. So it would be good to have 2 or 3 additional chapters---more, if
+I want the freedom to pick and choose topics each term.
 
-I am also planning to add several very short chapters on a range of topics. 
-
-If I had it to do over, I would first create a Quarto version of Korman's book that
-was as faithful as possible, made that available, and then worked on a version with my
-own idiosyncratic tweaks.
+I also plan to add several very short chapters on a range of topics, in
+something like the style of @bruce2011. I imagine this will be valuable both as
+a resource for students who want to explore further, and for weeks when I want
+to sneak in a few different ideas without committing to an entire chapter's
+worth of material.
 
 ## Versions and Instability
 
-For the moment, the built and hosted version of this remix is completely
-unstable. I am actively teaching from it, and making changes as I go. The
-now-stable version I used in Fall 2026 is tagged on github as
-[v1.0](https://github.com/dsanson/learning-from-arguments-remix/releases/tag/v1.0),
-but you will have to build it and host it yourself if you want to use it.
+If I was starting from scratch, I would work hard to first create a clean and
+functional version of Korman's original book, converted to Quarto, before making my 
+own idiosyncratic changes, each tracked by careful versioning.
+That is not what happened.
 
-Of course, you can download the current PDF or ePub version if you want or need a
-version that won't change out from under you.
+For the moment, the text remains in flux. I am actively teaching from it, and I
+make changes as I go, subject to the constraint that once a chapter has been
+assigned for a given term, I cannot make substantive changes to it until the end
+of that term.
+
+Version
+[1.0](https://github.com/dsanson/learning-from-arguments-remix/releases/tag/v1.0)
+is the version I taught from in Fall 2026. Unfortunately, it currently exists
+only as a tagged commit in Github. Getting Quarto to generate and host multiple
+versions of the same book is a bit complicated. For the moment, the only version
+it hosts is the most recent unstable version I am teaching from.
 
 ## Building and Hosting
 
-I should add proper instructions here.
+It is not that complicated to 
+download, build, and host your own version of this remix. Doing so will give you
+complete control over the text you teach from!
+
+In order to write up good instructions, I need to spend some time trying to do it 
+from scratch. I plan to do so, but have not made time for this yet.
+
+If you are comfortable with the terminal, it should not be too hard: clone the github repo and
+install Quarto. Try running,
+
+```
+quarto preview
+```
+
+I think it should just work.
+
+You will probably want to edit `_quarto.yml'. Add yourself to `authors`. Change the value of `repo-url`.
+
+The pre-render script `generate-references.sh` uses quarto's pandoc to extract
+citations from my Better-BibTeX generated `zotero.json` database. If you want to
+do something similar, try replacing `$HOME/d/research/zotero.json` with the path
+to your own bibliographic database in a format that pandoc understands.
+
+Or just disable it, and manage the bibliography manually.
+
+If you want to host your own version of the book using Github pages, take a look at
+
+`.github/workflows/publish.yml`
+
+### Less Technical Options
 
 If you are not very technical, you might be able to get away with forking the
 project on Github and using Github's web interface to make and commit edits. In
 the Github settings, you will need to enable Github pages and the workflow
-action that builds the book.
-
-If you are technical, you will want to clone the repo, install Quarto, and get
-it building on your local machine, before deciding how you want to host it.
+action that builds the book on every commit.
 
 [CC BY-NC]: https://creativecommons.org/licenses/by-nc/4.0/
 
