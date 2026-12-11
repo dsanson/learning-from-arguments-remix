@@ -136,12 +136,11 @@ to your own bibliographic database in a format that pandoc understands.
 Or just disable it, and manage the bibliography manually.
 
 If you want to host your own version of the book using Github pages, take a look at
-
-`.github/workflows/publish.yml`
+`.github/workflows/publish.yml`.
 
 ### Less Technical Options
 
-If you are not very technical, you might be able to get away with forking the
+If you are not very technical, you *might* be able to get away with forking the
 project on Github and using Github's web interface to make and commit edits. In
 the Github settings, you will need to enable Github pages and the workflow
 action that builds the book on every commit.
