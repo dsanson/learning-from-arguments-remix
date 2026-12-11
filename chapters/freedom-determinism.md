@@ -3,7 +3,7 @@
 TODO: rework. This chapter comes first, and argues against freedom. The next chapter, focused on
 desire, argues for compatibilism.
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 
 ## Introduction
@@ -18,7 +18,7 @@ required for your action to count as free?
 
 Real alternatives: that's what. If you have no real alternatives, your action is not free.
 
-![Still image from the movie @gilliam1985](media/brazil-eyes.jpg){fig-alt="A wide-eyed man lying back as jointed metal arms hold his eyelids open while someone adjusts the apparatus." width="40%"}
+![Still image from the movie @gilliam1985](/media/brazil-eyes.jpg){fig-alt="A wide-eyed man lying back as jointed metal arms hold his eyelids open while someone adjusts the apparatus." width="40%"}
 
 
 

@@ -1,7 +1,7 @@
 
 # The Ethics of Abortion {#sec-abortion}
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 ## Preliminaries {#sec-abortion-preliminaries}
 

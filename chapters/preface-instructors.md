@@ -1,10 +1,10 @@
 # Preface for Instructors {-}
 
 ::: {.callout-caution}
-This remix is [currently unstable](index.md#versions-and-instability) I am
+This remix is [currently unstable](/index.md#versions-and-instability) I am
 actively teaching from it and pushing changes. So it would probably be a mistake
 to adopt it yourself, unless you are able to [build and host
-it](index.md#building-and-hosting) yourself, download and assign the PDF (or
+it](/index.md#building-and-hosting) yourself, download and assign the PDF (or
 ePub) version of the text.
 :::
 

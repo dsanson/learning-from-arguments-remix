@@ -1,6 +1,6 @@
 # Against Prisons and Taxes {#sec-coercion}
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 ## Introduction
 

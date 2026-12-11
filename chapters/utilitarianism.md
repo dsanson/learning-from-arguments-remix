@@ -1,6 +1,6 @@
 # What Makes Things Right {#sec-utilitarianism}
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 ## Utilitarianism {#sec-utilitarianism-intro}
 

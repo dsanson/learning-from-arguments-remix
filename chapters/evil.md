@@ -1,6 +1,6 @@
 # Can God Allow Suffering? {#sec-can-god-allow-suffering}
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 ## Introduction {#sec-introduction-evil}
 
@@ -474,9 +474,7 @@ perspective, we have been unable to identify.
 
 ## Sources and Resources {-}
 
-<!--
-![](media/epicurus.png){width=25% .lightbox style="float:right" alt="marble bust of Epicurus"} 
--->
+![](/media/epicurus.png){width=25% .lightbox style="float:right" alt="marble bust of Epicurus"} 
 
 The "Argument from Suffering" is often called "The Problem of Evil." But 
 that label is also used more broadly to describe the problem of how to make
@@ -495,9 +493,7 @@ ancient Greek philosopher  Epicurus (d. 270 BCE):
 > He not remove them? [@lactantius1885, ch. XIII]
 
 
-<!--
-![](media/ramsay-portrait-of-hume.png){width=25% .lightbox style="float:right" alt="oil painting of David Hume"} 
--->
+![](/media/ramsay-portrait-of-hume.png){width=25% .lightbox style="float:right" alt="oil painting of David Hume"} 
 
 David Hume's *Dialogues Concerning Natural Religion* contains a classic and
 influential discussion of the argument. Here is his statement of the

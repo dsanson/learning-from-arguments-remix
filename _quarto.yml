@@ -40,35 +40,35 @@ book:
     - index.md
     - part: Preface
       chapters:
-      - preface-students.md
-      - preface-instructors.md
+      - chapters/preface-students.md
+      - chapters/preface-instructors.md
     - part: Chapters
       chapters:
-      - introduction.md
-      - evil.md
-      - wager.md
-      - personal-identity.md
-      - death.md
-      #- no-freedom.md
-      - freedom-determinism.md
-      - freedom-desire.md
-      - induction.md
-      - skepticism.md
-      - coercion.md
-      - abortion.md
-      - eating-animals.md
-      - utilitarianism.md
+      - chapters/introduction.md
+      - chapters/evil.md
+      - chapters/wager.md
+      - chapters/personal-identity.md
+      - chapters/death.md
+      #- chapters/no-freedom.md
+      - chapters/freedom-determinism.md
+      - chapters/freedom-desire.md
+      - chapters/induction.md
+      - chapters/skepticism.md
+      - chapters/coercion.md
+      - chapters/abortion.md
+      - chapters/eating-animals.md
+      - chapters/utilitarianism.md
     # - part: Short Topics
     #   chapters:
-    #   - ai.md
-    #   - meaning.md
-    #   - art.md
-    #   - aesthetics_of_life.md
-    #   - lies_and_bullshit.md
+    #   - short-topics/ai.md
+    #   - short-topics/meaning.md
+    #   - short-topics/art.md
+    #   - short-topics/aesthetics_of_life.md
+    #   - short-topics/lies_and_bullshit.md
   appendices:
-    - logic.md
-    - writing.md
-    - arguments.md
+    - chapters/logic.md
+    - chapters/writing.md
+    - chapters/arguments.md
 
 lang: en
 

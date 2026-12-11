@@ -1,7 +1,7 @@
 
 # Nobody Knows What's Next {#sec-induction}
 
-{{< include _includes/authorial-endorsement.md >}}
+{{< include /_includes/authorial-endorsement.md >}}
 
 You probably think you know all sorts of things about the future based on past
 observations: that the weather will be colder come winter, just as it has been
