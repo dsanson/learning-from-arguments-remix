@@ -753,6 +753,37 @@
     "URL": "https://plato.stanford.edu/archives/sum2026/entrieshought-experiment/"
   },
   {
+    "id": "bruce2011",
+    "author": [
+      {
+        "family": "Bruce",
+        "given": "Michael"
+      },
+      {
+        "family": "Barbone",
+        "given": "Steven"
+      }
+    ],
+    "citation-key": "bruce2011",
+    "ISBN": "978-1-4443-4440-0 978-1-4443-4441-7",
+    "issued": {
+      "date-parts": [
+        [
+          "2011"
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "OCLC: 759159369",
+    "publisher": "Wiley-Blackwell",
+    "publisher-place": "Malden, Mass.",
+    "source": "Open WorldCat",
+    "title": "Just the arguments: 100 of the most important arguments in Western philosophy",
+    "title-short": "Just the arguments",
+    "type": "book",
+    "URL": "http://site.ebrary.com/id/10494718"
+  },
+  {
     "id": "buchak2018",
     "author": [
       {
