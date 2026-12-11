@@ -149,6 +149,11 @@ figcaption {
   color: inherit;
 }
 
+/* no vertical bar on blockquotes inside epigraphs */
+.epigraph.blockquote {
+  border-left: none;
+}
+
 /* print tweaks */
 /* don't print header and footer */
 @media print {
