@@ -1,6 +1,6 @@
 # Why You Should Bet on God {#sec-wager}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 ## Introduction
 

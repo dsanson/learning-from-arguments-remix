@@ -2004,6 +2004,46 @@
     "type": "book"
   },
   {
+    "id": "gilliam1985",
+    "citation-key": "gilliam1985",
+    "dimensions": "2h12m",
+    "director": [
+      {
+        "family": "Gilliam",
+        "given": "Terry"
+      }
+    ],
+    "event-place": "United Kingdom, United States",
+    "issued": {
+      "date-parts": [
+        [
+          "1985",
+          12,
+          18
+        ]
+      ]
+    },
+    "note": "IMDb ID: tt0088846",
+    "publisher": "Universal Pictures",
+    "script-writer": [
+      {
+        "family": "Gilliam",
+        "given": "Terry"
+      },
+      {
+        "family": "Stoppard",
+        "given": "Tom"
+      },
+      {
+        "family": "McKeown",
+        "given": "Charles"
+      }
+    ],
+    "source": "IMDb",
+    "title": "Brazil",
+    "type": "motion_picture"
+  },
+  {
     "id": "gonzalez2015",
     "citation-key": "gonzalez2015",
     "container-title": "Bojack Horseman",
@@ -3150,6 +3190,45 @@
     "publisher": "HarperCollins",
     "title": "The ones who walk away from Omelas",
     "type": "book"
+  },
+  {
+    "id": "leterrier2013",
+    "citation-key": "leterrier2013",
+    "dimensions": "1h55m",
+    "director": [
+      {
+        "family": "Leterrier",
+        "given": "Louis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          5,
+          31
+        ]
+      ]
+    },
+    "note": "IMDb ID: tt1670345",
+    "publisher": "Summit Entertainment",
+    "script-writer": [
+      {
+        "family": "Solomon",
+        "given": "Ed"
+      },
+      {
+        "family": "Yakin",
+        "given": "Boaz"
+      },
+      {
+        "family": "Ricourt",
+        "given": "Edward"
+      }
+    ],
+    "source": "IMDb",
+    "title": "Now you see me",
+    "type": "motion_picture"
   },
   {
     "id": "little1999",
@@ -4535,6 +4614,34 @@
     "title": "How much of the world’s cropland is actually used to grow food?",
     "type": "webpage",
     "URL": "https://www.vox.com/2014/8/21/6053187/cropland-map-food-fuel-animal-feed"
+  },
+  {
+    "id": "pritchard2019",
+    "author": [
+      {
+        "family": "Pritchard",
+        "given": "Duncan"
+      }
+    ],
+    "citation-key": "pritchard2019",
+    "DOI": "10.1093/actrade/9780198829164.001.0001",
+    "ISBN": "978-0-19-186760-6",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          9,
+          26
+        ]
+      ]
+    },
+    "language": "en",
+    "publisher": "Oxford University Press",
+    "source": "academic.oup.com",
+    "title": "Scepticism: a very short introduction",
+    "title-short": "Scepticism",
+    "type": "book",
+    "URL": "https://academic.oup.com/book/28448"
   },
   {
     "id": "purves2014",

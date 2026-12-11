@@ -1,6 +1,6 @@
 # What Makes You You {#sec-personal-identity}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 ## Introduction
 

@@ -1,5 +1,9 @@
 # Writing {#sec-writing}
 
+:::{.callout-caution}
+Rework to focus on in-class writing.
+:::
+
 This appendix provides some advice for writing papers for philosophy courses.
 The advice primarily concerns assignments requiring you to critically assess
 some view or argument, though much of what I say applies equally to

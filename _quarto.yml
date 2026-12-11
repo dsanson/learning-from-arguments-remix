@@ -10,23 +10,36 @@ book:
   title: "Learning from Arguments"
   subtitle: "Remixed Version"
   author: 
-    -  "Daniel Z. Korman (original)"
-    -  "David Sanson (remix)"
-  description: "A modified version of Dan Korman's open source intro philosophy textbook, *Learning from Arguments*"
+    - name: "Daniel Z. Korman (original)"
+      affiliations:
+        name: UC Santa Barbara
+    - name: David Sanson (remix)
+      orcid: 0009-0002-4562-5090
+      email: desanso@ilstu.edu
+      url: "https://www.davidsanson.com"
+      affiliations:
+        name: Illinois State University
+  description: "A modified version of Dan Korman's open source intro philosophy textbook, *Learning from Arguments*."
 
   page-navigation: true
 
   favicon: media/favicon.png
   twitter-card: true
   open-graph: true
-  #downloads: [epub,pdf]
+  downloads: 
+    - epub
+    - pdf
+
   repo-url: https://github.com/dsanson/learning-from-arguments-remix
   repo-actions: [issue, source]
 
+  # cover-image: 
+  # cover-image-alt: 
+
   chapters:
+    - index.md
     - part: Preface
       chapters:
-      - index.md
       - preface-students.md
       - preface-instructors.md
     - part: Chapters
@@ -36,9 +49,9 @@ book:
       - wager.md
       - personal-identity.md
       - death.md
-      - no-freedom.md
-      # - freedom-determinism.md
-      # - freedom-desire.md
+      #- no-freedom.md
+      - freedom-determinism.md
+      - freedom-desire.md
       - induction.md
       - skepticism.md
       - coercion.md
@@ -95,7 +108,7 @@ lightbox: true
 format:
   html:
     axe: true
-    format-links: [epub,typst]
+    format-links: [epub, typst]
     respect-user-color-scheme: true
     theme:
       light: 
@@ -112,7 +125,6 @@ format:
   typst:
     citeproc: true
     link-citations: true
-    keep-typ: true
     toc-depth: 1
 
 

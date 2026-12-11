@@ -1,7 +1,7 @@
 
 # You Know Nothing {#sec-skepticism}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 You probably think you know all sorts of things about the world. You know who
 the president is, you know where your family lives, you know how you celebrated

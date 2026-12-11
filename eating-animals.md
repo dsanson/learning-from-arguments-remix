@@ -1,7 +1,7 @@
 
 # Eating Animals is Immoral {#sec-eating-animals}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 ## Introduction {#sec-eating-animals-introduction}
 

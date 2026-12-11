@@ -1,6 +1,6 @@
 # Can God Allow Suffering? {#sec-can-god-allow-suffering}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 ## Introduction {#sec-introduction-evil}
 

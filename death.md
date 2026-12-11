@@ -1,6 +1,6 @@
 # Don't Fear the Reaper {#sec-death}
 
-{{< include _authorial-endorsement.md >}}
+{{< include _includes/authorial-endorsement.md >}}
 
 ## Introduction
 
