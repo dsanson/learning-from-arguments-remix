@@ -113,14 +113,14 @@ format:
     theme:
       light: 
         - cosmo
-        - theme-light.scss
-        - custom.scss
+        - styles/theme-light.scss
+        - styles/custom.scss
       dark: 
         - darkly
-        - custom.scss
+        - styles/custom.scss
 
   epub:
-    css: epub.css
+    css: styles/epub.css
 
   typst:
     citeproc: true
